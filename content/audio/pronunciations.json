@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "pronunciations": [
+    {
+      "id": "ja.plate.tts.mei_normal",
+      "lexemeId": "ja.plate",
+      "senseId": "ja.plate.1",
+      "packId": "ja-kitchen-audio-fixture",
+      "packVersion": 1,
+      "writtenForm": "皿",
+      "reading": "さら",
+      "locale": "ja-JP",
+      "source": "tts",
+      "provider": "Open JTalk 1.11 / MMDAgent",
+      "voiceId": "mei_normal",
+      "version": 1,
+      "status": "draft",
+      "audioUrl": "masters/ja.plate.tts.mei_normal-v1.wav",
+      "rights": {
+        "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "document": "https://unpkg.com/openjtalk.js@3.0.6/LICENSE",
+        "basis": "Voice model license, Mei section; supplied attribution retained on this locally synthesized master.",
+        "changes": "Synthesized from the plate lexeme, trimmed, peak normalized and tagged."
+      },
+      "sourceSha256": "a61233d9726305de61d0425ca896f7017b1bd48d0d09b1a8af51041a0bbd5bb9",
+      "durationMs": 416.0208333333333,
+      "sha256": "db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1"
+    },
+    {
+      "id": "ja.plate.native.tofugu-male-tokyo",
+      "lexemeId": "ja.plate",
+      "senseId": "ja.plate.1",
+      "packId": "ja-kitchen-audio-fixture",
+      "packVersion": 1,
+      "writtenForm": "皿",
+      "reading": "さら",
+      "locale": "ja-JP",
+      "source": "native",
+      "provider": "Tofugu and WaniKani",
+      "voiceId": "tofugu-male-tokyo",
+      "speaker": "Male native Japanese voice actor, Tokyo accent; personal name unpublished",
+      "version": 1,
+      "status": "draft",
+      "audioUrl": "masters/ja.plate.native.tofugu-male-tokyo-v1.wav",
+      "rights": {
+        "credit": "Japanese Vocabulary — 皿, Tofugu and WaniKani",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "document": "https://commons.wikimedia.org/w/index.php?oldid=1273862216",
+        "publisherGrant": "https://github.com/tofugu/japanese-vocabulary-pronunciation-audio/blob/master/LICENSE",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ja-WaniKaniTofuguMale-sara.oga",
+        "basis": "Public reuse and adaptation grant from the recording publisher; the file page identifies the word, speaker and attribution.",
+        "changes": "Decoded from Ogg Vorbis, rendered as 48 kHz mono PCM, trimmed, peak normalized and tagged. The adapted master is distributed under CC BY-SA 4.0."
+      },
+      "sourceSha256": "34d5eebfb418caf11cfaa240d2948a845003e0decfdaae0600a125dd906482ff",
+      "durationMs": 441.2083333333333,
+      "sha256": "446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799"
+    }
+  ]
+}

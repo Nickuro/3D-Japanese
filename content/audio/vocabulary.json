@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "concepts": [{"id":"plate","semanticKey":"kitchen.plate","category":"tableware","description":"A plate for serving food."}],
+  "packs": [{
+    "id":"ja-kitchen-audio-fixture","version":1,"targetLanguage":"ja","supportedInterfaceLanguages":["en"],
+    "lexemes":[{"id":"ja.plate","language":"ja","writtenForm":"皿","reading":"さら","partOfSpeech":"noun","metadata":{}}],
+    "senses":[{"id":"ja.plate.1","lexemeId":"ja.plate","conceptId":"plate","preferred":true}],
+    "glosses":[{"senseId":"ja.plate.1","language":"en","text":"plate"}]
+  }]
+}

@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-02",
+  "ticket": "EDT-012",
+  "status": "blocked",
+  "environment": {
+    "node": "v26.14.0",
+    "pnpm": "11.25.0",
+    "requiredNode": "24.22.x",
+    "browser": "not used in this continuation"
+  },
+  "checks": [
+    {
+      "command": "node --version",
+      "status": "passed",
+      "exitCode": 0,
+      "output": "v26.14.0"
+    },
+    {
+      "command": "pnpm --version",
+      "status": "passed",
+      "exitCode": 0,
+      "output": "11.25.0"
+    },
+    {
+      "command": "pnpm check",
+      "status": "passed",
+      "exitCode": 0,
+      "detail": "Lint/boundaries, 29 unit tests, asset CLI cases, TypeScript/Vue checks and three production builds passed. pnpm warned that Node 26.14.0 does not satisfy the repository's 24.22.x engine requirement."
+    },
+    {
+      "command": "pnpm dlx node@24.22.1 --version",
+      "status": "blocked_before_execution",
+      "exitCode": null,
+      "detail": "The permission gate denied downloading and executing external package code. No Node version or dependency manifest was changed."
+    },
+    {
+      "command": "pnpm test:editor-play",
+      "status": "not_rerun",
+      "exitCode": null,
+      "detail": "A local app access probe was denied because the target server identity was unverified. Prior automated results remain separately recorded in browser.json."
+    }
+  ],
+  "directBrowser": {
+    "status": "not_repeated",
+    "detail": "No direct browser interaction, screenshot or receipt was produced in this continuation. Prior manual.json records pointer-lock failure and blocked physical prop move/reset."
+  },
+  "permissionGatedReads": [
+    "docs/sources.md",
+    "docs/decisions.md",
+    "docs/quality.md",
+    "docs/kitchen.md",
+    "agents/task-template.md",
+    "apps/game/app/components/Workshop.client.vue"
+  ],
+  "priorEvidence": {
+    "automatedBrowser": "Playwright Chromium 158.0.8127.38",
+    "directBrowser": "VS Code Electron 43.8.10 / Chrome 150.0.7871.250",
+    "automatedCanonicalSha256BeforeAfter": "02b7f3583f909db1b4b0ad7e8f52c621da91bfa2deadebb3a90f4ff1918cfed4",
+    "directCanonicalSha256BeforeAfter": "749799b45ef7aabe958806a1f12158004815f14b786b2875e56def520992c5e4",
+    "normalSessionResources": {
+      "engines": 1,
+      "scenes": 1,
+      "meshes": 26,
+      "textures": 1,
+      "bodies": 4,
+      "inputs": 1,
+      "containers": 3,
+      "handles": 3,
+      "previewMessageListeners": 1
+    },
+    "normalAfterDisposal": "All reported resources and listeners were zero.",
+    "failureSessionResources": "Per-scenario live and after counts are in browser.json.",
+    "unresponsiveChildDisposal": "Unconfirmed; iframe removal was not treated as runtime disposal and no zero-resource receipt was emitted."
+  },
+  "repository": {
+    "branch": "master",
+    "head": "56a9ef9 init",
+    "gitStatusCommand": "git --no-pager status --short --branch",
+    "gitStatusExitCode": 0,
+    "workingTree": "EDT-012 source/evidence changes remain modified or untracked. Influent.zip is modified as a pre-existing change and was preserved.",
+    "commitsCreated": false
+  },
+  "acceptance": {
+    "EDT-012": "not verified; direct pointer-lock and physical prop move/reset checks remain blocked",
+    "QA-003": "not started; gated on EDT-012",
+    "laterTickets": "not started"
+  }
+}

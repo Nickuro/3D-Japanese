@@ -1,0 +1,2154 @@
+{
+  "format": "object-study-draft",
+  "schemaVersion": 1,
+  "sha256": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+  "draft": {
+    "schemaVersion": 1,
+    "structure": {
+      "schemaVersion": 1,
+      "worldId": "construction-ca38202d-4cd4-426d-aa8e-2ba728350322",
+      "revision": 67,
+      "height": 2.6,
+      "thickness": 0.15,
+      "floor": {
+        "id": "floor",
+        "x": -2,
+        "z": -2,
+        "width": 4,
+        "depth": 4,
+        "elevation": 0,
+        "thickness": 0.15,
+        "tile": 0.5,
+        "material": "tile"
+      },
+      "ceiling": {
+        "id": "ceiling",
+        "thickness": 0.15,
+        "material": "plaster"
+      },
+      "walls": [
+        {
+          "id": "wall-north",
+          "from": 0,
+          "to": 1,
+          "material": "plaster",
+          "openings": []
+        },
+        {
+          "id": "wall-east",
+          "from": 1,
+          "to": 2,
+          "material": "plaster",
+          "openings": []
+        },
+        {
+          "id": "wall-south",
+          "from": 2,
+          "to": 3,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "4c4395a7-49a6-4040-be7e-4da1fdb65460",
+              "kind": "Door",
+              "offset": 1.5,
+              "width": 1,
+              "sill": 0,
+              "height": 2.1
+            }
+          ]
+        },
+        {
+          "id": "wall-west",
+          "from": 3,
+          "to": 0,
+          "material": "plaster",
+          "openings": []
+        }
+      ]
+    },
+    "objects": {
+      "schemaVersion": 1,
+      "id": "construction-ca38202d-4cd4-426d-aa8e-2ba728350322",
+      "version": 1,
+      "name": "Room objects",
+      "description": "A table and a ceramic mug in kitchen daylight.",
+      "spawn": {
+        "position": [
+          0,
+          0.9,
+          1.55
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "environment": {
+        "lightingProfile": "workshop-day",
+        "gravity": [
+          0,
+          -9.81,
+          0
+        ]
+      },
+      "bounds": {
+        "minimum": [
+          -4,
+          -3,
+          -4
+        ],
+        "maximum": [
+          4,
+          5,
+          4
+        ]
+      },
+      "supportedLanguages": [],
+      "dependencies": [
+        {
+          "id": "kitchen.refrigerator",
+          "version": 1
+        },
+        {
+          "id": "kitchen.refrigerator-door",
+          "version": 1
+        },
+        {
+          "id": "kitchen.cupboard",
+          "version": 1
+        },
+        {
+          "id": "kitchen.cupboard-door",
+          "version": 1
+        },
+        {
+          "id": "kitchen.table",
+          "version": 1
+        },
+        {
+          "id": "kitchen.microwave",
+          "version": 1
+        },
+        {
+          "id": "kitchen.microwave-door",
+          "version": 1
+        },
+        {
+          "id": "kitchen.sink",
+          "version": 1
+        },
+        {
+          "id": "kitchen.faucet",
+          "version": 1
+        },
+        {
+          "id": "kitchen.drawer",
+          "version": 1
+        },
+        {
+          "id": "kitchen.chair",
+          "version": 1
+        },
+        {
+          "id": "kitchen.mug",
+          "version": 1
+        },
+        {
+          "id": "kitchen.drinking-glass",
+          "version": 1
+        },
+        {
+          "id": "kitchen.plate",
+          "version": 1
+        },
+        {
+          "id": "kitchen.rice-bowl",
+          "version": 1
+        },
+        {
+          "id": "kitchen.spoon",
+          "version": 1
+        },
+        {
+          "id": "kitchen.fork",
+          "version": 1
+        },
+        {
+          "id": "kitchen.chopsticks",
+          "version": 1
+        },
+        {
+          "id": "kitchen.kitchen-knife",
+          "version": 1
+        },
+        {
+          "id": "kitchen.cutting-board",
+          "version": 1
+        },
+        {
+          "id": "kitchen.pot",
+          "version": 1
+        },
+        {
+          "id": "kitchen.frying-pan",
+          "version": 1
+        },
+        {
+          "id": "kitchen.kettle",
+          "version": 1
+        }
+      ],
+      "entities": [
+        {
+          "id": "kitchen.refrigerator-1b92d8e4-dc16-4feb-95bc-6aaab76a0fa8",
+          "name": "refrigerator case",
+          "asset": {
+            "id": "kitchen.refrigerator",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -1.39,
+              0,
+              -1.57
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.72,
+              1.68,
+              0.68
+            ]
+          },
+          "volumes": [
+            {
+              "node": "VOLUME_storage",
+              "center": [
+                0,
+                0.924,
+                0
+              ],
+              "size": [
+                0.612,
+                1.26,
+                0.544
+              ]
+            }
+          ],
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "static",
+              "mass": 0,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "container",
+              "volumeNode": "VOLUME_storage"
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "refrigerator",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "refrigerator",
+            "fixed-target"
+          ]
+        },
+        {
+          "id": "kitchen.refrigerator-door-54817ad1-a798-4050-8ba9-575a6e83ddef",
+          "name": "refrigerator door",
+          "asset": {
+            "id": "kitchen.refrigerator-door",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -1.39,
+              0.003,
+              -1.206
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.72,
+              1.668,
+              0.094
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 2,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "assetHinge",
+              "node": "PART_door"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": false,
+              "allowThrowing": false,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "refrigerator",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "refrigerator"
+          ]
+        },
+        {
+          "id": "kitchen.cupboard-31973efb-99da-4e53-ba0b-ad91caa10747",
+          "name": "cupboard case",
+          "asset": {
+            "id": "kitchen.cupboard",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -0.55,
+              0,
+              -1.47
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.86,
+              1.14,
+              0.48
+            ]
+          },
+          "volumes": [
+            {
+              "node": "VOLUME_storage",
+              "center": [
+                0,
+                0.627,
+                0
+              ],
+              "size": [
+                0.731,
+                0.855,
+                0.384
+              ]
+            }
+          ],
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "static",
+              "mass": 0,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "container",
+              "volumeNode": "VOLUME_storage"
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "cupboard",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "cupboard",
+            "fixed-target"
+          ]
+        },
+        {
+          "id": "kitchen.cupboard-door-87658484-c84e-4709-b3e4-96039d1c198c",
+          "name": "cupboard door",
+          "asset": {
+            "id": "kitchen.cupboard-door",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -0.55,
+              0.003,
+              -1.206
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.86,
+              1.128,
+              0.0825
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 2,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "assetHinge",
+              "node": "PART_door"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": false,
+              "allowThrowing": false,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "cupboard",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "cupboard"
+          ]
+        },
+        {
+          "id": "kitchen.table-70f617e7-3480-4fe2-a73d-eb1c57d7e25e",
+          "name": "appliance counter",
+          "asset": {
+            "id": "kitchen.table",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              0.43,
+              0,
+              -1.53
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1.1,
+              0.72,
+              0.68
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "static",
+              "mass": 0,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "table",
+            "fixed-target"
+          ]
+        },
+        {
+          "id": "kitchen.table-70651b5f-ce07-4041-8502-0593d7f6e20b",
+          "name": "wash counter",
+          "asset": {
+            "id": "kitchen.table",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              1.53,
+              0,
+              -1.53
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1.1,
+              0.72,
+              0.68
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "static",
+              "mass": 0,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "table",
+            "fixed-target"
+          ]
+        },
+        {
+          "id": "kitchen.microwave-a3f245b3-8db8-465f-be5e-3619462f7495",
+          "name": "microwave case",
+          "asset": {
+            "id": "kitchen.microwave",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              0.36,
+              0.72,
+              -1.63
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.53,
+              0.33,
+              0.38
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "static",
+              "mass": 0,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "microwave",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "microwave",
+            "fixed-target"
+          ]
+        },
+        {
+          "id": "kitchen.microwave-door-8b7212f9-07bf-4756-ac95-7e012ad3a511",
+          "name": "microwave door",
+          "asset": {
+            "id": "kitchen.microwave-door",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              0.36,
+              0.723,
+              -1.416
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.53,
+              0.318,
+              0.064
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 2,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "assetHinge",
+              "node": "PART_door"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": false,
+              "allowThrowing": false,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "microwave",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "microwave"
+          ]
+        },
+        {
+          "id": "kitchen.sink-61eae183-534e-43e2-b1e2-fc811702e091",
+          "name": "sink",
+          "asset": {
+            "id": "kitchen.sink",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              1.48,
+              0.72,
+              -1.52
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.5,
+              0.16,
+              0.38
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "static",
+              "mass": 0,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "sink",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "sink",
+            "fixed-target"
+          ]
+        },
+        {
+          "id": "kitchen.faucet-3f20f2e6-b59c-4bf1-a60b-38a86ad12733",
+          "name": "faucet",
+          "asset": {
+            "id": "kitchen.faucet",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              1.49,
+              0.72,
+              -1.82
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.119,
+              0.262603,
+              0.1955
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "static",
+              "mass": 0,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "faucet",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "faucet",
+            "fixed-target"
+          ]
+        },
+        {
+          "id": "kitchen.drawer-27be4f5e-e8a8-4213-8fd8-e3cb39e783cc",
+          "name": "drawer",
+          "asset": {
+            "id": "kitchen.drawer",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              0.43,
+              0.47,
+              -1.5
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.58,
+              0.18,
+              0.4775
+            ]
+          },
+          "volumes": [
+            {
+              "node": "VOLUME_storage",
+              "center": [
+                0,
+                0.099,
+                0
+              ],
+              "size": [
+                0.49299999999999994,
+                0.135,
+                0.382
+              ]
+            }
+          ],
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 1.4,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "sliding",
+              "node": "root",
+              "axis": [
+                0,
+                0,
+                1
+              ],
+              "minDistance": 0,
+              "maxDistance": 0.32
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": false,
+              "allowThrowing": false,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "container",
+              "volumeNode": "VOLUME_storage"
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "drawer",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "drawer"
+          ]
+        },
+        {
+          "id": "kitchen.table-f575e233-da50-4a4c-bd9d-9ac8ff08d54a",
+          "name": "prep counter",
+          "asset": {
+            "id": "kitchen.table",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              1.4,
+              0,
+              -0.62
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1.1,
+              0.72,
+              0.68
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "static",
+              "mass": 0,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "table",
+            "fixed-target"
+          ]
+        },
+        {
+          "id": "kitchen.table-0a1e944d-5cbd-4eec-90f3-c6292aa2f2d4",
+          "name": "dining table",
+          "asset": {
+            "id": "kitchen.table",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -1.13,
+              0,
+              0.43
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1.1,
+              0.72,
+              0.68
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "static",
+              "mass": 0,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "table",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "table",
+            "fixed-target"
+          ]
+        },
+        {
+          "id": "kitchen.chair-88e929bb-4829-4f98-8e22-88507bee0811",
+          "name": "chair",
+          "asset": {
+            "id": "kitchen.chair",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -1.16,
+              0.003,
+              1.22
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.43,
+              0.825,
+              0.43
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 3,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "chair",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "chair"
+          ]
+        },
+        {
+          "id": "kitchen.mug-8a6c6fd0-04c3-45c6-8317-a6ae34ecf695",
+          "name": "shelf mug",
+          "asset": {
+            "id": "kitchen.mug",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -0.42,
+              0.5,
+              -1.44
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.136961,
+              0.105,
+              0.094
+            ]
+          },
+          "components": [
+            {
+              "type": "inspectable",
+              "conceptId": "mug",
+              "interactionDistance": 2.5
+            },
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.4,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "mug"
+          ]
+        },
+        {
+          "id": "kitchen.mug-3290a6df-c4af-4b82-a710-f5f5f55677b6",
+          "name": "table mug",
+          "asset": {
+            "id": "kitchen.mug",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -0.75,
+              0.724,
+              0.48
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.136961,
+              0.105,
+              0.094
+            ]
+          },
+          "components": [
+            {
+              "type": "inspectable",
+              "conceptId": "mug",
+              "interactionDistance": 2.5
+            },
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.4,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "mug"
+          ]
+        },
+        {
+          "id": "kitchen.drinking-glass-3da63bdc-d60d-48d5-8c80-c850c42a54d9",
+          "name": "tea glass",
+          "asset": {
+            "id": "kitchen.drinking-glass",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -1.09,
+              0.724,
+              0.25
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.084,
+              0.124,
+              0.084
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.4,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "drinking_glass",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "drinking_glass"
+          ]
+        },
+        {
+          "id": "kitchen.drinking-glass-c26f8f42-8d31-4880-9677-7e2c0609f976",
+          "name": "water glass",
+          "asset": {
+            "id": "kitchen.drinking-glass",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -1.37,
+              0.724,
+              0.22
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.084,
+              0.124,
+              0.084
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.4,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "drinking_glass",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "drinking_glass"
+          ]
+        },
+        {
+          "id": "kitchen.plate-236c0616-7917-4b8a-8be3-18a062807736",
+          "name": "dinner plate",
+          "asset": {
+            "id": "kitchen.plate",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -1.39,
+              0.724,
+              0.52
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.23,
+              0.022,
+              0.23
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.4,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "plate",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "plate"
+          ]
+        },
+        {
+          "id": "kitchen.plate-93d52fbd-3ff5-421c-9202-82a793c5adfb",
+          "name": "side plate",
+          "asset": {
+            "id": "kitchen.plate",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -1.08,
+              0.724,
+              0.57
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.23,
+              0.022,
+              0.23
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.4,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "plate",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "plate"
+          ]
+        },
+        {
+          "id": "kitchen.rice-bowl-e28ed38e-b8fe-48ac-ae87-e8e2871d753a",
+          "name": "rice bowl",
+          "asset": {
+            "id": "kitchen.rice-bowl",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -0.83,
+              0.724,
+              0.24
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.13,
+              0.067,
+              0.13
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.4,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "rice_bowl",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "rice_bowl"
+          ]
+        },
+        {
+          "id": "kitchen.rice-bowl-e14e499a-ecee-4afb-b024-61607b5c7c01",
+          "name": "shelf bowl",
+          "asset": {
+            "id": "kitchen.rice-bowl",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -0.78,
+              0.5,
+              -1.45
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.13,
+              0.067,
+              0.13
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.4,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "rice_bowl",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "rice_bowl"
+          ]
+        },
+        {
+          "id": "kitchen.spoon-457b3ca5-8b74-4a4d-b4da-97e078746de4",
+          "name": "spoon",
+          "asset": {
+            "id": "kitchen.spoon",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -0.38,
+              0.5,
+              -1.31
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.193,
+              0.015,
+              0.0378
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.2,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "spoon",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "spoon"
+          ]
+        },
+        {
+          "id": "kitchen.fork-59100a5c-c84c-4ca9-9f5e-824d78875d19",
+          "name": "fork",
+          "asset": {
+            "id": "kitchen.fork",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -0.7,
+              0.5,
+              -1.31
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.192,
+              0.01,
+              0.033
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.2,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "fork",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "fork"
+          ]
+        },
+        {
+          "id": "kitchen.chopsticks-5983db70-02a6-4053-b28f-e4ce55550a48",
+          "name": "chopsticks",
+          "asset": {
+            "id": "kitchen.chopsticks",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -0.82,
+              0.724,
+              0.68
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.230122,
+              0.007,
+              0.028999
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.2,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "chopsticks",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "chopsticks"
+          ]
+        },
+        {
+          "id": "kitchen.chopsticks-b103974b-f691-4f47-b0bb-752f48bcc68d",
+          "name": "spare chopsticks",
+          "asset": {
+            "id": "kitchen.chopsticks",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -1.39,
+              0.724,
+              0.7
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.230122,
+              0.007,
+              0.028999
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.2,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "chopsticks",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "chopsticks"
+          ]
+        },
+        {
+          "id": "kitchen.kitchen-knife-e8367a16-4784-44ab-81f5-c3ff1e12b22a",
+          "name": "kitchen knife",
+          "asset": {
+            "id": "kitchen.kitchen-knife",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              1.7,
+              0.746,
+              -0.54
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.2755,
+              0.018,
+              0.047
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.2,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "kitchen_knife",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "kitchen_knife"
+          ]
+        },
+        {
+          "id": "kitchen.cutting-board-9c3000d6-55be-4909-96d9-9c6946f05c81",
+          "name": "cutting board",
+          "asset": {
+            "id": "kitchen.cutting-board",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              1.65,
+              0.724,
+              -0.55
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.355,
+              0.018,
+              0.21
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.2,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "cutting_board",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "cutting_board"
+          ]
+        },
+        {
+          "id": "kitchen.pot-9ec95a18-4e06-48ae-9548-b758b3d4c9d0",
+          "name": "pot",
+          "asset": {
+            "id": "kitchen.pot",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              1.22,
+              0.724,
+              -0.73
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.273901,
+              0.105,
+              0.2
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.4,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "pot",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "pot"
+          ]
+        },
+        {
+          "id": "kitchen.frying-pan-9b14b558-4fd5-436b-ac3d-e218c2247f27",
+          "name": "frying pan",
+          "asset": {
+            "id": "kitchen.frying-pan",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              1.13,
+              0.724,
+              -0.44
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.375,
+              0.042,
+              0.23
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.4,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "frying_pan",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "frying_pan"
+          ]
+        },
+        {
+          "id": "kitchen.kettle-37aeea16-88f7-4be9-96f8-004b6b457d64",
+          "name": "kettle",
+          "asset": {
+            "id": "kitchen.kettle",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              0.77,
+              0.724,
+              -1.47
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.255402,
+              0.231,
+              0.2185
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 0.4,
+              "friction": 0.6,
+              "restitution": 0.02
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "grabbable",
+              "allowRotation": true,
+              "allowThrowing": true,
+              "maxHoldDistance": 2.8
+            },
+            {
+              "type": "resettable",
+              "resetWhenLost": true
+            },
+            {
+              "type": "inspectable",
+              "conceptId": "kettle",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": [
+            "kettle"
+          ]
+        }
+      ]
+    },
+    "assets": [
+      {
+        "id": "box",
+        "version": 1,
+        "sha256": null,
+        "parts": []
+      },
+      {
+        "id": "kitchen.chair",
+        "version": 1,
+        "sha256": "80bb86b8a7090f4c1c68f6a44e38302d35c3034b471d0d61982dc07e7b9b808c",
+        "parts": []
+      },
+      {
+        "id": "kitchen.chopsticks",
+        "version": 1,
+        "sha256": "44b4acf7498dd491118394ac57860271e77044c49d5477d29636c51d82cf5a0b",
+        "parts": []
+      },
+      {
+        "id": "kitchen.cupboard",
+        "version": 1,
+        "sha256": "99083c5e5377649b7044f6e564c82ca52d545d7108fe884c4c4ebede8ea702b3",
+        "parts": []
+      },
+      {
+        "id": "kitchen.cupboard-door",
+        "version": 1,
+        "sha256": "bbaee8520c25c75d97016ed05040d0a06a6913ebf5ec2df391dc4c15cdaeadb7",
+        "parts": [
+          {
+            "node": "PART_door",
+            "pivot": "PIVOT_door",
+            "collider": "COL_panel",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "limitsDegrees": [
+              -105,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kitchen.cutting-board",
+        "version": 1,
+        "sha256": "fbe4f074f0485be0a02c2d87cf851f54c01f6ad04cc450df0d2fee6afb8e7009",
+        "parts": []
+      },
+      {
+        "id": "kitchen.drawer",
+        "version": 1,
+        "sha256": "0258212f1b5c22b9c73b40581c6ce88c431c67fa9b2a90564fcffaf3409f8a9e",
+        "parts": []
+      },
+      {
+        "id": "kitchen.drinking-glass",
+        "version": 1,
+        "sha256": "50f1d6f389d53732e2e5a88f6b3ccb518d8b604ed3f6af1bc3680f7ea83b9d6f",
+        "parts": []
+      },
+      {
+        "id": "kitchen.faucet",
+        "version": 1,
+        "sha256": "7670d0b30db5f803ab4ff7adb6d09b4901512873bf2af634b8762a2e6fb6797e",
+        "parts": []
+      },
+      {
+        "id": "kitchen.fork",
+        "version": 1,
+        "sha256": "7fb27bd7c960e80ebdba63745e3ff70b47c7e1095b1dd71605a83ea067ccf721",
+        "parts": []
+      },
+      {
+        "id": "kitchen.frying-pan",
+        "version": 1,
+        "sha256": "295fbe1581972e6ece15e1fb019ecee4acdf3a233fec31e5dafd17e2501f9160",
+        "parts": []
+      },
+      {
+        "id": "kitchen.kettle",
+        "version": 1,
+        "sha256": "f619b6cb27ebd90a00d622da83ded5f11a6e5b5a66eb1e2ba84d0e010ec15ccf",
+        "parts": []
+      },
+      {
+        "id": "kitchen.kitchen-knife",
+        "version": 1,
+        "sha256": "3a2586821405193205e6d1327104d8d819e444b3132cc74ee0bf407ba11d4329",
+        "parts": []
+      },
+      {
+        "id": "kitchen.microwave",
+        "version": 1,
+        "sha256": "e3d00c48f3b171dc6c3b383caf175ec852cc7683e2c86712d2c27261bfd2cd27",
+        "parts": []
+      },
+      {
+        "id": "kitchen.microwave-door",
+        "version": 1,
+        "sha256": "9ea66393962e590ac89f3c6e50261713130f677df4df9faba2249f36ed1b41a1",
+        "parts": [
+          {
+            "node": "PART_door",
+            "pivot": "PIVOT_door",
+            "collider": "COL_panel",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "limitsDegrees": [
+              -105,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kitchen.mug",
+        "version": 1,
+        "sha256": "1cbfba346f2b0d18f16b3f8cb7482d281789ba4f0b4a8cb494f663736dfcf216",
+        "parts": []
+      },
+      {
+        "id": "kitchen.plate",
+        "version": 1,
+        "sha256": "9524c2ea8e613dce441b5ab332b05fb88391e88f9c409da4c8896cebe23f4dae",
+        "parts": []
+      },
+      {
+        "id": "kitchen.pot",
+        "version": 1,
+        "sha256": "530a3349b019ddd5ecfa5fc616dee49fe8e2aaf9d662cec3f85b2bdf90fb42e4",
+        "parts": []
+      },
+      {
+        "id": "kitchen.refrigerator",
+        "version": 1,
+        "sha256": "66e3f7ad931130f3f93100639e9dca64f3e7532f9faee77500429428ad6c3fa8",
+        "parts": []
+      },
+      {
+        "id": "kitchen.refrigerator-door",
+        "version": 1,
+        "sha256": "68111f88174da42ce5f300b316927f890d1bf42e6b4e6961ff959e1978b358cd",
+        "parts": [
+          {
+            "node": "PART_door",
+            "pivot": "PIVOT_door",
+            "collider": "COL_panel",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "limitsDegrees": [
+              -105,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kitchen.rice-bowl",
+        "version": 1,
+        "sha256": "453d76854157be5618d7b93f7fdc0bb94e7342a458c322e6a1de19414765c420",
+        "parts": []
+      },
+      {
+        "id": "kitchen.sink",
+        "version": 1,
+        "sha256": "b265dd79f8fe95dc1421464db7c86277321413a854636b060aa30e77e0c0341c",
+        "parts": []
+      },
+      {
+        "id": "kitchen.spoon",
+        "version": 1,
+        "sha256": "df4c5f57ab4ece4be151cb0b8917bce15c10864d173d507f85bf554391a295a0",
+        "parts": []
+      },
+      {
+        "id": "kitchen.table",
+        "version": 1,
+        "sha256": "e262dc2109c4625ec6afc0c2d74143fb727bccd255409c8183a0aa1ccef9ac60",
+        "parts": []
+      }
+    ]
+  }
+}

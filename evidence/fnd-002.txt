@@ -1,0 +1,1 @@
+pnpm typecheck passed on Node 24.22.3, TypeScript 5.9.3. Seeded packages/schemas/src/negative-probe.ts importing @room/runtime. Boundary checker exited 1 with the offending import. Removed seed.

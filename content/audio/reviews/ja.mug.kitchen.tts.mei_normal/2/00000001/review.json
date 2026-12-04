@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "reviewedAt": "2026-12-03T14:31:13.550Z",
+  "outcome": "draft",
+  "reviewer": "Copilot Japanese review subagent (AI; qualifications not independently verified)",
+  "reason": "AI review matched object, sense, written form, reading and gloss; this corrected version supersedes rejected v1, but no qualified human has listened for pronunciation, accent, naturalness or quality; keep draft.",
+  "pronunciation": {
+    "id": "ja.mug.kitchen.tts.mei_normal",
+    "version": 2,
+    "status": "draft",
+    "conceptId": "mug",
+    "lexemeId": "ja.mug",
+    "senseId": "ja.mug.1",
+    "packId": "ja-fixture",
+    "packVersion": 3,
+    "writtenForm": "マグカップ",
+    "reading": "まぐかっぷ",
+    "gloss": "drinking cup with a handle",
+    "locale": "ja-JP",
+    "source": "tts",
+    "provider": "Open JTalk 1.11 / MMDAgent",
+    "voiceId": "mei_normal",
+    "sourceSha256": "597da3352f127c312ade2e1b30ff211f3306d2d62b37028904daa1ff9073b736",
+    "sha256": "bdc2a13d276890e257be190f1568ab08b58fc9a547680c782583501f11d3c9c6",
+    "durationMs": 714.625,
+    "audioUrl": "kitchen/ja.mug-bdc2a13d2768.wav",
+    "rights": {
+      "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "document": "https://unpkg.com/openjtalk.js@3.0.6/LICENSE",
+      "basis": "Voice model license, Mei section; supplied attribution retained on this locally synthesized master.",
+      "changes": "Synthesized using the pinned written form for lexical disambiguation. Trimmed with 30 ms padding and peak-normalized to −3 dBFS."
+    }
+  }
+}

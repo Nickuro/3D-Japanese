@@ -1,0 +1,20 @@
+{
+  "frozenOfflineInstall": true,
+  "logs": [
+    {
+      "app": "game",
+      "status": 200,
+      "heading": "Physics compatibility spike"
+    },
+    {
+      "app": "editor",
+      "status": 200,
+      "heading": "World editor"
+    },
+    {
+      "app": "admin",
+      "status": 200,
+      "heading": "Content administration"
+    }
+  ]
+}

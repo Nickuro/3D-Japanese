@@ -1,0 +1,123 @@
+{
+  "ticket": "CNT-001",
+  "status": "verified",
+  "date": "2026-12-03",
+  "prerequisites": {
+    "AST-005": "verified",
+    "QA-003": "verified",
+    "RND-005": "verified"
+  },
+  "environment": {
+    "node": "v26.14.0",
+    "pnpm": "11.25.0",
+    "repositoryNodeRequirement": "24.22.x",
+    "browser": "Chrome 158.0.8127.107",
+    "platform": "Windows",
+    "editorViewport": "1440x960",
+    "appUrls": {
+      "game": "http://127.0.0.1:4360",
+      "editor": "http://127.0.0.1:4361"
+    }
+  },
+  "registry": {
+    "file": "apps/game/public/packs/ja-fixture-3.json",
+    "pack": "ja-fixture@3",
+    "concepts": 20,
+    "preferredJapaneseSenses": 20,
+    "englishGlosses": 20,
+    "conceptIdsMatchAuthoredKitchen": true
+  },
+  "editorBinding": {
+    "entryPoint": "editor component UI",
+    "schemaVersion": 1,
+    "stableWorldId": "construction-ca38202d-4cd4-426d-aa8e-2ba728350322",
+    "instances": 31,
+    "newBindings": 29,
+    "preexistingBindingsPreserved": 2,
+    "beforeSha256": "d57e1c8ba3d3a137a06054ccf528cf79f1fa3fdc1f702c1053a231613b7765f6",
+    "savedSha256": "72c50384ea745fb4299ace76e348d1366bf0a969beddcbea5cff42ab2fba3a6d",
+    "reopenedSha256": "72c50384ea745fb4299ace76e348d1366bf0a969beddcbea5cff42ab2fba3a6d",
+    "fullDocumentComparison": true,
+    "entityIdsChanged": false
+  },
+  "inspection": {
+    "status": "passed",
+    "expectedUniqueConcepts": 20,
+    "observedUniqueConcepts": 20,
+    "sessionDiscoveries": 20,
+    "wordReadingAndGlossAsserted": true,
+    "pageErrors": [],
+    "receipt": "browser.json"
+  },
+  "playExit": {
+    "draftBeforeSha256": "72c50384ea745fb4299ace76e348d1366bf0a969beddcbea5cff42ab2fba3a6d",
+    "draftAfterSha256": "72c50384ea745fb4299ace76e348d1366bf0a969beddcbea5cff42ab2fba3a6d",
+    "liveResources": {
+      "engines": 1,
+      "scenes": 1,
+      "meshes": 260,
+      "textures": 2,
+      "bodies": 40,
+      "inputs": 1,
+      "containers": 23,
+      "handles": 31,
+      "previewMessageListeners": 1
+    },
+    "afterExit": {
+      "engines": 0,
+      "scenes": 0,
+      "meshes": 0,
+      "textures": 0,
+      "bodies": 0,
+      "inputs": 0,
+      "containers": 0,
+      "handles": 0,
+      "previewMessageListeners": 0
+    },
+    "iframeReleased": true,
+    "editorMessageListenerReleased": true
+  },
+  "commands": [
+    {
+      "command": "node evidence/cnt-001/bind.mjs",
+      "exitCode": 0,
+      "result": "Editor UI binding, save, reopen and full-document comparison passed."
+    },
+    {
+      "command": "node evidence/cnt-001/play.mjs",
+      "exitCode": 0,
+      "result": "Kitchen physical checks, all 20 concept inspections, 20 discoveries, isolated Play exit, canonical hash preservation and zero-resource cleanup passed."
+    },
+    {
+      "command": "$env:GAME_URL='http://127.0.0.1:4361'; node tests/browser/editor-vocabulary.mjs",
+      "exitCode": 0,
+      "result": "Positive and negative vocabulary fixture validation passed."
+    },
+    {
+      "command": "$env:QA_EVIDENCE_DIR='evidence/cnt-001/editor-regression'; pnpm test:editor-regression",
+      "exitCode": 0,
+      "result": "Integrated editor regression passed with a separate evidence directory."
+    },
+    {
+      "command": "pnpm check",
+      "exitCode": 0,
+      "result": "Lint/boundaries, 29 unit tests, asset CLI cases, TypeScript/Vue checks and all three production builds passed. pnpm warned that Node v26.14.0 does not satisfy the repository Node 24.22.x engine requirement."
+    },
+    {
+      "command": "$env:QA_EVIDENCE_DIR='evidence/cnt-001/learning-checks'; pnpm test:learning",
+      "exitCode": 0,
+      "result": "Discoveries, audio-playback and hunt passed in both fresh passes (six browser scenario runs total)."
+    }
+  ],
+  "resolvedAttempt": {
+    "command": "node evidence/cnt-001/play.mjs",
+    "exitCode": 1,
+    "cause": "The updated expected-data tuple was destructured with one extra field, so the test expected the chair reading instead of the written form as the heading.",
+    "resolution": "Corrected tuple destructuring and reran the complete browser replay successfully."
+  },
+  "limitations": [
+    "Current verification used Node v26.14.0 rather than the repository-pinned 24.22.x runtime; the supported version was not changed.",
+    "Linguistic release sign-off and pronunciation coverage for all kitchen concepts remain separate acceptance work."
+  ],
+  "nextGate": "CNT-002 remains gated; no subsequent ticket is marked complete."
+}

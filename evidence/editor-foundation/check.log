@@ -1,0 +1,135 @@
+$ pnpm lint && pnpm test && pnpm typecheck && pnpm build
+$ oxlint --deny-warnings apps packages tools tests && node tools/boundaries.mjs
+$ vitest run && node tests/asset-cli.mjs
+
+ RUN  v5.1.2 C:/Users/Nich2/Documents/Influent
+
+
+ Test Files  6 passed (6)
+      Tests  27 passed (27)
+   Start at  17:02:15
+   Duration  6.71s (import 76%, tests 21%, transform 2%)
+
+valid exit 0 cylinder@2 verified
+door@2 verified
+missing licence exit 1 door licence: Invalid input: expected object, received undefined
+invalid node exit 1 door model: door@2 meshes.0.node: unresolved node MESH_absent
+absent collider exit 1 door colliders: Too small: expected array to have >=1 items
+door parts.0.collider: Unknown collider COL_door
+missing collider mesh exit 1 door model: door@2 colliders.0.node: unresolved node COL_absent
+$ tsc --noEmit && pnpm --filter "./apps/*" --workspace-concurrency=1 run typecheck
+Scope: 3 of 10 workspace projects
+$ nuxt typecheck
+$ nuxt typecheck
+$ nuxt typecheck
+[Vue] Resolve plugin path failed: vue-router/volar/sfc-route-blocks Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './volar/sfc-route-blocks' is not defined by "exports" in C:\Users\Nich2\Documents\Influent\apps\game\node_modules\vue-router\package.json
+    at exportsNotFound (node:internal/modules/esm/resolve:315:10)
+    at packageExportsResolve (node:internal/modules/esm/resolve:663:9)
+    at resolveExports (node:internal/modules/cjs/loader:754:36)
+    at Module._findPath (node:internal/modules/cjs/loader:821:31)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1557:27)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1169:12)
+    at resolve (node:internal/modules/helpers:175:31)
+    at resolvePlugins (C:\Users\Nich2\Documents\Influent\node_modules\.pnpm\@vue+language-core@3.3.14\node_modules\@vue\language-core\lib\compilerOptions.js:185:43)
+    at CompilerOptionsResolver.addConfig (C:\Users\Nich2\Documents\Influent\node_modules\.pnpm\@vue+language-core@3.3.14\node_modules\@vue\language-core\lib\compilerOptions.js:124:40) {
+  code: 'ERR_PACKAGE_PATH_NOT_EXPORTED'
+}
+$ pnpm --filter "./apps/*" --workspace-concurrency=1 run build
+Scope: 3 of 10 workspace projects
+$ nuxt build
+Building Nuxt for production...
+• Loading Nuxt config
+• Nuxt 4.7.0 (with Nitro 2.14.0, Vite 8.4.0 and Vue 3.5.46)
+• Setting up modules
+• Preparing app
+• Deploy target: node-server
+• Generating types
+• Building
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Bundling client
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Bundling server
+• Bundling nitro
+• Bundling nitro (7.75s · total 10.1s)
+* Client (vite) built in 390ms · 155.76 kB (59.00 kB gzip)
+  Server (vite) built in 270ms · 259.19 kB
+  Nitro (rollup) built in 4.99s · 1.64 MB
+* Build complete in 10.1s
+  config 675ms · modules 93ms · app 1.19s · types 435ms · build 7.76s
+* You can preview this build using npx nuxt preview
+$ nuxt build
+Building Nuxt for production...
+• Loading Nuxt config
+• Nuxt 4.7.0 (with Nitro 2.14.0, Vite 8.4.0 and Vue 3.5.46)
+• Setting up modules
+• Preparing app
+• Deploy target: node-server
+• Generating types
+• Building
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Bundling client
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Bundling server
+• Bundling nitro
+node_modules/.cache/nuxt/.nuxt/dist/server/server.mjs (6768:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+* esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+* will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/.cache/nuxt/.nuxt/dist/server/server.mjs" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+• Bundling nitro (8.94s · total 11.6s)
+* Client (vite) built in 604ms · 288.82 kB (94.71 kB gzip)
+  Server (vite) built in 453ms · 485.89 kB
+  Nitro (rollup) built in 6.42s · 1.87 MB
+* Build complete in 12.6s
+  config 699ms · modules 89ms · app 1.30s · types 571ms · build 9.96s
+* You can preview this build using npx nuxt preview
+$ nuxt build
+Building Nuxt for production...
+• Loading Nuxt config
+• Nuxt 4.7.0 (with Nitro 2.14.0, Vite 8.4.0 and Vue 3.5.46)
+• Setting up modules
+• Preparing app
+• Deploy target: node-server
+• Generating types
+• Building
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Bundling client
+
+ WARN  [plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Bundling server
+• Bundling nitro
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/assets-C-c0Kx4Z.js (1015:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+* esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+* will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/assets-C-c0Kx4Z.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+• Bundling nitro (11.9s · total 16.1s)
+* Client (vite) built in 3.64s · 10.60 MB (2.63 MB gzip)
+  Server (vite) built in 462ms · 464.41 kB
+  Nitro (rollup) built in 6.55s · 2.28 MB
+* Build complete in 17.2s
+  config 1.35s · modules 168ms · app 2.01s · types 710ms · build 12.9s
+* You can preview this build using npx nuxt preview

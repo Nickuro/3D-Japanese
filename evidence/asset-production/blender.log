@@ -1,0 +1,129 @@
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Nich2\\AppData\\Roaming\\Blender Foundation').
+11:23:20 | INFO: Data are loaded, start creating Blender stuff
+11:23:20 | INFO: Blender create Mesh node 0
+11:23:20 | INFO: Blender create Mesh node 1
+11:23:20 | INFO: glTF import finished in 0.01s
+Info: Saved as "door.blend"
+INFO Draco mesh compression is available, use library at C:\Users\Nich2\Documents\Influent\node_modules\.cache\blender-4.5.0-windows-x64\4.5\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+11:23:21 | INFO: Starting glTF 2.0 export
+11:23:21 | INFO: Extracting primitive: Mesh_0
+11:23:21 | INFO: Primitives created: 1
+11:23:21 | INFO: Extracting primitive: Mesh_1
+11:23:21 | INFO: Primitives created: 1
+11:23:21 | INFO: Finished glTF 2.0 export in 0.009996414184570312 s
+
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Nich2\\AppData\\Roaming\\Blender Foundation').
+11:23:21 | INFO: Data are loaded, start creating Blender stuff
+11:23:21 | INFO: Blender create Mesh node Mesh_0
+11:23:21 | INFO: Blender create Mesh node Mesh_1
+11:23:21 | INFO: glTF import finished in 0.01s
+{
+  "blender": "4.5.0",
+  "units": "Blender XYZ metres",
+  "before": {
+    "panel": [
+      [
+        -0.6449999809265137,
+        -0.03999999910593033,
+        -0.6800000071525574
+      ],
+      [
+        0.6449999809265137,
+        0.03999999910593033,
+        0.6800000071525574
+      ]
+    ],
+    "collider": [
+      [
+        -0.6449999809265137,
+        -0.03999999910593033,
+        -0.6800000071525574
+      ],
+      [
+        0.6449999809265137,
+        0.03999999910593033,
+        0.6800000071525574
+      ]
+    ],
+    "pull": [
+      [
+        0.3903000056743622,
+        -0.11999999731779099,
+        -0.10999999940395355
+      ],
+      [
+        0.4353000223636627,
+        -0.03999999910593033,
+        0.10999999940395355
+      ]
+    ],
+    "pivot": [
+      -0.6449999809265137,
+      0.0,
+      0.0
+    ],
+    "parts": [
+      "COL_door",
+      "MESH_panel",
+      "MESH_pull",
+      "PART_door",
+      "PIVOT_door",
+      "ROOT"
+    ]
+  },
+  "reimport": {
+    "panel": [
+      [
+        -0.6449999809265137,
+        -0.03999999910593033,
+        -0.6800000071525574
+      ],
+      [
+        0.6449999809265137,
+        0.03999999910593033,
+        0.6800000071525574
+      ]
+    ],
+    "collider": [
+      [
+        -0.6449999809265137,
+        -0.03999999910593033,
+        -0.6800000071525574
+      ],
+      [
+        0.6449999809265137,
+        0.03999999910593033,
+        0.6800000071525574
+      ]
+    ],
+    "pull": [
+      [
+        0.3903000056743622,
+        -0.11999999731779099,
+        -0.10999999940395355
+      ],
+      [
+        0.4353000223636627,
+        -0.03999999910593033,
+        0.10999999940395355
+      ]
+    ],
+    "pivot": [
+      -0.6449999809265137,
+      0.0,
+      0.0
+    ],
+    "parts": [
+      "COL_door",
+      "MESH_panel",
+      "MESH_pull",
+      "PART_door",
+      "PIVOT_door",
+      "ROOT"
+    ]
+  },
+  "sha256": "b63fd5d91d46f762bb4823855d11fc6bd7fd509cca68067f628b949902138414"
+}
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+
+Blender quit

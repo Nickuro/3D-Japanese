@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "reviewedAt": "2026-12-02T14:23:52.792Z",
+  "outcome": "draft",
+  "reviewer": "Codex (audio production)",
+  "reason": "Technical ingest passed. Japanese reading, pace and accent await linguistic review.",
+  "pronunciation": {
+    "id": "ja.plate.tts.mei_normal",
+    "lexemeId": "ja.plate",
+    "senseId": "ja.plate.1",
+    "packId": "ja-kitchen-audio-fixture",
+    "packVersion": 1,
+    "writtenForm": "皿",
+    "reading": "さら",
+    "locale": "ja-JP",
+    "source": "tts",
+    "provider": "Open JTalk 1.11 / MMDAgent",
+    "voiceId": "mei_normal",
+    "version": 1,
+    "status": "draft",
+    "audioUrl": "masters/ja.plate.tts.mei_normal-v1.wav",
+    "rights": {
+      "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "document": "https://unpkg.com/openjtalk.js@3.0.6/LICENSE",
+      "basis": "Voice model license, Mei section; supplied attribution retained on this locally synthesized master.",
+      "changes": "Synthesized from the plate lexeme, trimmed, peak normalized and tagged."
+    },
+    "sourceSha256": "a61233d9726305de61d0425ca896f7017b1bd48d0d09b1a8af51041a0bbd5bb9",
+    "durationMs": 416.0208333333333,
+    "sha256": "db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1"
+  }
+}

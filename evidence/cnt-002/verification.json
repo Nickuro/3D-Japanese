@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-03",
+  "ticket": "CNT-002",
+  "status": "blocked",
+  "repository": {
+    "branch": "master",
+    "head": "bf7c873",
+    "stagedChanges": 0,
+    "committed": false
+  },
+  "environment": {
+    "node": "v26.14.0",
+    "pnpm": "11.25.0",
+    "browser": "Chrome 158.0.8127.107",
+    "platform": "Windows",
+    "repositoryNodePin": "24.22.x",
+    "nodePinChanged": false
+  },
+  "review": {
+    "aiSubagentAudit": "completed",
+    "credentialedHumanReviewer": "not available",
+    "qualifiedHumanAudioSignoff": "blocked",
+    "auditoryQualityReviewed": false,
+    "tableReadingConfirmation": "pending; pack has てーぶる while kitchen inventory lists テーブル",
+    "v1Rejected": [
+      "cupboard",
+      "mug",
+      "plate",
+      "refrigerator",
+      "sink"
+    ],
+    "correctedV2Drafts": [
+      "cupboard",
+      "mug",
+      "plate",
+      "refrigerator",
+      "sink"
+    ],
+    "currentClipDraftDecisionsRecorded": 20,
+    "rightsSnapshotsRecorded": 20
+  },
+  "kitchen": {
+    "pack": "ja-fixture@3",
+    "physicalInstances": 31,
+    "concepts": 20,
+    "inspectableInstances": 28,
+    "counterSurfaceBindingsRemoved": 3,
+    "onlyDiningTableBoundToTableConcept": true,
+    "entityIdsPreserved": true,
+    "beforeSha256": "d57e1c8ba3d3a137a06054ccf528cf79f1fa3fdc1f702c1053a231613b7765f6",
+    "savedSha256": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+    "reopenedSha256": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+    "playExitSha256": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2"
+  },
+  "browser": {
+    "inspections": 20,
+    "pronunciationControlPlays": 20,
+    "allReachedPlayingAndEnded": true,
+    "rightsDisplayed": 20,
+    "pageErrors": 0,
+    "testOnlyCatalogApprovals": true,
+    "productionReviewSelectorCandidates": 0,
+    "previewResourceCounts": {
+      "baseline": {
+        "engines": 0,
+        "scenes": 0,
+        "meshes": 0,
+        "textures": 0,
+        "bodies": 0,
+        "inputs": 0,
+        "containers": 0,
+        "handles": 0,
+        "previewMessageListeners": 1
+      },
+      "live": {
+        "engines": 1,
+        "scenes": 1,
+        "meshes": 260,
+        "textures": 2,
+        "bodies": 40,
+        "inputs": 1,
+        "containers": 23,
+        "handles": 31,
+        "previewMessageListeners": 1
+      },
+      "after": {
+        "engines": 0,
+        "scenes": 0,
+        "meshes": 0,
+        "textures": 0,
+        "bodies": 0,
+        "inputs": 0,
+        "containers": 0,
+        "handles": 0,
+        "previewMessageListeners": 0
+      },
+      "runtimeDisposal": "confirmed by GameRuntime.dispose and zero resource counters",
+      "editorMessageListenerReleased": true,
+      "iframeReleased": true
+    }
+  },
+  "commands": [
+    {
+      "command": "node --check evidence/cnt-002/rebind.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node --check evidence/cnt-002/audition.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node --check evidence/cnt-001/play.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node evidence/cnt-002/rebind.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node evidence/cnt-001/play.mjs --review-candidates",
+      "exitCode": 0
+    },
+    {
+      "command": "node tests/audio-review.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node tools/audio/review.mjs select",
+      "exitCode": 0,
+      "result": "No release candidates"
+    }
+  ],
+  "limitation": "AI review and browser-ended events do not establish qualified human judgment of Japanese pronunciation, accent, naturalness or audio quality. The test-only catalog does not release clips."
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "door",
+    "version": 3,
+    "title": "Hinged cabinet door",
+    "model": "/fixtures/door-v3.glb",
+    "sha256": "b63fd5d91d46f762bb4823855d11fc6bd7fd509cca68067f628b949902138414",
+    "dimensions": [
+      1.29,
+      1.36,
+      0.08
+    ],
+    "meshes": [
+      {
+        "node": "MESH_panel",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_pull",
+        "profile": "metal"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_door",
+        "shape": "box"
+      }
+    ],
+    "pivot": "PIVOT_door",
+    "parts": [
+      {
+        "node": "PART_door",
+        "pivot": "PIVOT_door",
+        "collider": "COL_door",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "limitsDegrees": [
+          -105,
+          0
+        ]
+      }
+    ],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/door.blend",
+      "history": "Imported project door@2 into a metric Blender scene and re-exported as GLB."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  }
+]

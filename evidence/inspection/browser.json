@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03T07:28:46.053Z",
+  "browser": "158.0.8127.107",
+  "node": "v24.22.3",
+  "url": "http://127.0.0.1:4369",
+  "world": "workshop@4",
+  "pack": "ja-fixture@2",
+  "observations": [
+    {
+      "action": "Look at mug",
+      "count": "Discoveries 0",
+      "visible": "mug · Inspect"
+    },
+    {
+      "action": "Grab mug",
+      "count": "Discoveries 0",
+      "visible": "mug · Held · Inspect"
+    },
+    {
+      "action": "Pack unavailable during inspection",
+      "count": "Discoveries 0",
+      "visible": "Held object · mug\n\nEntry unavailable. Error: Japanese pack request failed (HTTP 503)\n\nRetry lookupClose inspection"
+    },
+    {
+      "action": "Explicit inspection",
+      "count": "Discoveries 1",
+      "visible": "Held object · mug\nマグカップ\n\nまぐかっぷ\n\ndrinking cup with a handle\n\nnoun · drinkware\n\nPronunciation unavailable.\n\nClose inspection"
+    },
+    {
+      "action": "Resume holding",
+      "count": "Discoveries 1",
+      "visible": "mug · Held · Inspect"
+    },
+    {
+      "action": "Explicit inspection",
+      "count": "Discoveries 1",
+      "visible": "Held object · mug\nマグカップ\n\nまぐかっぷ\n\ndrinking cup with a handle\n\nnoun · drinkware\n\nPronunciation unavailable.\n\nClose inspection"
+    },
+    {
+      "action": "Look at fixed worktop",
+      "count": "Discoveries 1",
+      "visible": "worktop · Fixed · Inspect"
+    },
+    {
+      "action": "Attempt to grab fixed worktop",
+      "count": "Discoveries 1",
+      "visible": "worktop · Fixed · Inspect"
+    },
+    {
+      "action": "Explicit inspection",
+      "count": "Discoveries 2",
+      "visible": "Aimed object · worktop\nテーブル\n\nてーぶる\n\ntable\n\nnoun · furniture\n\nPronunciation unavailable.\n\nClose inspection"
+    },
+    {
+      "action": "Resume at fixed worktop",
+      "count": "Discoveries 2",
+      "visible": "worktop · Fixed · Inspect"
+    }
+  ],
+  "studyV1Lookup": true,
+  "errors": []
+}

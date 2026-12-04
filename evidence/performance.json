@@ -1,0 +1,31 @@
+{
+  "browser": "158.0.8127.38",
+  "cpu": "13th Gen Intel(R) Core(TM) i7-1355U",
+  "ramGiB": 31.640911102294922,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "world": "workshop@1",
+  "startup": {
+    "canvas": [
+      1920,
+      972
+    ],
+    "gpu": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x0000A7A1) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "coldTransferBytes": 9733239
+  },
+  "explore": {
+    "seconds": 6.014699999999999,
+    "frames": 361,
+    "medianFps": 59.88023952095874,
+    "p95FrameMs": 16.899999999999636
+  },
+  "contacts": {
+    "seconds": 6.0147,
+    "frames": 361,
+    "medianFps": 59.880239520962,
+    "p95FrameMs": 16.899999999999636
+  },
+  "errors": []
+}

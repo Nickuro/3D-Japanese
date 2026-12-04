@@ -1,0 +1,204 @@
+{
+  "started": "2026-12-03T01:24:44.588Z",
+  "browser": "158.0.8127.107",
+  "node": "v24.22.3",
+  "input": "Operator-directed headed Chrome session, separate draft. Browser mouse clicks, drags, keyboard, file download and load.",
+  "built": {
+    "schemaVersion": 1,
+    "worldId": "construction-0e264c9f-9dd3-4476-9078-46d960e7a88e",
+    "revision": 3,
+    "floor": {
+      "x": -2,
+      "z": -2,
+      "width": 4,
+      "depth": 4,
+      "elevation": 0,
+      "thickness": 0.15,
+      "tile": 0.5,
+      "material": "tile",
+      "id": "floor"
+    },
+    "walls": [
+      {
+        "id": "wall-north",
+        "from": 0,
+        "to": 1,
+        "openings": [],
+        "material": "plaster"
+      }
+    ],
+    "height": 2.6,
+    "thickness": 0.15,
+    "ceiling": null
+  },
+  "wallUndo": [],
+  "wallRedo": [
+    {
+      "id": "wall-north",
+      "from": 0,
+      "to": 1,
+      "openings": [],
+      "material": "plaster"
+    }
+  ],
+  "table": "kitchen.table-2b1ec24d-cd20-4499-8eb7-0f257a8a26b8",
+  "mug": "kitchen.mug-972e8ca9-491b-42a8-bb33-a68587c7d523",
+  "grid": [
+    0.75,
+    1,
+    0
+  ],
+  "contact": "kitchen.table-2b1ec24d-cd20-4499-8eb7-0f257a8a26b8 / MESH_top · plane 0.260985, 0.720000, 0.015060 m · normal 0.0000, 1.0000, 0.0000",
+  "surface": [
+    0.26098453998565674,
+    0.7200000286102295,
+    0.015060331672430038
+  ],
+  "undo": [
+    0.75,
+    1,
+    0
+  ],
+  "redo": [
+    0.26098453998565674,
+    0.7200000286102295,
+    0.015060331672430038
+  ],
+  "hashes": {
+    "saved": "71d52238cdff9aedce897cfc13818a485b35bf7078239d10c8252149fb45e95a",
+    "reloaded": "71d52238cdff9aedce897cfc13818a485b35bf7078239d10c8252149fb45e95a",
+    "afterExit": "71d52238cdff9aedce897cfc13818a485b35bf7078239d10c8252149fb45e95a"
+  },
+  "emptyAfterRefresh": {
+    "schemaVersion": 1,
+    "worldId": "construction-1488f95b-771c-4f2d-8dec-642b3a59afd1",
+    "revision": 1,
+    "floor": null,
+    "walls": [],
+    "height": 2.6,
+    "thickness": 0.15,
+    "ceiling": null
+  },
+  "reloadedDocumentIdentical": true,
+  "start": {
+    "locked": true,
+    "player": [
+      0,
+      0.9,
+      0
+    ],
+    "models": [
+      "kitchen.table-2b1ec24d-cd20-4499-8eb7-0f257a8a26b8",
+      "kitchen.mug-972e8ca9-491b-42a8-bb33-a68587c7d523"
+    ]
+  },
+  "moved": {
+    "locked": true,
+    "player": [
+      0.6666666666666665,
+      0.9,
+      0
+    ],
+    "models": [
+      "kitchen.table-2b1ec24d-cd20-4499-8eb7-0f257a8a26b8",
+      "kitchen.mug-972e8ca9-491b-42a8-bb33-a68587c7d523"
+    ]
+  },
+  "play": {
+    "before": "71d52238cdff9aedce897cfc13818a485b35bf7078239d10c8252149fb45e95a",
+    "after": "71d52238cdff9aedce897cfc13818a485b35bf7078239d10c8252149fb45e95a",
+    "viewBefore": {
+      "workspace": "objects",
+      "selection": "kitchen.mug-972e8ca9-491b-42a8-bb33-a68587c7d523",
+      "camera": {
+        "alpha": 1.24,
+        "beta": 1.22,
+        "radius": 3.6,
+        "target": [
+          0,
+          0.49,
+          0
+        ]
+      },
+      "history": "{\"future\":[],\"past\":[]}",
+      "assetReferences": [
+        {
+          "id": "kitchen.mug",
+          "version": 1
+        },
+        {
+          "id": "kitchen.table",
+          "version": 1
+        }
+      ]
+    },
+    "viewAfter": {
+      "workspace": "objects",
+      "selection": "kitchen.mug-972e8ca9-491b-42a8-bb33-a68587c7d523",
+      "camera": {
+        "alpha": 1.24,
+        "beta": 1.22,
+        "radius": 3.6,
+        "target": [
+          0,
+          0.49,
+          0
+        ]
+      },
+      "history": "{\"future\":[],\"past\":[]}",
+      "assetReferences": [
+        {
+          "id": "kitchen.mug",
+          "version": 1
+        },
+        {
+          "id": "kitchen.table",
+          "version": 1
+        }
+      ]
+    },
+    "resources": {
+      "baseline": {
+        "engines": 0,
+        "scenes": 0,
+        "meshes": 0,
+        "textures": 0,
+        "bodies": 0,
+        "inputs": 0,
+        "containers": 0,
+        "handles": 0,
+        "previewMessageListeners": 1
+      },
+      "live": {
+        "engines": 1,
+        "scenes": 1,
+        "meshes": 19,
+        "textures": 2,
+        "bodies": 3,
+        "inputs": 1,
+        "containers": 2,
+        "handles": 2,
+        "previewMessageListeners": 1
+      },
+      "after": {
+        "engines": 0,
+        "scenes": 0,
+        "meshes": 0,
+        "textures": 0,
+        "bodies": 0,
+        "inputs": 0,
+        "containers": 0,
+        "handles": 0,
+        "previewMessageListeners": 0
+      },
+      "runtimeDisposal": "confirmed by GameRuntime.dispose and zero resource counters"
+    },
+    "error": "",
+    "fault": null,
+    "checkpoint": "",
+    "editorMessageListenerReleased": true,
+    "iframeReleased": true
+  },
+  "afterExitDocumentIdentical": true,
+  "iframeCount": 0
+}

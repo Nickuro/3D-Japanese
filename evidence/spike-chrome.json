@@ -1,0 +1,24 @@
+{
+  "browser": "158.0.8127.38",
+  "node": "v24.22.3",
+  "gpu": {
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x0000A7A1) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "samples": [
+    0.251,
+    0.25,
+    0.25
+  ],
+  "wasm": [
+    {
+      "status": 200,
+      "mime": "text/javascript"
+    },
+    {
+      "status": 200,
+      "mime": "application/wasm"
+    }
+  ],
+  "errors": []
+}

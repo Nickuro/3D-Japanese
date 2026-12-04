@@ -1,0 +1,140 @@
+[
+  {
+    "id": "kitchen.refrigerator-door",
+    "version": 1,
+    "sha256": "68111f88174da42ce5f300b316927f890d1bf42e6b4e6961ff959e1978b358cd",
+    "concept": "refrigerator"
+  },
+  {
+    "id": "kitchen.refrigerator",
+    "version": 1,
+    "sha256": "66e3f7ad931130f3f93100639e9dca64f3e7532f9faee77500429428ad6c3fa8",
+    "concept": "refrigerator"
+  },
+  {
+    "id": "kitchen.microwave-door",
+    "version": 1,
+    "sha256": "9ea66393962e590ac89f3c6e50261713130f677df4df9faba2249f36ed1b41a1",
+    "concept": "microwave"
+  },
+  {
+    "id": "kitchen.microwave",
+    "version": 1,
+    "sha256": "e3d00c48f3b171dc6c3b383caf175ec852cc7683e2c86712d2c27261bfd2cd27",
+    "concept": "microwave"
+  },
+  {
+    "id": "kitchen.cupboard-door",
+    "version": 1,
+    "sha256": "bbaee8520c25c75d97016ed05040d0a06a6913ebf5ec2df391dc4c15cdaeadb7",
+    "concept": "cupboard"
+  },
+  {
+    "id": "kitchen.cupboard",
+    "version": 1,
+    "sha256": "99083c5e5377649b7044f6e564c82ca52d545d7108fe884c4c4ebede8ea702b3",
+    "concept": "cupboard"
+  },
+  {
+    "id": "kitchen.drinking-glass",
+    "version": 1,
+    "sha256": "50f1d6f389d53732e2e5a88f6b3ccb518d8b604ed3f6af1bc3680f7ea83b9d6f",
+    "concept": "drinking_glass"
+  },
+  {
+    "id": "kitchen.mug",
+    "version": 1,
+    "sha256": "1cbfba346f2b0d18f16b3f8cb7482d281789ba4f0b4a8cb494f663736dfcf216",
+    "concept": "mug"
+  },
+  {
+    "id": "kitchen.plate",
+    "version": 1,
+    "sha256": "9524c2ea8e613dce441b5ab332b05fb88391e88f9c409da4c8896cebe23f4dae",
+    "concept": "plate"
+  },
+  {
+    "id": "kitchen.rice-bowl",
+    "version": 1,
+    "sha256": "453d76854157be5618d7b93f7fdc0bb94e7342a458c322e6a1de19414765c420",
+    "concept": "rice_bowl"
+  },
+  {
+    "id": "kitchen.frying-pan",
+    "version": 1,
+    "sha256": "295fbe1581972e6ece15e1fb019ecee4acdf3a233fec31e5dafd17e2501f9160",
+    "concept": "frying_pan"
+  },
+  {
+    "id": "kitchen.pot",
+    "version": 1,
+    "sha256": "530a3349b019ddd5ecfa5fc616dee49fe8e2aaf9d662cec3f85b2bdf90fb42e4",
+    "concept": "pot"
+  },
+  {
+    "id": "kitchen.kettle",
+    "version": 1,
+    "sha256": "f619b6cb27ebd90a00d622da83ded5f11a6e5b5a66eb1e2ba84d0e010ec15ccf",
+    "concept": "kettle"
+  },
+  {
+    "id": "kitchen.spoon",
+    "version": 1,
+    "sha256": "df4c5f57ab4ece4be151cb0b8917bce15c10864d173d507f85bf554391a295a0",
+    "concept": "spoon"
+  },
+  {
+    "id": "kitchen.fork",
+    "version": 1,
+    "sha256": "7fb27bd7c960e80ebdba63745e3ff70b47c7e1095b1dd71605a83ea067ccf721",
+    "concept": "fork"
+  },
+  {
+    "id": "kitchen.chopsticks",
+    "version": 1,
+    "sha256": "44b4acf7498dd491118394ac57860271e77044c49d5477d29636c51d82cf5a0b",
+    "concept": "chopsticks"
+  },
+  {
+    "id": "kitchen.kitchen-knife",
+    "version": 1,
+    "sha256": "3a2586821405193205e6d1327104d8d819e444b3132cc74ee0bf407ba11d4329",
+    "concept": "kitchen_knife"
+  },
+  {
+    "id": "kitchen.cutting-board",
+    "version": 1,
+    "sha256": "fbe4f074f0485be0a02c2d87cf851f54c01f6ad04cc450df0d2fee6afb8e7009",
+    "concept": "cutting_board"
+  },
+  {
+    "id": "kitchen.sink",
+    "version": 1,
+    "sha256": "b265dd79f8fe95dc1421464db7c86277321413a854636b060aa30e77e0c0341c",
+    "concept": "sink"
+  },
+  {
+    "id": "kitchen.faucet",
+    "version": 1,
+    "sha256": "7670d0b30db5f803ab4ff7adb6d09b4901512873bf2af634b8762a2e6fb6797e",
+    "concept": "faucet"
+  },
+  {
+    "id": "kitchen.drawer",
+    "version": 1,
+    "sha256": "0258212f1b5c22b9c73b40581c6ce88c431c67fa9b2a90564fcffaf3409f8a9e",
+    "concept": "drawer"
+  },
+  {
+    "id": "kitchen.table",
+    "version": 1,
+    "sha256": "e262dc2109c4625ec6afc0c2d74143fb727bccd255409c8183a0aa1ccef9ac60",
+    "concept": "table"
+  },
+  {
+    "id": "kitchen.chair",
+    "version": 1,
+    "sha256": "80bb86b8a7090f4c1c68f6a44e38302d35c3034b471d0d61982dc07e7b9b808c",
+    "concept": "chair"
+  }
+]

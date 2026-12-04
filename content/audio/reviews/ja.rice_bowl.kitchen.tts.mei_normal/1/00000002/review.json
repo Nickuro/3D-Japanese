@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "revision": 2,
+  "reviewedAt": "2026-12-03T15:15:02.383Z",
+  "outcome": "verified",
+  "reviewer": "Myself",
+  "reason": "Approved after listening",
+  "pronunciation": {
+    "id": "ja.rice_bowl.kitchen.tts.mei_normal",
+    "version": 1,
+    "status": "draft",
+    "conceptId": "rice_bowl",
+    "lexemeId": "ja.rice_bowl",
+    "senseId": "ja.rice_bowl.1",
+    "packId": "ja-fixture",
+    "packVersion": 3,
+    "writtenForm": "茶碗",
+    "reading": "ちゃわん",
+    "gloss": "rice bowl",
+    "locale": "ja-JP",
+    "source": "tts",
+    "provider": "Open JTalk 1.11 / MMDAgent",
+    "voiceId": "mei_normal",
+    "sourceSha256": "2f2ea43a77e6d70eb477a70877b88a1eefc197e48391ee1363d3846571142cc9",
+    "sha256": "febb0ff90f3bf3cdd7c8f377726be286759f1cdd3672673c4986abbfa35b4c5f",
+    "durationMs": 370.9166666666667,
+    "audioUrl": "kitchen/ja.rice_bowl-febb0ff90f3b.wav",
+    "rights": {
+      "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "document": "https://unpkg.com/openjtalk.js@3.0.6/LICENSE",
+      "basis": "Voice model license, Mei section; supplied attribution retained on this locally synthesized master.",
+      "changes": "Synthesized from the pinned Japanese reading. Trimmed with 30 ms padding and peak-normalized to −3 dBFS."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+• Starting Nuxt...
+• Nuxt 4.7.0 (with Nitro 2.14.0, Vite 8.4.0 and Vue 3.5.46)
+
+  ➜ Local:    http://127.0.0.1:3226/
+  ➜ Network:  use --host to expose
+
+• Setting up modules
+• Preparing app
+• Generating types
+• Bundling app
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+√ Vite client built in 102ms
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead. (x2)
+
+√ Vite server built in 34ms
+• Building server
+• Building server (2.66s · total 6.12s)
+[nitro] √ Nuxt Nitro server built in 2567ms
+* Ready in 6.15s  → http://127.0.0.1:3226/
+  config 785ms · modules 142ms · app 1.18s · types 639ms · bundle 711ms · server 2.69s

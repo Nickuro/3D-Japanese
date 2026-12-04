@@ -1,0 +1,32 @@
+{
+  "name": "language-game",
+  "private": true,
+  "scripts": {
+    "assets:validate": "node tools/assets/validate.mjs",
+    "dev:game": "pnpm --filter @room/game dev",
+    "dev:editor": "pnpm --filter @room/editor dev",
+    "dev:admin": "pnpm --filter @room/admin dev",
+    "typecheck": "tsc --noEmit && pnpm --filter \"./apps/*\" --workspace-concurrency=1 run typecheck",
+    "lint": "oxlint --deny-warnings apps packages tools tests && node tools/boundaries.mjs",
+    "test": "vitest run && node tests/asset-cli.mjs",
+    "build": "pnpm --filter \"./apps/*\" --workspace-concurrency=1 run build",
+    "check": "pnpm lint && pnpm test && pnpm typecheck && pnpm build",
+    "test:e2e": "node evidence/renderer-check.mjs && node tests/browser/foundation.mjs && node tests/browser/controls.mjs && node tests/browser/grab.mjs && node tests/browser/articulation.mjs && node tests/browser/drags.mjs",
+    "test:editor-regression": "node tests/browser/editor-regression.mjs",
+    "test:editor-play": "node tests/browser/editor-play.mjs",
+    "test:learning": "node tests/browser/learning.mjs",
+    "test:rendering": "node tests/browser/asset-records.mjs && node tests/browser/models.mjs && node tests/browser/materials.mjs && node tests/browser/outlines.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "oxlint": "1.95.0",
+    "playwright-core": "1.65.1",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2",
+    "vue-tsc": "3.3.14"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": "24.22.x"
+  }
+}

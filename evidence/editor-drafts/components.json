@@ -1,0 +1,83 @@
+{
+  "browser": "158.0.8127.38",
+  "entities": {
+    "door": {
+      "id": "kitchen.cupboard-door-bbbad24e-c6d8-49eb-8e2f-cf31b14ae3d1",
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "dynamic",
+          "mass": 1,
+          "friction": 0.7,
+          "restitution": 0
+        },
+        {
+          "type": "assetPhysics"
+        },
+        {
+          "type": "assetHinge",
+          "node": "PART_door"
+        }
+      ]
+    },
+    "drawer": {
+      "id": "kitchen.drawer-204418fc-be3c-48fd-bf08-283dbd7adfda",
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "dynamic",
+          "mass": 1,
+          "friction": 0.7,
+          "restitution": 0
+        },
+        {
+          "type": "sliding",
+          "node": "root",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "minDistance": 0,
+          "maxDistance": 0.37
+        },
+        {
+          "type": "container",
+          "volumeNode": "VOLUME_storage"
+        }
+      ]
+    },
+    "mug": {
+      "id": "kitchen.mug-f331cc00-352f-483b-82bc-3fcabef32ae7",
+      "components": [
+        {
+          "type": "inspectable",
+          "conceptId": "mug",
+          "interactionDistance": 2.5
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "id": "kitchen.cupboard-door-bbbad24e-c6d8-49eb-8e2f-cf31b14ae3d1",
+      "field": "assetHinge.node",
+      "message": "kitchen.cupboard-door-bbbad24e-c6d8-49eb-8e2f-cf31b14ae3d1 · assetHinge.node · Unknown pinned part PART_missing"
+    },
+    {
+      "id": "kitchen.drawer-204418fc-be3c-48fd-bf08-283dbd7adfda",
+      "field": "sliding.node",
+      "message": "kitchen.drawer-204418fc-be3c-48fd-bf08-283dbd7adfda · sliding.node · Expected root, received PART_door"
+    },
+    {
+      "id": "kitchen.drawer-204418fc-be3c-48fd-bf08-283dbd7adfda",
+      "field": "container.volumeNode",
+      "message": "kitchen.drawer-204418fc-be3c-48fd-bf08-283dbd7adfda · container.volumeNode · Unknown volume VOLUME_absent"
+    },
+    {
+      "id": "kitchen.mug-f331cc00-352f-483b-82bc-3fcabef32ae7",
+      "field": "inspectable.conceptId",
+      "message": "kitchen.mug-f331cc00-352f-483b-82bc-3fcabef32ae7 · inspectable.conceptId · Unknown concept missing-concept"
+    }
+  ]
+}

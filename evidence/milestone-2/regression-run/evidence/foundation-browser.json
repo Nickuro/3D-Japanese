@@ -1,0 +1,133 @@
+{
+  "counts": [
+    {
+      "scenes": 0,
+      "meshes": 0,
+      "textures": 0,
+      "bodies": 0,
+      "inputs": 0,
+      "containers": 0,
+      "handles": 0
+    },
+    {
+      "scenes": 0,
+      "meshes": 0,
+      "textures": 0,
+      "bodies": 0,
+      "inputs": 0,
+      "containers": 0,
+      "handles": 0
+    },
+    {
+      "scenes": 0,
+      "meshes": 0,
+      "textures": 0,
+      "bodies": 0,
+      "inputs": 0,
+      "containers": 0,
+      "handles": 0
+    },
+    {
+      "scenes": 0,
+      "meshes": 0,
+      "textures": 0,
+      "bodies": 0,
+      "inputs": 0,
+      "containers": 0,
+      "handles": 0
+    },
+    {
+      "scenes": 0,
+      "meshes": 0,
+      "textures": 0,
+      "bodies": 0,
+      "inputs": 0,
+      "containers": 0,
+      "handles": 0
+    },
+    {
+      "scenes": 0,
+      "meshes": 0,
+      "textures": 0,
+      "bodies": 0,
+      "inputs": 0,
+      "containers": 0,
+      "handles": 0
+    },
+    {
+      "scenes": 0,
+      "meshes": 0,
+      "textures": 0,
+      "bodies": 0,
+      "inputs": 0,
+      "containers": 0,
+      "handles": 0
+    },
+    {
+      "scenes": 0,
+      "meshes": 0,
+      "textures": 0,
+      "bodies": 0,
+      "inputs": 0,
+      "containers": 0,
+      "handles": 0
+    },
+    {
+      "scenes": 0,
+      "meshes": 0,
+      "textures": 0,
+      "bodies": 0,
+      "inputs": 0,
+      "containers": 0,
+      "handles": 0
+    },
+    {
+      "scenes": 0,
+      "meshes": 0,
+      "textures": 0,
+      "bodies": 0,
+      "inputs": 0,
+      "containers": 0,
+      "handles": 0
+    }
+  ],
+  "drop": {
+    "p": [
+      1.7999627590179443,
+      0.13999418914318085,
+      -0.000017120069969678298
+    ],
+    "q": [
+      -0.000029303055271157064,
+      -4.740257519841862e-9,
+      0.00006135735748102888,
+      1
+    ],
+    "v": [
+      0,
+      0,
+      0
+    ]
+  },
+  "loaded": {
+    "scenes": 1,
+    "meshes": 66,
+    "textures": 1,
+    "bodies": 42,
+    "inputs": 1,
+    "containers": 2,
+    "handles": 4
+  },
+  "moved": [
+    1.2916666666666667,
+    0.9,
+    1.4
+  ],
+  "wall": [
+    3.5500000635782913,
+    0.9249999642372131,
+    1.4
+  ],
+  "errors": [],
+  "browser": "158.0.8127.38"
+}

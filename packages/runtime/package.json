@@ -1,0 +1,9 @@
+{
+  "name": "@room/runtime",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@room/schemas": "workspace:*"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "worldId": "construction-80ddd50d-47ee-4dbb-8f67-ceecea63472f",
+  "revision": 14,
+  "floor": {
+    "x": -2,
+    "z": -2,
+    "width": 4,
+    "depth": 4,
+    "elevation": 0,
+    "thickness": 0.18,
+    "tile": 0.5,
+    "material": "tile",
+    "id": "floor"
+  },
+  "walls": [
+    {
+      "id": "wall-north",
+      "from": 0,
+      "to": 1,
+      "openings": [
+        {
+          "kind": "Door",
+          "offset": 0.55,
+          "width": 1.1,
+          "sill": 0,
+          "height": 2.1,
+          "id": "0445887e-a275-439f-ba82-9356ee95d5cd"
+        },
+        {
+          "kind": "Window",
+          "offset": 2.35,
+          "width": 1.2,
+          "sill": 1,
+          "height": 0.9,
+          "id": "28eb81d8-4210-4d6d-a108-ca380f2a20e1"
+        }
+      ],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-east",
+      "from": 1,
+      "to": 2,
+      "openings": [],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-south",
+      "from": 2,
+      "to": 3,
+      "openings": [],
+      "material": "plaster"
+    },
+    {
+      "id": "wall-west",
+      "from": 3,
+      "to": 0,
+      "openings": [],
+      "material": "plaster"
+    }
+  ],
+  "height": 2.8,
+  "thickness": 0.18,
+  "ceiling": {
+    "id": "ceiling",
+    "thickness": 0.12,
+    "material": "plaster"
+  }
+}

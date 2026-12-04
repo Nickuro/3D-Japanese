@@ -1,0 +1,64 @@
+{
+  "viewport": [
+    1920,
+    1080
+  ],
+  "browser": "158.0.8127.38",
+  "samples": [
+    {
+      "quality": "High",
+      "selected": "mug",
+      "buffer": [
+        1920,
+        972
+      ],
+      "medianMs": 18
+    },
+    {
+      "quality": "High",
+      "selected": "worktop",
+      "buffer": [
+        1920,
+        972
+      ],
+      "medianMs": 18
+    },
+    {
+      "quality": "High",
+      "selected": null,
+      "buffer": [
+        1920,
+        972
+      ],
+      "medianMs": 17.600000023841858
+    },
+    {
+      "quality": "Low",
+      "selected": "mug",
+      "buffer": [
+        1280,
+        648
+      ],
+      "medianMs": 18
+    },
+    {
+      "quality": "Low",
+      "selected": "worktop",
+      "buffer": [
+        1280,
+        648
+      ],
+      "medianMs": 18
+    },
+    {
+      "quality": "Low",
+      "selected": null,
+      "buffer": [
+        1280,
+        648
+      ],
+      "medianMs": 18
+    }
+  ],
+  "errors": []
+}

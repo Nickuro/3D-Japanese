@@ -1,0 +1,34 @@
+{
+  "browser": "158.0.8127.107",
+  "rows": [
+    "mugjaマグカップまぐかっぷen · drinking cup with a handle",
+    "mugenmugmugen · drinking cup with a handle"
+  ],
+  "rejected": [
+    {
+      "field": "lexeme",
+      "error": "packs.0.senses.0.lexemeId · Unknown lexeme absent"
+    },
+    {
+      "field": "concept",
+      "error": "packs.0.senses.0.conceptId · Unknown concept absent\npacks.0.senses · Expected one preferred sense for mug in ja"
+    },
+    {
+      "field": "gloss sense",
+      "error": "packs.0.glosses · Missing en gloss for ja.mug.1\npacks.0.glosses.0.senseId · Unknown sense absent"
+    },
+    {
+      "field": "no preferred",
+      "error": "packs.0.senses · Expected one preferred sense for mug in ja"
+    },
+    {
+      "field": "two preferred",
+      "error": "packs.0.senses · Expected one preferred sense for mug in ja"
+    },
+    {
+      "field": "Japanese reading",
+      "error": "packs.0.lexemes.0.reading · Expected a Japanese kana reading"
+    }
+  ],
+  "onePreferredWithAlternate": true
+}

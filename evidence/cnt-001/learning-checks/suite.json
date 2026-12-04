@@ -1,0 +1,73 @@
+{
+  "startedAt": "2026-12-03T07:58:56.918Z",
+  "platform": "win32",
+  "node": "v26.14.0",
+  "productionBuild": {
+    "files": 484,
+    "sha256": "1ace7345ac387387e1c1f8f55a4281f2a16339308ef342b7047ad6c61e1aa1da"
+  },
+  "status": "passed",
+  "runs": [
+    {
+      "pass": 1,
+      "scenario": "discoveries",
+      "command": "node tests/browser/discoveries.mjs",
+      "startedAt": "2026-12-03T07:58:57.542Z",
+      "finishedAt": "2026-12-03T07:59:07.884Z",
+      "exit": 0,
+      "browser": "158.0.8127.107",
+      "receipt": "pass-1/discoveries/browser.json"
+    },
+    {
+      "pass": 1,
+      "scenario": "audio-playback",
+      "command": "node tests/browser/audio-playback.mjs",
+      "startedAt": "2026-12-03T07:59:07.888Z",
+      "finishedAt": "2026-12-03T07:59:20.695Z",
+      "exit": 0,
+      "browser": "158.0.8127.107",
+      "receipt": "pass-1/audio-playback/browser.json"
+    },
+    {
+      "pass": 1,
+      "scenario": "hunt",
+      "command": "node tests/browser/hunt.mjs",
+      "startedAt": "2026-12-03T07:59:20.698Z",
+      "finishedAt": "2026-12-03T07:59:28.317Z",
+      "exit": 0,
+      "browser": "158.0.8127.107",
+      "receipt": "pass-1/hunt/browser.json"
+    },
+    {
+      "pass": 2,
+      "scenario": "discoveries",
+      "command": "node tests/browser/discoveries.mjs",
+      "startedAt": "2026-12-03T07:59:28.324Z",
+      "finishedAt": "2026-12-03T07:59:38.511Z",
+      "exit": 0,
+      "browser": "158.0.8127.107",
+      "receipt": "pass-2/discoveries/browser.json"
+    },
+    {
+      "pass": 2,
+      "scenario": "audio-playback",
+      "command": "node tests/browser/audio-playback.mjs",
+      "startedAt": "2026-12-03T07:59:38.516Z",
+      "finishedAt": "2026-12-03T07:59:51.547Z",
+      "exit": 0,
+      "browser": "158.0.8127.107",
+      "receipt": "pass-2/audio-playback/browser.json"
+    },
+    {
+      "pass": 2,
+      "scenario": "hunt",
+      "command": "node tests/browser/hunt.mjs",
+      "startedAt": "2026-12-03T07:59:51.549Z",
+      "finishedAt": "2026-12-03T07:59:58.838Z",
+      "exit": 0,
+      "browser": "158.0.8127.107",
+      "receipt": "pass-2/hunt/browser.json"
+    }
+  ],
+  "finishedAt": "2026-12-03T07:59:59.320Z"
+}

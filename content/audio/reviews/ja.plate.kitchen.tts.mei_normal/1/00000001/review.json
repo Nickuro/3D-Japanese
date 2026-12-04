@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "reviewedAt": "2026-12-03T13:23:19.507Z",
+  "outcome": "rejected",
+  "reviewer": "Codex japanese_reviewer (AI synthesis analysis)",
+  "reason": "Kana さら and the intended noun 皿 produced different accent patterns (1/2 versus 0/2). Use the noun.",
+  "pronunciation": {
+    "id": "ja.plate.kitchen.tts.mei_normal",
+    "version": 1,
+    "status": "draft",
+    "conceptId": "plate",
+    "lexemeId": "ja.plate",
+    "senseId": "ja.plate.1",
+    "packId": "ja-fixture",
+    "packVersion": 3,
+    "writtenForm": "皿",
+    "reading": "さら",
+    "gloss": "plate",
+    "locale": "ja-JP",
+    "source": "tts",
+    "provider": "Open JTalk 1.11 / MMDAgent",
+    "voiceId": "mei_normal",
+    "sourceSha256": "7b932265637472a5bc0331eb5388fb076debaa169079fe6ba06ad1e3609ed54c",
+    "sha256": "a1691ae406f4ad95b51a7b4c3a367cc015e5c31b647ba0049a5eed59afea50ae",
+    "durationMs": 401.3541666666667,
+    "audioUrl": "kitchen/ja.plate-a1691ae406f4.wav",
+    "rights": {
+      "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "document": "https://unpkg.com/openjtalk.js@3.0.6/LICENSE",
+      "basis": "Voice model license, Mei section; supplied attribution retained on this locally synthesized master.",
+      "changes": "Synthesized from the pinned Japanese reading. Trimmed with 30 ms padding and peak-normalized to −3 dBFS."
+    }
+  }
+}

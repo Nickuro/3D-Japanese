@@ -1,0 +1,8 @@
+$ node tests/browser/asset-records.mjs && node tests/browser/models.mjs && node tests/browser/materials.mjs && node tests/browser/outlines.mjs
+All four rendering browser runners passed.
+Baseline replay passed: evidence/renderer-check.mjs
+Baseline replay passed: tests/browser/foundation.mjs
+Baseline replay passed: tests/browser/controls.mjs
+Baseline replay passed: tests/browser/grab.mjs
+Baseline replay passed: tests/browser/articulation.mjs
+Baseline replay passed: tests/browser/drags.mjs

@@ -1,0 +1,34 @@
+$ nuxt build
+Building Nuxt for production...
+• Loading Nuxt config
+• Loading Nuxt config (5.41s)
+• Nuxt 4.7.0 (with Nitro 2.14.0, Vite 8.4.0 and Vue 3.5.46)
+• Setting up modules
+• Preparing app
+• Preparing app (8.42s · total 14.3s)
+• Deploy target: node-server
+• Generating types
+• Building
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Building (5.05s · total 21.5s)
+• Bundling client
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Bundling server
+• Bundling nitro
+node_modules/.cache/nuxt/.nuxt/dist/server/server.mjs (6768:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+* esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+* will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/.cache/nuxt/.nuxt/dist/server/server.mjs" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+* Client (vite) built in 638ms · 288.82 kB (94.71 kB gzip)
+  Server (vite) built in 305ms · 485.89 kB
+  Nitro (rollup) built in 3.83s · 1.87 MB
+* Build complete in 26.4s
+  config 5.79s · modules 142ms · app 8.98s · types 1.55s · build 9.93s
+* You can preview this build using npx nuxt preview

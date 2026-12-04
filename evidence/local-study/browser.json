@@ -1,0 +1,34 @@
+{
+  "browser": "158.0.8127.107",
+  "node": "v24.22.3",
+  "entry": "http://127.0.0.1:4347",
+  "date": "2026-12-02T05:08:28.471Z",
+  "initial": {
+    "showReading": true,
+    "text": ""
+  },
+  "pack": "Return to workshop\nJapanese study\nマグカップ\n\nまぐかっぷ\n\ndrinking cup with a handle\n\nja-fixture@1 · mug · ja.mug.1\n\n Show reading\nMy study note\nSave changes",
+  "stores": [
+    "learning",
+    "settings"
+  ],
+  "reloaded": {
+    "showReading": false,
+    "text": "Desk mug"
+  },
+  "failure": "Changes unsaved. Error: Local transaction aborted",
+  "pending": {
+    "showReading": true,
+    "text": "Kitchen mug"
+  },
+  "committedAfterAbort": {
+    "showReading": false,
+    "text": "Desk mug"
+  },
+  "retried": {
+    "showReading": true,
+    "text": "Kitchen mug"
+  },
+  "rejection": "Error: packs.0.glosses · Missing en gloss for ja.mug.1\npacks.0.glosses.0.senseId · Unknown sense ja.mug.absent",
+  "recovered": true
+}

@@ -1,0 +1,328 @@
+{
+  "format": "object-study-draft",
+  "schemaVersion": 1,
+  "sha256": "08c9778d9fcf275dec05fa2b38e71a672d2185faeef3168466d660777bd00a52",
+  "draft": {
+    "schemaVersion": 1,
+    "structure": {
+      "schemaVersion": 1,
+      "worldId": "construction-4f3fdcf8-3afc-4094-821f-f454dadbac67",
+      "revision": 19,
+      "height": 2.6,
+      "thickness": 0.15,
+      "floor": {
+        "id": "floor",
+        "x": -2,
+        "z": -2,
+        "width": 4,
+        "depth": 4,
+        "elevation": 0,
+        "thickness": 0.15,
+        "tile": 0.5,
+        "material": "tile"
+      },
+      "ceiling": {
+        "id": "ceiling",
+        "thickness": 0.15,
+        "material": "plaster"
+      },
+      "walls": [
+        {
+          "id": "wall-north",
+          "from": 0,
+          "to": 1,
+          "material": "plaster",
+          "openings": [
+            {
+              "id": "4e287ab9-c697-4728-9d81-2ffa5a6cf67c",
+              "kind": "Door",
+              "offset": 0.5,
+              "width": 1,
+              "sill": 0,
+              "height": 2.1
+            },
+            {
+              "id": "c47e294d-8b8f-49af-bc69-576a3c8371e2",
+              "kind": "Window",
+              "offset": 2.35,
+              "width": 0.9,
+              "sill": 0.9,
+              "height": 0.8
+            }
+          ]
+        },
+        {
+          "id": "wall-east",
+          "from": 1,
+          "to": 2,
+          "material": "plaster",
+          "openings": []
+        },
+        {
+          "id": "wall-south",
+          "from": 2,
+          "to": 3,
+          "material": "plaster",
+          "openings": []
+        },
+        {
+          "id": "wall-west",
+          "from": 3,
+          "to": 0,
+          "material": "plaster",
+          "openings": []
+        }
+      ]
+    },
+    "objects": {
+      "schemaVersion": 1,
+      "id": "construction-4f3fdcf8-3afc-4094-821f-f454dadbac67",
+      "version": 1,
+      "name": "Room objects",
+      "description": "A table and a ceramic mug in kitchen daylight.",
+      "spawn": {
+        "position": [
+          0,
+          0.9,
+          1.55
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "environment": {
+        "lightingProfile": "workshop-day",
+        "gravity": [
+          0,
+          -9.81,
+          0
+        ]
+      },
+      "bounds": {
+        "minimum": [
+          -4,
+          -3,
+          -4
+        ],
+        "maximum": [
+          4,
+          5,
+          4
+        ]
+      },
+      "supportedLanguages": [],
+      "dependencies": [
+        {
+          "id": "kitchen.cupboard-door",
+          "version": 1
+        },
+        {
+          "id": "kitchen.drawer",
+          "version": 1
+        },
+        {
+          "id": "kitchen.mug",
+          "version": 1
+        }
+      ],
+      "entities": [
+        {
+          "id": "kitchen.cupboard-door-adb3ee52-b0f3-4341-86cd-01372c8319cb",
+          "name": "Cupboard Door",
+          "asset": {
+            "id": "kitchen.cupboard-door",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              1.2,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.86,
+              1.128,
+              0.0825
+            ]
+          },
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 1,
+              "friction": 0.7,
+              "restitution": 0
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "assetHinge",
+              "node": "PART_door"
+            }
+          ],
+          "enabled": true,
+          "tags": []
+        },
+        {
+          "id": "kitchen.drawer-b0749757-949c-4d6d-a082-0e1c42681121",
+          "name": "Drawer",
+          "asset": {
+            "id": "kitchen.drawer",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              -0.75,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.58,
+              0.18,
+              0.4775
+            ]
+          },
+          "volumes": [
+            {
+              "node": "VOLUME_storage",
+              "center": [
+                0,
+                0.1,
+                0
+              ],
+              "size": [
+                0.2,
+                0.2,
+                0.2
+              ]
+            }
+          ],
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 1,
+              "friction": 0.7,
+              "restitution": 0
+            },
+            {
+              "type": "sliding",
+              "node": "root",
+              "axis": [
+                0,
+                0,
+                1
+              ],
+              "minDistance": 0,
+              "maxDistance": 0.37
+            },
+            {
+              "type": "container",
+              "volumeNode": "VOLUME_storage"
+            }
+          ],
+          "enabled": true,
+          "tags": []
+        },
+        {
+          "id": "kitchen.mug-5a32b7a0-8df3-440a-aaf7-bc4879cdf344",
+          "name": "Mug",
+          "asset": {
+            "id": "kitchen.mug",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              0.35,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0.21643961393810288,
+              0,
+              0.9762960071199334
+            ],
+            "scale": [
+              0.136961,
+              0.105,
+              0.094
+            ]
+          },
+          "parentId": "kitchen.drawer-b0749757-949c-4d6d-a082-0e1c42681121",
+          "components": [
+            {
+              "type": "inspectable",
+              "conceptId": "mug",
+              "interactionDistance": 2.5
+            }
+          ],
+          "enabled": true,
+          "tags": []
+        }
+      ]
+    },
+    "assets": [
+      {
+        "id": "box",
+        "version": 1,
+        "sha256": null,
+        "parts": []
+      },
+      {
+        "id": "kitchen.cupboard-door",
+        "version": 1,
+        "sha256": "bbaee8520c25c75d97016ed05040d0a06a6913ebf5ec2df391dc4c15cdaeadb7",
+        "parts": [
+          {
+            "node": "PART_door",
+            "pivot": "PIVOT_door",
+            "collider": "COL_panel",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "limitsDegrees": [
+              -105,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kitchen.drawer",
+        "version": 1,
+        "sha256": "0258212f1b5c22b9c73b40581c6ce88c431c67fa9b2a90564fcffaf3409f8a9e",
+        "parts": []
+      },
+      {
+        "id": "kitchen.mug",
+        "version": 1,
+        "sha256": "1cbfba346f2b0d18f16b3f8cb7482d281789ba4f0b4a8cb494f663736dfcf216",
+        "parts": []
+      }
+    ]
+  }
+}

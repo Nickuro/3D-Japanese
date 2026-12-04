@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "reviewedAt": "2026-12-02T14:23:52.981Z",
+  "outcome": "draft",
+  "reviewer": "Codex (audio production)",
+  "reason": "Speaker credit and permissions are recorded. Listening review of this adapted master is pending.",
+  "pronunciation": {
+    "id": "ja.plate.native.tofugu-male-tokyo",
+    "lexemeId": "ja.plate",
+    "senseId": "ja.plate.1",
+    "packId": "ja-kitchen-audio-fixture",
+    "packVersion": 1,
+    "writtenForm": "皿",
+    "reading": "さら",
+    "locale": "ja-JP",
+    "source": "native",
+    "provider": "Tofugu and WaniKani",
+    "voiceId": "tofugu-male-tokyo",
+    "speaker": "Male native Japanese voice actor, Tokyo accent; personal name unpublished",
+    "version": 1,
+    "status": "draft",
+    "audioUrl": "masters/ja.plate.native.tofugu-male-tokyo-v1.wav",
+    "rights": {
+      "credit": "Japanese Vocabulary — 皿, Tofugu and WaniKani",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "document": "https://commons.wikimedia.org/w/index.php?oldid=1273862216",
+      "publisherGrant": "https://github.com/tofugu/japanese-vocabulary-pronunciation-audio/blob/master/LICENSE",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ja-WaniKaniTofuguMale-sara.oga",
+      "basis": "Public reuse and adaptation grant from the recording publisher; the file page identifies the word, speaker and attribution.",
+      "changes": "Decoded from Ogg Vorbis, rendered as 48 kHz mono PCM, trimmed, peak normalized and tagged. The adapted master is distributed under CC BY-SA 4.0."
+    },
+    "sourceSha256": "34d5eebfb418caf11cfaa240d2948a845003e0decfdaae0600a125dd906482ff",
+    "durationMs": 441.2083333333333,
+    "sha256": "446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799"
+  }
+}

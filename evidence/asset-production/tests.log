@@ -1,0 +1,17 @@
+$ vitest run && node tests/asset-cli.mjs
+
+ RUN  v5.1.2 C:/Users/Nich2/Documents/Influent
+
+
+ Test Files  5 passed (5)
+      Tests  26 passed (26)
+   Start at  16:27:15
+   Duration  6.54s (import 65%, tests 33%, transform 1%, worker 1%)
+
+valid exit 0 cylinder@2 verified
+door@2 verified
+missing licence exit 1 door licence: Invalid input: expected object, received undefined
+invalid node exit 1 door model: door@2 meshes.0.node: unresolved node MESH_absent
+absent collider exit 1 door colliders: Too small: expected array to have >=1 items
+door parts.0.collider: Unknown collider COL_door
+missing collider mesh exit 1 door model: door@2 colliders.0.node: unresolved node COL_absent

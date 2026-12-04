@@ -1,0 +1,16 @@
+{
+  "browser": "158.0.8127.38",
+  "approved": 23,
+  "unknownRevisionMatches": 0,
+  "placed": [
+    "kitchen.kettle-1f473018-4146-4fce-925f-07d93d7a12a2",
+    "kitchen.kettle-fce0bec2-8560-4ecb-9da4-fe006e12a92d"
+  ],
+  "retained": "kitchen.kettle@1",
+  "position": [
+    1.25,
+    0,
+    -0.8
+  ],
+  "dependencyCopies": 1
+}

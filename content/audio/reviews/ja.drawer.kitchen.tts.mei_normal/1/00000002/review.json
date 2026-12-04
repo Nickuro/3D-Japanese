@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "revision": 2,
+  "reviewedAt": "2026-12-03T15:15:00.791Z",
+  "outcome": "verified",
+  "reviewer": "Myself",
+  "reason": "Approved after listening",
+  "pronunciation": {
+    "id": "ja.drawer.kitchen.tts.mei_normal",
+    "version": 1,
+    "status": "draft",
+    "conceptId": "drawer",
+    "lexemeId": "ja.drawer",
+    "senseId": "ja.drawer.1",
+    "packId": "ja-fixture",
+    "packVersion": 3,
+    "writtenForm": "引き出し",
+    "reading": "ひきだし",
+    "gloss": "drawer",
+    "locale": "ja-JP",
+    "source": "tts",
+    "provider": "Open JTalk 1.11 / MMDAgent",
+    "voiceId": "mei_normal",
+    "sourceSha256": "289b432474eee6a7466c4479922c03c64b4d344baf87ab5fc018aaaa073fe4e3",
+    "sha256": "8fbe2c6bcba249487807f93932612e3c032ec67d9e4f38f6bdd7c73aaa439e13",
+    "durationMs": 599.2291666666666,
+    "audioUrl": "kitchen/ja.drawer-8fbe2c6bcba2.wav",
+    "rights": {
+      "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "document": "https://unpkg.com/openjtalk.js@3.0.6/LICENSE",
+      "basis": "Voice model license, Mei section; supplied attribution retained on this locally synthesized master.",
+      "changes": "Synthesized from the pinned Japanese reading. Trimmed with 30 ms padding and peak-normalized to −3 dBFS."
+    }
+  }
+}

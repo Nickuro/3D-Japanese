@@ -1,0 +1,54 @@
+• Starting Nuxt...
+• Nuxt 4.7.0 (with Nitro 2.14.0, Vite 8.4.0 and Vue 3.5.46)
+
+  ➜ Local:    http://127.0.0.1:3292/
+  ➜ Network:  use --host to expose
+
+• Setting up modules
+• Preparing app
+• Generating types
+• Bundling app
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+i Re-optimizing dependencies because vite config has changed
+√ Vite client built in 89ms
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+√ Vite server built in 34ms
+• Building server
+[nitro] √ Nuxt Nitro server built in 2250ms
+* Ready in 7.20s  → http://127.0.0.1:3292/
+  config 1.16s · modules 309ms · app 1.70s · types 829ms · bundle 774ms · server 2.43s
+Object Study
+World editor
+
+SCENE DRAFT
+
+Tea study
+3 entities
+Scene hierarchy
+◇
+floor
+floor
+◇
+table
+table
+└
+tea-mug
+tea-mug
+Inspector
+table
+Entity ID
+table
+Asset revision
+kitchen.table@1
+Local position · m
+0 / 0 / 0
+Parent entity
+Scene root
+floor
+table
+tea-mug
+Apply parent

@@ -1,0 +1,19 @@
+Workspace lint passed
+Package boundaries passed
+Root typecheck passed
+
+ RUN  v5.1.2 C:/Users/Nich2/Documents/Influent
+
+
+ Test Files  7 passed (7)
+      Tests  29 passed (29)
+   Start at  22:28:15
+   Duration  24.53s (import 81%, tests 17%, transform 1%)
+
+valid exit 0 cylinder@2 verified
+door@2 verified
+missing licence exit 1 door licence: Invalid input: expected object, received undefined
+invalid node exit 1 door model: door@2 meshes.0.node: unresolved node MESH_absent
+absent collider exit 1 door colliders: Too small: expected array to have >=1 items
+door parts.0.collider: Unknown collider COL_door
+missing collider mesh exit 1 door model: door@2 colliders.0.node: unresolved node COL_absent

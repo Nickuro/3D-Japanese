@@ -1,0 +1,44 @@
+{
+  "packId": "ja-kitchen-audio-fixture",
+  "packVersion": 1,
+  "lexemeId": "ja.plate",
+  "senseId": "ja.plate.1",
+  "locale": "ja-JP",
+  "sources": [
+    {
+      "source": "tts",
+      "version": 1,
+      "voiceId": "mei_normal",
+      "provider": "Open JTalk 1.11 / MMDAgent",
+      "input": "node_modules/.cache/aud-001/synthesis.wav",
+      "inputSha256": "a61233d9726305de61d0425ca896f7017b1bd48d0d09b1a8af51041a0bbd5bb9",
+      "rights": {
+        "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "document": "https://unpkg.com/openjtalk.js@3.0.6/LICENSE",
+        "basis": "Voice model license, Mei section; supplied attribution retained on this locally synthesized master.",
+        "changes": "Synthesized from the plate lexeme, trimmed, peak normalized and tagged."
+      }
+    },
+    {
+      "source": "native",
+      "version": 1,
+      "voiceId": "tofugu-male-tokyo",
+      "speaker": "Male native Japanese voice actor, Tokyo accent; personal name unpublished",
+      "provider": "Tofugu and WaniKani",
+      "input": "content/audio/sources/ja.plate.tofugu.oga",
+      "inputSha256": "34d5eebfb418caf11cfaa240d2948a845003e0decfdaae0600a125dd906482ff",
+      "rights": {
+        "credit": "Japanese Vocabulary — 皿, Tofugu and WaniKani",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "document": "https://commons.wikimedia.org/w/index.php?oldid=1273862216",
+        "publisherGrant": "https://github.com/tofugu/japanese-vocabulary-pronunciation-audio/blob/master/LICENSE",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ja-WaniKaniTofuguMale-sara.oga",
+        "basis": "Public reuse and adaptation grant from the recording publisher; the file page identifies the word, speaker and attribution.",
+        "changes": "Decoded from Ogg Vorbis, rendered as 48 kHz mono PCM, trimmed, peak normalized and tagged. The adapted master is distributed under CC BY-SA 4.0."
+      }
+    }
+  ]
+}

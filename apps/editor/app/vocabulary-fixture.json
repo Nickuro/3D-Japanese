@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "concepts": [
+    {
+      "id": "mug",
+      "semanticKey": "kitchen.mug",
+      "category": "drinkware",
+      "description": "A drinking cup with a handle."
+    }
+  ],
+  "packs": [
+    {
+      "id": "ja-fixture",
+      "version": 1,
+      "targetLanguage": "ja",
+      "supportedInterfaceLanguages": [
+        "en"
+      ],
+      "lexemes": [
+        {
+          "id": "ja.mug",
+          "language": "ja",
+          "writtenForm": "マグカップ",
+          "reading": "まぐかっぷ",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        }
+      ],
+      "senses": [
+        {
+          "id": "ja.mug.1",
+          "lexemeId": "ja.mug",
+          "conceptId": "mug",
+          "preferred": true
+        }
+      ],
+      "glosses": [
+        {
+          "senseId": "ja.mug.1",
+          "language": "en",
+          "text": "drinking cup with a handle"
+        }
+      ]
+    },
+    {
+      "id": "en-fixture",
+      "version": 1,
+      "targetLanguage": "en",
+      "supportedInterfaceLanguages": [
+        "en"
+      ],
+      "lexemes": [
+        {
+          "id": "en.mug",
+          "language": "en",
+          "writtenForm": "mug",
+          "reading": "mug",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        }
+      ],
+      "senses": [
+        {
+          "id": "en.mug.1",
+          "lexemeId": "en.mug",
+          "conceptId": "mug",
+          "preferred": true
+        }
+      ],
+      "glosses": [
+        {
+          "senseId": "en.mug.1",
+          "language": "en",
+          "text": "drinking cup with a handle"
+        }
+      ]
+    }
+  ]
+}

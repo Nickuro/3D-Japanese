@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "reviewedAt": "2026-12-03T14:31:15.259Z",
+  "outcome": "draft",
+  "reviewer": "Copilot Japanese review subagent (AI; qualifications not independently verified)",
+  "reason": "AI review matched object, preferred sense, written form, reading and gloss; bytes and browser playback were technically checked, but no qualified human has listened for pronunciation, accent, naturalness or quality; keep draft.",
+  "pronunciation": {
+    "id": "ja.faucet.kitchen.tts.mei_normal",
+    "version": 1,
+    "status": "draft",
+    "conceptId": "faucet",
+    "lexemeId": "ja.faucet",
+    "senseId": "ja.faucet.1",
+    "packId": "ja-fixture",
+    "packVersion": 3,
+    "writtenForm": "蛇口",
+    "reading": "じゃぐち",
+    "gloss": "faucet",
+    "locale": "ja-JP",
+    "source": "tts",
+    "provider": "Open JTalk 1.11 / MMDAgent",
+    "voiceId": "mei_normal",
+    "sourceSha256": "8336051e5dec0a7e9f707ec7e14b3feb309e1e716a7d50718ce095bd351b818d",
+    "sha256": "40de88bb0709d0a841a00319408964e53ccb9c7b42755093e3ed26b61e1f4b81",
+    "durationMs": 484.8958333333333,
+    "audioUrl": "kitchen/ja.faucet-40de88bb0709.wav",
+    "rights": {
+      "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "document": "https://unpkg.com/openjtalk.js@3.0.6/LICENSE",
+      "basis": "Voice model license, Mei section; supplied attribution retained on this locally synthesized master.",
+      "changes": "Synthesized from the pinned Japanese reading. Trimmed with 30 ms padding and peak-normalized to −3 dBFS."
+    }
+  }
+}

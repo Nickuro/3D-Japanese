@@ -1,0 +1,74 @@
+[Vue] Resolve plugin path failed: vue-router/volar/sfc-route-blocks Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './volar/sfc-route-blocks' is not defined by "exports" in C:\Users\Nich2\Documents\Influent\apps\game\node_modules\vue-router\package.json
+    at exportsNotFound (node:internal/modules/esm/resolve:315:10)
+    at packageExportsResolve (node:internal/modules/esm/resolve:663:9)
+    at resolveExports (node:internal/modules/cjs/loader:754:36)
+    at Module._findPath (node:internal/modules/cjs/loader:821:31)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1557:27)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1169:12)
+    at resolve (node:internal/modules/helpers:175:31)
+    at resolvePlugins (C:\Users\Nich2\Documents\Influent\node_modules\.pnpm\@vue+language-core@3.3.14\node_modules\@vue\language-core\lib\compilerOptions.js:185:43)
+    at CompilerOptionsResolver.addConfig (C:\Users\Nich2\Documents\Influent\node_modules\.pnpm\@vue+language-core@3.3.14\node_modules\@vue\language-core\lib\compilerOptions.js:124:40) {
+  code: 'ERR_PACKAGE_PATH_NOT_EXPORTED'
+}
+Typecheck passed
+Building Nuxt for production...
+窶｢ Loading Nuxt config
+窶｢ Nuxt 4.7.0 (with Nitro 2.14.0, Vite 8.4.0 and Vue 3.5.46)
+窶｢ Setting up modules
+窶｢ Preparing app
+窶｢ Deploy target: node-server
+窶｢ Generating types
+窶｢ Building
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+窶｢ Building (6.10s ﾂｷ total 14.2s)
+窶｢ Bundling client
+窶｢ Bundling client (11.2s ﾂｷ total 19.4s)
+窶｢ Bundling client (16.2s ﾂｷ total 24.4s)
+
+ WARN  [plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+
+
+ WARN  [PLUGIN_TIMINGS] JavaScript callbacks ran for 9.1s of the 12.1s build (75%).
+
+  total  %build  calls    avg   max  callback
+   1.8s     15%  13545  131ﾂｵs  10ms  plugin nuxt:import-protection:impound ﾂｷ resolveId
+   1.1s      9%      1   1.1s  1.1s  plugin vite:build-import-analysis ﾂｷ generateBundle
+   1.0s      8%  12959   79ﾂｵs  14ms  plugin nuxt:virtual ﾂｷ resolveId
+      -       -    142      -     -  plugin nuxt:resolve-bare-imports ﾂｷ resolveId
+      -       -     18      -     -  plugin nuxt:ssr-styles:client ﾂｷ resolveId
+      -       -     52      -     -  plugin nuxt:vue-packages ﾂｷ resolveId
+
+A "-" means calls of that hook overlapped, so their times include other work.
+To see how much CPU time that hook uses, run the build with node --cpu-prof.
+
+Learn more at https://rolldown.rs/reference/InputOptions.checks#bundlertimings
+
+
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+窶｢ Bundling server
+窶｢ Bundling nitro
+窶｢ Bundling nitro (25.4s ﾂｷ total 33.6s)
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/assets-Dyhudm-H.js (1015:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+* esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+* will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/assets-Dyhudm-H.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+窶｢ Bundling nitro (30.4s ﾂｷ total 38.6s)
+窶｢ Bundling nitro (35.4s ﾂｷ total 43.6s)
+* Client (vite) built in 12.0s ﾂｷ 10.60 MB (2.63 MB gzip)
+  Server (vite) built in 1.62s ﾂｷ 464.91 kB
+  Nitro (rollup) built in 16.7s ﾂｷ 2.28 MB
+* Build complete in 45.4s
+  config 2.28s ﾂｷ modules 300ms ﾂｷ app 3.97s ﾂｷ types 1.62s ﾂｷ build 37.2s
+* You can preview this build using npx nuxt preview

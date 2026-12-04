@@ -1,0 +1,99 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "cylinder",
+    "version": 2,
+    "title": "Tea canister",
+    "model": "/fixtures/cylinder-v2.glb",
+    "sha256": "77659ddb878b0b3788ccb24cb28fb89cd0d009197cb9e814789b4b432e52df28",
+    "dimensions": [
+      0.22,
+      0.32,
+      0.22
+    ],
+    "meshes": [
+      {
+        "node": "MESH_body",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_lid",
+        "profile": "plastic"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_body",
+        "shape": "cylinder"
+      }
+    ],
+    "pivot": "PIVOT_body",
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/fixtures/render-assets.mjs",
+      "history": "Original procedural verification geometry, revision 2."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "door",
+    "version": 2,
+    "title": "Hinged cabinet door",
+    "model": "/fixtures/door-v2.glb",
+    "sha256": "18c0f2642ef49eb53b53e934399e1a7cfd4ae5a48840fec06f0f66778e68fbe3",
+    "dimensions": [
+      1.29,
+      1.36,
+      0.08
+    ],
+    "meshes": [
+      {
+        "node": "MESH_panel",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_pull",
+        "profile": "metal"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_door",
+        "shape": "box"
+      }
+    ],
+    "pivot": "PIVOT_door",
+    "parts": [
+      {
+        "node": "PART_door",
+        "pivot": "PIVOT_door",
+        "collider": "COL_door",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "limitsDegrees": [
+          -105,
+          0
+        ]
+      }
+    ],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/fixtures/render-assets.mjs",
+      "history": "Original procedural verification geometry, revision 2."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  }
+]

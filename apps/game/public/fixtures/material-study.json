@@ -1,0 +1,59 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "material-study",
+    "version": 1,
+    "title": "Material study",
+    "model": "/fixtures/material-study-v1.glb",
+    "sha256": "72700f0122e85292c204e0a00e8592d88e31a2e9394fa7e629b456f16e675272",
+    "dimensions": [
+      8.75,
+      1,
+      1
+    ],
+    "pivot": "PIVOT_study",
+    "meshes": [
+      {
+        "node": "MESH_wood",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_ceramic",
+        "profile": "ceramic"
+      },
+      {
+        "node": "MESH_metal",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_glass",
+        "profile": "glass"
+      },
+      {
+        "node": "MESH_fabric",
+        "profile": "fabric"
+      },
+      {
+        "node": "MESH_plastic",
+        "profile": "plastic"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_study",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/material-study.blend",
+      "history": "Original Blender primitives and six tagged material assets from tools/assets/swatches.py."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry and swatches for use in this game and its verification builds."
+    }
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Unknown sense",
+    "exit": 1,
+    "diagnostic": "Invalid lexeme, sense or locale"
+  },
+  {
+    "name": "Attribution license mismatch",
+    "exit": 1,
+    "diagnostic": "rights"
+  },
+  {
+    "name": "Changed master byte",
+    "exit": 1,
+    "diagnostic": "Master checksum mismatch"
+  }
+]

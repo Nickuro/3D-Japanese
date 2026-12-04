@@ -1,0 +1,38 @@
+Building Nuxt for production...
+窶｢ Loading Nuxt config
+窶｢ Nuxt 4.7.0 (with Nitro 2.14.0, Vite 8.4.0 and Vue 3.5.46)
+窶｢ Setting up modules
+窶｢ Preparing app
+窶｢ Deploy target: node-server
+窶｢ Generating types
+窶｢ Building
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+窶｢ Bundling client
+
+ WARN  [plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+窶｢ Bundling server
+窶｢ Bundling nitro
+node_modules/.cache/nuxt/.nuxt/dist/server/server.mjs (6813:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+* esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+* will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/.cache/nuxt/.nuxt/dist/server/server.mjs" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+窶｢ Bundling nitro (11.4s ﾂｷ total 13.7s)
+* Client (vite) built in 3.11s ﾂｷ 8.11 MB (1.83 MB gzip)
+  Server (vite) built in 439ms ﾂｷ 494.41 kB
+  Nitro (rollup) built in 7.20s ﾂｷ 2.30 MB
+* Build complete in 14.9s
+  config 688ms ﾂｷ modules 84ms ﾂｷ app 1.10s ﾂｷ types 456ms ﾂｷ build 12.6s
+* You can preview this build using npx nuxt preview

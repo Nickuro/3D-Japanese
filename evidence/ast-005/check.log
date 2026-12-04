@@ -1,0 +1,128 @@
+$ pnpm lint && pnpm test && pnpm typecheck && pnpm build
+$ oxlint --deny-warnings apps packages tools tests && node tools/boundaries.mjs
+$ vitest run && node tests/asset-cli.mjs
+
+ RUN  v5.1.2 C:/Users/Nich2/Documents/Influent
+
+
+ Test Files  6 passed (6)
+      Tests  27 passed (27)
+   Start at  16:42:46
+   Duration  11.25s (import 81%, tests 18%)
+
+valid exit 0 cylinder@2 verified
+door@2 verified
+missing licence exit 1 door licence: Invalid input: expected object, received undefined
+invalid node exit 1 door model: door@2 meshes.0.node: unresolved node MESH_absent
+absent collider exit 1 door colliders: Too small: expected array to have >=1 items
+door parts.0.collider: Unknown collider COL_door
+missing collider mesh exit 1 door model: door@2 colliders.0.node: unresolved node COL_absent
+$ tsc --noEmit && pnpm --filter "./apps/*" --workspace-concurrency=1 run typecheck
+Scope: 3 of 10 workspace projects
+$ nuxt typecheck
+$ nuxt typecheck
+$ nuxt typecheck
+[Vue] Resolve plugin path failed: vue-router/volar/sfc-route-blocks Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './volar/sfc-route-blocks' is not defined by "exports" in C:\Users\Nich2\Documents\Influent\apps\game\node_modules\vue-router\package.json
+    at exportsNotFound (node:internal/modules/esm/resolve:315:10)
+    at packageExportsResolve (node:internal/modules/esm/resolve:663:9)
+    at resolveExports (node:internal/modules/cjs/loader:754:36)
+    at Module._findPath (node:internal/modules/cjs/loader:821:31)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1557:27)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1169:12)
+    at resolve (node:internal/modules/helpers:175:31)
+    at resolvePlugins (C:\Users\Nich2\Documents\Influent\node_modules\.pnpm\@vue+language-core@3.3.14\node_modules\@vue\language-core\lib\compilerOptions.js:185:43)
+    at CompilerOptionsResolver.addConfig (C:\Users\Nich2\Documents\Influent\node_modules\.pnpm\@vue+language-core@3.3.14\node_modules\@vue\language-core\lib\compilerOptions.js:124:40) {
+  code: 'ERR_PACKAGE_PATH_NOT_EXPORTED'
+}
+$ pnpm --filter "./apps/*" --workspace-concurrency=1 run build
+Scope: 3 of 10 workspace projects
+$ nuxt build
+Building Nuxt for production...
+• Loading Nuxt config
+• Nuxt 4.7.0 (with Nitro 2.14.0, Vite 8.4.0 and Vue 3.5.46)
+• Setting up modules
+• Preparing app
+• Deploy target: node-server
+• Generating types
+• Building
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Bundling client
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Bundling server
+• Bundling nitro
+• Bundling nitro (9.83s · total 13.3s)
+* Client (vite) built in 548ms · 155.76 kB (59.00 kB gzip)
+  Server (vite) built in 341ms · 259.19 kB
+  Nitro (rollup) built in 7.16s · 1.64 MB
+* Build complete in 14.7s
+  config 1.06s · modules 122ms · app 1.59s · types 770ms · build 11.2s
+* You can preview this build using npx nuxt preview
+$ nuxt build
+Building Nuxt for production...
+• Loading Nuxt config
+• Nuxt 4.7.0 (with Nitro 2.14.0, Vite 8.4.0 and Vue 3.5.46)
+• Setting up modules
+• Preparing app
+• Deploy target: node-server
+• Generating types
+• Building
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Bundling client
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Bundling server
+• Bundling nitro
+• Bundling nitro (8.33s · total 12.4s)
+* Client (vite) built in 408ms · 155.75 kB (59.00 kB gzip)
+  Server (vite) built in 345ms · 259.18 kB
+  Nitro (rollup) built in 5.31s · 1.64 MB
+* Build complete in 12.4s
+  config 1.21s · modules 171ms · app 2.06s · types 621ms · build 8.37s
+* You can preview this build using npx nuxt preview
+$ nuxt build
+Building Nuxt for production...
+• Loading Nuxt config
+• Nuxt 4.7.0 (with Nitro 2.14.0, Vite 8.4.0 and Vue 3.5.46)
+• Setting up modules
+• Preparing app
+• Deploy target: node-server
+• Generating types
+• Building
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Bundling client
+
+ WARN  [plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+• Bundling server
+• Bundling nitro
+node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/assets-BiSCw357.js (1015:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+* esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+* will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/.cache/nuxt/.nuxt/dist/server/_nuxt/assets-BiSCw357.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+• Bundling nitro (12.7s · total 16.4s)
+* Client (vite) built in 4.02s · 10.60 MB (2.63 MB gzip)
+  Server (vite) built in 477ms · 464.37 kB
+  Nitro (rollup) built in 6.56s · 2.28 MB
+* Build complete in 17.4s
+  config 1.09s · modules 123ms · app 1.83s · types 587ms · build 13.7s
+* You can preview this build using npx nuxt preview

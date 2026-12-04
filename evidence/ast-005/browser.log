@@ -1,0 +1,59 @@
+• Starting Nuxt...
+• Nuxt 4.7.0 (with Nitro 2.14.0, Vite 8.4.0 and Vue 3.5.46)
+
+  ➜ Local:    http://127.0.0.1:3226/
+  ➜ Network:  use --host to expose
+
+• Setting up modules
+• Preparing app
+• Generating types
+• Bundling app
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+√ Vite client built in 83ms
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead. (x2)
+
+√ Vite server built in 47ms
+• Building server
+• Building server (2.52s · total 6.25s)
+[nitro] √ Nuxt Nitro server built in 2619ms
+* Ready in 6.48s  → http://127.0.0.1:3226/
+  config 778ms · modules 182ms · app 1.35s · types 621ms · bundle 785ms · server 2.75s
+{
+  control: false,
+  initial: [ -2.45, 0.9, 0.2 ],
+  supported: [ -2.448826551437378, 1.7189579010009766, 0.20004235208034515 ],
+  missed: [ -2.4500789642333984, 0.14000295102596283, 0.5999638438224792 ],
+  angle: -104.988929815946,
+  maxPivotDrift: 0.00006817583371154879
+}
+{
+  control: true,
+  initial: [ -2.45, 0.9, 0.2 ],
+  supported: [ -2.4498493671417236, 1.7189886569976807, 0.600684642791748 ],
+  missed: [ -2.4500789642333984, 0.14000292122364044, 0.19996380805969238 ],
+  angle: -104.97195014246438,
+  maxPivotDrift: 0.000056449313307061015
+}
+refrigerator pass 
+microwave pass 
+cupboard pass 
+drinking_glass pass 
+mug pass 
+plate pass 
+rice_bowl pass 
+frying_pan pass 
+pot pass 
+kettle pass 
+spoon pass 
+fork pass 
+chopsticks pass 
+kitchen_knife pass 
+cutting_board pass 
+sink pass 
+faucet pass 
+drawer pass 
+table pass 
+chair pass 

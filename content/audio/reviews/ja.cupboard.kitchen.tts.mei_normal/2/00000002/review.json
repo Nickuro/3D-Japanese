@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "revision": 2,
+  "reviewedAt": "2026-12-03T15:15:00.486Z",
+  "outcome": "verified",
+  "reviewer": "Myself",
+  "reason": "Approved after listening",
+  "pronunciation": {
+    "id": "ja.cupboard.kitchen.tts.mei_normal",
+    "version": 2,
+    "status": "draft",
+    "conceptId": "cupboard",
+    "lexemeId": "ja.cupboard",
+    "senseId": "ja.cupboard.1",
+    "packId": "ja-fixture",
+    "packVersion": 3,
+    "writtenForm": "食器棚",
+    "reading": "しょっきだな",
+    "gloss": "cupboard",
+    "locale": "ja-JP",
+    "source": "tts",
+    "provider": "Open JTalk 1.11 / MMDAgent",
+    "voiceId": "mei_normal",
+    "sourceSha256": "7c55df9e69bfee5fc5672ef04be4f2740576e1022378341ba89c372f7eda45f2",
+    "sha256": "721b98906cef1e07b7805537d3e59f516cd9a964882008a0304900a061aba2d2",
+    "durationMs": 775,
+    "audioUrl": "kitchen/ja.cupboard-721b98906cef.wav",
+    "rights": {
+      "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "document": "https://unpkg.com/openjtalk.js@3.0.6/LICENSE",
+      "basis": "Voice model license, Mei section; supplied attribution retained on this locally synthesized master.",
+      "changes": "Synthesized using the pinned written form for lexical disambiguation. Trimmed with 30 ms padding and peak-normalized to −3 dBFS."
+    }
+  }
+}

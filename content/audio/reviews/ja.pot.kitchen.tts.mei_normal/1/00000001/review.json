@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "reviewedAt": "2026-12-03T14:31:14.940Z",
+  "outcome": "draft",
+  "reviewer": "Copilot Japanese review subagent (AI; qualifications not independently verified)",
+  "reason": "AI review matched object, preferred sense, written form, reading and gloss; bytes and browser playback were technically checked, but no qualified human has listened for pronunciation, accent, naturalness or quality; keep draft.",
+  "pronunciation": {
+    "id": "ja.pot.kitchen.tts.mei_normal",
+    "version": 1,
+    "status": "draft",
+    "conceptId": "pot",
+    "lexemeId": "ja.pot",
+    "senseId": "ja.pot.1",
+    "packId": "ja-fixture",
+    "packVersion": 3,
+    "writtenForm": "鍋",
+    "reading": "なべ",
+    "gloss": "pot",
+    "locale": "ja-JP",
+    "source": "tts",
+    "provider": "Open JTalk 1.11 / MMDAgent",
+    "voiceId": "mei_normal",
+    "sourceSha256": "dad32abae870b19d570ff2310a79da13529ba666394b4ed86b21142ece088033",
+    "sha256": "acde41d3fdd7079ca53c95e50a568efd03bfc18891128585df872d9829af609d",
+    "durationMs": 345.5625,
+    "audioUrl": "kitchen/ja.pot-acde41d3fdd7.wav",
+    "rights": {
+      "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "document": "https://unpkg.com/openjtalk.js@3.0.6/LICENSE",
+      "basis": "Voice model license, Mei section; supplied attribution retained on this locally synthesized master.",
+      "changes": "Synthesized from the pinned Japanese reading. Trimmed with 30 ms padding and peak-normalized to −3 dBFS."
+    }
+  }
+}

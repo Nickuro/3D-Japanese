@@ -1,0 +1,24 @@
+$ node evidence/renderer-check.mjs && node tests/browser/foundation.mjs && node tests/browser/controls.mjs && node tests/browser/grab.mjs && node tests/browser/articulation.mjs && node tests/browser/drags.mjs
+PASS: client canvas rendered and disabled WebGL produced recovery guidance
+{"drop":[1.7999627590179443,0.13999418914318085,-0.000017120069969678298],"moved":[1.2916666666666667,0.9,1.4],"wall":[3.5500000635782913,0.9249999642372131,1.4],"unloaded":{"scenes":0,"meshes":0,"textures":0,"bodies":0,"inputs":0}}
+{
+  id: 'mug',
+  local: [ 0, 0.050382503719672345, 0.11692740012753178 ],
+  distance: 1.7331267710264204,
+  rotation: [
+    -0.6485598532899147,
+    0.05348987321669915,
+    0.028393594795645807,
+    -0.758750785131987
+  ]
+} {
+  p: [ 0.010242809541523457, 1.8496521711349487, -0.46963390707969666 ],
+  q: [
+    0.15736986696720123,
+    -0.05645732954144478,
+    -0.044551361352205276,
+    0.9849174618721008
+  ],
+  v: [ 0.05063949152827263, 0.2351512312889099, 0.0008723019855096936 ]
+}
+PASS. Six browser runners completed with exit status 0.

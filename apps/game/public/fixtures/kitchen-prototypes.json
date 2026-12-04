@@ -1,0 +1,295 @@
+{
+  "refrigerator": {
+    "behavior": "hinge-storage",
+    "body": {
+      "id": "kitchen.refrigerator-door",
+      "version": 1,
+      "scale": [
+        0.72,
+        1.668,
+        0.094
+      ]
+    },
+    "mass": 2,
+    "shell": {
+      "id": "kitchen.refrigerator",
+      "version": 1,
+      "scale": [
+        0.72,
+        1.68,
+        0.68
+      ]
+    },
+    "leafZ": 0.36400000000000005,
+    "shelfHeight": 0.7230999999999999
+  },
+  "microwave": {
+    "behavior": "hinge",
+    "body": {
+      "id": "kitchen.microwave-door",
+      "version": 1,
+      "scale": [
+        0.53,
+        0.318,
+        0.064
+      ]
+    },
+    "mass": 2,
+    "shell": {
+      "id": "kitchen.microwave",
+      "version": 1,
+      "scale": [
+        0.53,
+        0.33,
+        0.38
+      ]
+    },
+    "leafZ": 0.214,
+    "shelfHeight": 0.15610000000000002
+  },
+  "cupboard": {
+    "behavior": "hinge-storage",
+    "body": {
+      "id": "kitchen.cupboard-door",
+      "version": 1,
+      "scale": [
+        0.86,
+        1.128,
+        0.0825
+      ]
+    },
+    "mass": 2,
+    "shell": {
+      "id": "kitchen.cupboard",
+      "version": 1,
+      "scale": [
+        0.86,
+        1.14,
+        0.48
+      ]
+    },
+    "leafZ": 0.264,
+    "shelfHeight": 0.49629999999999996
+  },
+  "drinking_glass": {
+    "behavior": "grab",
+    "body": {
+      "id": "kitchen.drinking-glass",
+      "version": 1,
+      "scale": [
+        0.084,
+        0.124,
+        0.084
+      ]
+    },
+    "mass": 0.4
+  },
+  "mug": {
+    "behavior": "grab",
+    "body": {
+      "id": "kitchen.mug",
+      "version": 1,
+      "scale": [
+        0.136961,
+        0.105,
+        0.094
+      ]
+    },
+    "mass": 0.4
+  },
+  "plate": {
+    "behavior": "grab",
+    "body": {
+      "id": "kitchen.plate",
+      "version": 1,
+      "scale": [
+        0.23,
+        0.022,
+        0.23
+      ]
+    },
+    "mass": 0.4
+  },
+  "rice_bowl": {
+    "behavior": "grab",
+    "body": {
+      "id": "kitchen.rice-bowl",
+      "version": 1,
+      "scale": [
+        0.13,
+        0.067,
+        0.13
+      ]
+    },
+    "mass": 0.4
+  },
+  "frying_pan": {
+    "behavior": "grab",
+    "body": {
+      "id": "kitchen.frying-pan",
+      "version": 1,
+      "scale": [
+        0.375,
+        0.042,
+        0.23
+      ]
+    },
+    "mass": 0.4
+  },
+  "pot": {
+    "behavior": "grab",
+    "body": {
+      "id": "kitchen.pot",
+      "version": 1,
+      "scale": [
+        0.273901,
+        0.105,
+        0.2
+      ]
+    },
+    "mass": 0.4
+  },
+  "kettle": {
+    "behavior": "grab",
+    "body": {
+      "id": "kitchen.kettle",
+      "version": 1,
+      "scale": [
+        0.255402,
+        0.231,
+        0.2185
+      ]
+    },
+    "mass": 0.4
+  },
+  "spoon": {
+    "behavior": "grab",
+    "body": {
+      "id": "kitchen.spoon",
+      "version": 1,
+      "scale": [
+        0.193,
+        0.015,
+        0.0378
+      ]
+    },
+    "mass": 0.2
+  },
+  "fork": {
+    "behavior": "grab",
+    "body": {
+      "id": "kitchen.fork",
+      "version": 1,
+      "scale": [
+        0.192,
+        0.01,
+        0.033
+      ]
+    },
+    "mass": 0.2
+  },
+  "chopsticks": {
+    "behavior": "grab-pair",
+    "body": {
+      "id": "kitchen.chopsticks",
+      "version": 1,
+      "scale": [
+        0.230122,
+        0.007,
+        0.028999
+      ]
+    },
+    "mass": 0.2
+  },
+  "kitchen_knife": {
+    "behavior": "grab",
+    "body": {
+      "id": "kitchen.kitchen-knife",
+      "version": 1,
+      "scale": [
+        0.2755,
+        0.018,
+        0.047
+      ]
+    },
+    "mass": 0.2
+  },
+  "cutting_board": {
+    "behavior": "grab",
+    "body": {
+      "id": "kitchen.cutting-board",
+      "version": 1,
+      "scale": [
+        0.355,
+        0.018,
+        0.21
+      ]
+    },
+    "mass": 0.2
+  },
+  "sink": {
+    "behavior": "fixed",
+    "body": {
+      "id": "kitchen.sink",
+      "version": 1,
+      "scale": [
+        0.5,
+        0.16,
+        0.38
+      ]
+    },
+    "mass": 0
+  },
+  "faucet": {
+    "behavior": "fixed",
+    "body": {
+      "id": "kitchen.faucet",
+      "version": 1,
+      "scale": [
+        0.119,
+        0.262603,
+        0.1955
+      ]
+    },
+    "mass": 0
+  },
+  "drawer": {
+    "behavior": "slide",
+    "body": {
+      "id": "kitchen.drawer",
+      "version": 1,
+      "scale": [
+        0.58,
+        0.18,
+        0.4775
+      ]
+    },
+    "mass": 1.4
+  },
+  "table": {
+    "behavior": "fixed",
+    "body": {
+      "id": "kitchen.table",
+      "version": 1,
+      "scale": [
+        1.1,
+        0.72,
+        0.68
+      ]
+    },
+    "mass": 0
+  },
+  "chair": {
+    "behavior": "movable",
+    "body": {
+      "id": "kitchen.chair",
+      "version": 1,
+      "scale": [
+        0.43,
+        0.825,
+        0.43
+      ]
+    },
+    "mass": 3
+  }
+}

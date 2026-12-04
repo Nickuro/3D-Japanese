@@ -1,0 +1,56 @@
+Typecheck passed
+Building Nuxt for production...
+窶｢ Loading Nuxt config
+窶｢ Nuxt 4.7.0 (with Nitro 2.14.0, Vite 8.4.0 and Vue 3.5.46)
+窶｢ Setting up modules
+窶｢ Preparing app
+窶｢ Deploy target: node-server
+窶｢ Generating types
+窶｢ Building
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+窶｢ Bundling client
+窶｢ Bundling client (9.82s ﾂｷ total 15.9s)
+
+ WARN  [plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+
+
+ WARN  [PLUGIN_TIMINGS] JavaScript callbacks ran for 5.1s of the 7.3s build (70%).
+
+  total  %build  calls   avg    max  callback
+   1.2s     16%  13432  88ﾂｵs  8.5ms  plugin nuxt:import-protection:impound ﾂｷ resolveId
+      -       -    141     -      -  plugin nuxt:resolve-bare-imports ﾂｷ resolveId
+      -       -     13     -      -  plugin nuxt:ssr-styles:client ﾂｷ resolveId
+      -       -     43     -      -  plugin nuxt:vue-packages ﾂｷ resolveId
+
+A "-" means calls of that hook overlapped, so their times include other work.
+To see how much CPU time that hook uses, run the build with node --cpu-prof.
+
+Learn more at https://rolldown.rs/reference/InputOptions.checks#bundlertimings
+
+
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+窶｢ Bundling server
+窶｢ Bundling nitro
+窶｢ Bundling nitro (18.5s ﾂｷ total 24.6s)
+node_modules/.cache/nuxt/.nuxt/dist/server/server.mjs (6822:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+* esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+* will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/.cache/nuxt/.nuxt/dist/server/server.mjs" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+窶｢ Bundling nitro (24.1s ﾂｷ total 30.2s)
+* Client (vite) built in 7.22s ﾂｷ 8.13 MB (1.83 MB gzip)
+  Server (vite) built in 1.18s ﾂｷ 518.43 kB
+  Nitro (rollup) built in 12.2s ﾂｷ 2.33 MB
+* Build complete in 31.9s
+  config 1.72s ﾂｷ modules 215ms ﾂｷ app 2.75s ﾂｷ types 1.42s ﾂｷ build 25.8s
+* You can preview this build using npx nuxt preview

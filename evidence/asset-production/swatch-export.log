@@ -1,0 +1,23 @@
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Nich2\\AppData\\Roaming\\Blender Foundation').
+Info: Saved as "material-study.blend"
+INFO Draco mesh compression is available, use library at C:\Users\Nich2\Documents\Influent\node_modules\.cache\blender-4.5.0-windows-x64\4.5\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+11:22:22 | INFO: Starting glTF 2.0 export
+11:22:22 | INFO: Extracting primitive: Cube
+11:22:22 | INFO: Primitives created: 1
+11:22:22 | INFO: Extracting primitive: Sphere.001
+11:22:22 | INFO: Primitives created: 1
+11:22:22 | INFO: Extracting primitive: Sphere.004
+11:22:22 | INFO: Primitives created: 1
+11:22:22 | INFO: Extracting primitive: Sphere.003
+11:22:22 | INFO: Primitives created: 1
+11:22:22 | INFO: Extracting primitive: Sphere.002
+11:22:22 | INFO: Primitives created: 1
+11:22:22 | INFO: Extracting primitive: Sphere.005
+11:22:22 | INFO: Primitives created: 1
+11:22:22 | INFO: Extracting primitive: Sphere
+11:22:22 | INFO: Primitives created: 1
+11:22:22 | INFO: Finished glTF 2.0 export in 0.03998303413391113 s
+
+Blender 4.5.0 (hash 8cb6b388974a built 2025-07-15 01:36:24)
+
+Blender quit

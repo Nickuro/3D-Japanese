@@ -1,0 +1,1306 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.refrigerator",
+    "version": 1,
+    "title": "Refrigerator",
+    "model": "/fixtures/kitchen.refrigerator-v1.glb",
+    "sha256": "66e3f7ad931130f3f93100639e9dca64f3e7532f9faee77500429428ad6c3fa8",
+    "dimensions": [
+      0.72,
+      1.68,
+      0.68
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_bottom",
+        "profile": "plastic"
+      },
+      {
+        "node": "MESH_back",
+        "profile": "plastic"
+      },
+      {
+        "node": "MESH_left",
+        "profile": "plastic"
+      },
+      {
+        "node": "MESH_right",
+        "profile": "plastic"
+      },
+      {
+        "node": "MESH_shelf",
+        "profile": "plastic"
+      },
+      {
+        "node": "MESH_top",
+        "profile": "plastic"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_bottom",
+        "shape": "box"
+      },
+      {
+        "node": "COL_back",
+        "shape": "box"
+      },
+      {
+        "node": "COL_left",
+        "shape": "box"
+      },
+      {
+        "node": "COL_right",
+        "shape": "box"
+      },
+      {
+        "node": "COL_shelf",
+        "shape": "box"
+      },
+      {
+        "node": "COL_top",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.refrigerator-door",
+    "version": 1,
+    "title": "Refrigerator Door",
+    "model": "/fixtures/kitchen.refrigerator-door-v1.glb",
+    "sha256": "68111f88174da42ce5f300b316927f890d1bf42e6b4e6961ff959e1978b358cd",
+    "dimensions": [
+      0.72,
+      1.668,
+      0.094
+    ],
+    "pivot": "PIVOT_door",
+    "meshes": [
+      {
+        "node": "MESH_panel",
+        "profile": "plastic"
+      },
+      {
+        "node": "MESH_freezer-trim",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_pull",
+        "profile": "metal"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_panel",
+        "shape": "box"
+      }
+    ],
+    "parts": [
+      {
+        "node": "PART_door",
+        "pivot": "PIVOT_door",
+        "collider": "COL_panel",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "limitsDegrees": [
+          -105,
+          0
+        ]
+      }
+    ],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.microwave",
+    "version": 1,
+    "title": "Microwave",
+    "model": "/fixtures/kitchen.microwave-v1.glb",
+    "sha256": "e3d00c48f3b171dc6c3b383caf175ec852cc7683e2c86712d2c27261bfd2cd27",
+    "dimensions": [
+      0.53,
+      0.33,
+      0.38
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_bottom",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_back",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_left",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_right",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_shelf",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_top",
+        "profile": "metal"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_bottom",
+        "shape": "box"
+      },
+      {
+        "node": "COL_back",
+        "shape": "box"
+      },
+      {
+        "node": "COL_left",
+        "shape": "box"
+      },
+      {
+        "node": "COL_right",
+        "shape": "box"
+      },
+      {
+        "node": "COL_shelf",
+        "shape": "box"
+      },
+      {
+        "node": "COL_top",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.microwave-door",
+    "version": 1,
+    "title": "Microwave Door",
+    "model": "/fixtures/kitchen.microwave-door-v1.glb",
+    "sha256": "9ea66393962e590ac89f3c6e50261713130f677df4df9faba2249f36ed1b41a1",
+    "dimensions": [
+      0.53,
+      0.318,
+      0.064
+    ],
+    "pivot": "PIVOT_door",
+    "meshes": [
+      {
+        "node": "MESH_panel",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_window",
+        "profile": "glass"
+      },
+      {
+        "node": "MESH_dial",
+        "profile": "plastic"
+      },
+      {
+        "node": "MESH_dial.001",
+        "profile": "plastic"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_panel",
+        "shape": "box"
+      }
+    ],
+    "parts": [
+      {
+        "node": "PART_door",
+        "pivot": "PIVOT_door",
+        "collider": "COL_panel",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "limitsDegrees": [
+          -105,
+          0
+        ]
+      }
+    ],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.cupboard",
+    "version": 1,
+    "title": "Cupboard",
+    "model": "/fixtures/kitchen.cupboard-v1.glb",
+    "sha256": "99083c5e5377649b7044f6e564c82ca52d545d7108fe884c4c4ebede8ea702b3",
+    "dimensions": [
+      0.86,
+      1.14,
+      0.48
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_bottom",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_back",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_left",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_right",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_shelf",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_top",
+        "profile": "wood"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_bottom",
+        "shape": "box"
+      },
+      {
+        "node": "COL_back",
+        "shape": "box"
+      },
+      {
+        "node": "COL_left",
+        "shape": "box"
+      },
+      {
+        "node": "COL_right",
+        "shape": "box"
+      },
+      {
+        "node": "COL_shelf",
+        "shape": "box"
+      },
+      {
+        "node": "COL_top",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.cupboard-door",
+    "version": 1,
+    "title": "Cupboard Door",
+    "model": "/fixtures/kitchen.cupboard-door-v1.glb",
+    "sha256": "bbaee8520c25c75d97016ed05040d0a06a6913ebf5ec2df391dc4c15cdaeadb7",
+    "dimensions": [
+      0.86,
+      1.128,
+      0.0825
+    ],
+    "pivot": "PIVOT_door",
+    "meshes": [
+      {
+        "node": "MESH_panel",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_stile-0.34400000000000003",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_stile0.34400000000000003",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_pull",
+        "profile": "metal"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_panel",
+        "shape": "box"
+      }
+    ],
+    "parts": [
+      {
+        "node": "PART_door",
+        "pivot": "PIVOT_door",
+        "collider": "COL_panel",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "limitsDegrees": [
+          -105,
+          0
+        ]
+      }
+    ],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.drinking-glass",
+    "version": 1,
+    "title": "Drinking Glass",
+    "model": "/fixtures/kitchen.drinking-glass-v1.glb",
+    "sha256": "50f1d6f389d53732e2e5a88f6b3ccb518d8b604ed3f6af1bc3680f7ea83b9d6f",
+    "dimensions": [
+      0.084,
+      0.124,
+      0.084
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_body",
+        "profile": "glass"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_body",
+        "shape": "cylinder"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.mug",
+    "version": 1,
+    "title": "Mug",
+    "model": "/fixtures/kitchen.mug-v1.glb",
+    "sha256": "1cbfba346f2b0d18f16b3f8cb7482d281789ba4f0b4a8cb494f663736dfcf216",
+    "dimensions": [
+      0.136961,
+      0.105,
+      0.094
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_body",
+        "profile": "ceramic"
+      },
+      {
+        "node": "MESH_handle",
+        "profile": "ceramic"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_body",
+        "shape": "cylinder"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.plate",
+    "version": 1,
+    "title": "Plate",
+    "model": "/fixtures/kitchen.plate-v1.glb",
+    "sha256": "9524c2ea8e613dce441b5ab332b05fb88391e88f9c409da4c8896cebe23f4dae",
+    "dimensions": [
+      0.23,
+      0.022,
+      0.23
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_body",
+        "profile": "ceramic"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_body",
+        "shape": "cylinder"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.rice-bowl",
+    "version": 1,
+    "title": "Rice Bowl",
+    "model": "/fixtures/kitchen.rice-bowl-v1.glb",
+    "sha256": "453d76854157be5618d7b93f7fdc0bb94e7342a458c322e6a1de19414765c420",
+    "dimensions": [
+      0.13,
+      0.067,
+      0.13
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_body",
+        "profile": "ceramic"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_body",
+        "shape": "cylinder"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.frying-pan",
+    "version": 1,
+    "title": "Frying Pan",
+    "model": "/fixtures/kitchen.frying-pan-v1.glb",
+    "sha256": "295fbe1581972e6ece15e1fb019ecee4acdf3a233fec31e5dafd17e2501f9160",
+    "dimensions": [
+      0.375,
+      0.042,
+      0.23
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_body",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_grip",
+        "profile": "plastic"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_body",
+        "shape": "cylinder"
+      },
+      {
+        "node": "COL_grip",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.pot",
+    "version": 1,
+    "title": "Pot",
+    "model": "/fixtures/kitchen.pot-v1.glb",
+    "sha256": "530a3349b019ddd5ecfa5fc616dee49fe8e2aaf9d662cec3f85b2bdf90fb42e4",
+    "dimensions": [
+      0.273901,
+      0.105,
+      0.2
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_body",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_ear-1",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_ear1",
+        "profile": "metal"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_body",
+        "shape": "cylinder"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.kettle",
+    "version": 1,
+    "title": "Kettle",
+    "model": "/fixtures/kitchen.kettle-v1.glb",
+    "sha256": "f619b6cb27ebd90a00d622da83ded5f11a6e5b5a66eb1e2ba84d0e010ec15ccf",
+    "dimensions": [
+      0.255402,
+      0.231,
+      0.2185
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_body",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_bail",
+        "profile": "plastic"
+      },
+      {
+        "node": "MESH_spout",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_lid",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_knob",
+        "profile": "plastic"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_body",
+        "shape": "cylinder"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.spoon",
+    "version": 1,
+    "title": "Spoon",
+    "model": "/fixtures/kitchen.spoon-v1.glb",
+    "sha256": "df4c5f57ab4ece4be151cb0b8917bce15c10864d173d507f85bf554391a295a0",
+    "dimensions": [
+      0.193,
+      0.015,
+      0.0378
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_handle",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_bowl",
+        "profile": "metal"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_handle",
+        "shape": "box"
+      },
+      {
+        "node": "COL_head",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.fork",
+    "version": 1,
+    "title": "Fork",
+    "model": "/fixtures/kitchen.fork-v1.glb",
+    "sha256": "7fb27bd7c960e80ebdba63745e3ff70b47c7e1095b1dd71605a83ea067ccf721",
+    "dimensions": [
+      0.192,
+      0.01,
+      0.033
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_handle",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_shoulder",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_tine0",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_tine1",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_tine2",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_tine3",
+        "profile": "metal"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_handle",
+        "shape": "box"
+      },
+      {
+        "node": "COL_head",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.chopsticks",
+    "version": 1,
+    "title": "Chopsticks",
+    "model": "/fixtures/kitchen.chopsticks-v1.glb",
+    "sha256": "44b4acf7498dd491118394ac57860271e77044c49d5477d29636c51d82cf5a0b",
+    "dimensions": [
+      0.230122,
+      0.007,
+      0.028999
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_stick-1",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_stick1",
+        "profile": "wood"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_pair",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.kitchen-knife",
+    "version": 1,
+    "title": "Kitchen Knife",
+    "model": "/fixtures/kitchen.kitchen-knife-v1.glb",
+    "sha256": "3a2586821405193205e6d1327104d8d819e444b3132cc74ee0bf407ba11d4329",
+    "dimensions": [
+      0.2755,
+      0.018,
+      0.047
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_grip",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_blade",
+        "profile": "metal"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_grip",
+        "shape": "box"
+      },
+      {
+        "node": "COL_blade",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.cutting-board",
+    "version": 1,
+    "title": "Cutting Board",
+    "model": "/fixtures/kitchen.cutting-board-v1.glb",
+    "sha256": "fbe4f074f0485be0a02c2d87cf851f54c01f6ad04cc450df0d2fee6afb8e7009",
+    "dimensions": [
+      0.355,
+      0.018,
+      0.21
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_board",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_tab",
+        "profile": "wood"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_board",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.sink",
+    "version": 1,
+    "title": "Sink",
+    "model": "/fixtures/kitchen.sink-v1.glb",
+    "sha256": "b265dd79f8fe95dc1421464db7c86277321413a854636b060aa30e77e0c0341c",
+    "dimensions": [
+      0.5,
+      0.16,
+      0.38
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_bottom",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_back",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_left",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_right",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_front",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_drain",
+        "profile": "plastic"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_bottom",
+        "shape": "box"
+      },
+      {
+        "node": "COL_back",
+        "shape": "box"
+      },
+      {
+        "node": "COL_left",
+        "shape": "box"
+      },
+      {
+        "node": "COL_right",
+        "shape": "box"
+      },
+      {
+        "node": "COL_front",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.faucet",
+    "version": 1,
+    "title": "Faucet",
+    "model": "/fixtures/kitchen.faucet-v1.glb",
+    "sha256": "7670d0b30db5f803ab4ff7adb6d09b4901512873bf2af634b8762a2e6fb6797e",
+    "dimensions": [
+      0.119,
+      0.262603,
+      0.1955
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_foot",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_neck",
+        "profile": "metal"
+      },
+      {
+        "node": "MESH_lever",
+        "profile": "metal"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_foot",
+        "shape": "cylinder"
+      },
+      {
+        "node": "COL_stem",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.drawer",
+    "version": 1,
+    "title": "Drawer",
+    "model": "/fixtures/kitchen.drawer-v1.glb",
+    "sha256": "0258212f1b5c22b9c73b40581c6ce88c431c67fa9b2a90564fcffaf3409f8a9e",
+    "dimensions": [
+      0.58,
+      0.18,
+      0.4775
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_bottom",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_back",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_left",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_right",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_front",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_pull",
+        "profile": "metal"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_bottom",
+        "shape": "box"
+      },
+      {
+        "node": "COL_back",
+        "shape": "box"
+      },
+      {
+        "node": "COL_left",
+        "shape": "box"
+      },
+      {
+        "node": "COL_right",
+        "shape": "box"
+      },
+      {
+        "node": "COL_front",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.table",
+    "version": 1,
+    "title": "Table",
+    "model": "/fixtures/kitchen.table-v1.glb",
+    "sha256": "e262dc2109c4625ec6afc0c2d74143fb727bccd255409c8183a0aa1ccef9ac60",
+    "dimensions": [
+      1.1,
+      0.72,
+      0.68
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_top",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_leg-1-1",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_leg-11",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_leg1-1",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_leg11",
+        "profile": "wood"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_top",
+        "shape": "box"
+      },
+      {
+        "node": "COL_leg-1-1",
+        "shape": "box"
+      },
+      {
+        "node": "COL_leg-11",
+        "shape": "box"
+      },
+      {
+        "node": "COL_leg1-1",
+        "shape": "box"
+      },
+      {
+        "node": "COL_leg11",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "id": "kitchen.chair",
+    "version": 1,
+    "title": "Chair",
+    "model": "/fixtures/kitchen.chair-v1.glb",
+    "sha256": "80bb86b8a7090f4c1c68f6a44e38302d35c3034b471d0d61982dc07e7b9b808c",
+    "dimensions": [
+      0.43,
+      0.825,
+      0.43
+    ],
+    "pivot": "PIVOT_body",
+    "meshes": [
+      {
+        "node": "MESH_top",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_leg-1-1",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_leg-11",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_leg1-1",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_leg11",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_upright-1",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_upright1",
+        "profile": "wood"
+      },
+      {
+        "node": "MESH_backrest",
+        "profile": "wood"
+      }
+    ],
+    "colliders": [
+      {
+        "node": "COL_top",
+        "shape": "box"
+      },
+      {
+        "node": "COL_leg-1-1",
+        "shape": "box"
+      },
+      {
+        "node": "COL_leg-11",
+        "shape": "box"
+      },
+      {
+        "node": "COL_leg1-1",
+        "shape": "box"
+      },
+      {
+        "node": "COL_leg11",
+        "shape": "box"
+      },
+      {
+        "node": "COL_upright-1",
+        "shape": "box"
+      },
+      {
+        "node": "COL_upright1",
+        "shape": "box"
+      },
+      {
+        "node": "COL_backrest",
+        "shape": "box"
+      }
+    ],
+    "parts": [],
+    "source": {
+      "creator": "Object Study project",
+      "path": "tools/assets/kitchen.py",
+      "history": "Original procedural prototype, authored in metres for AST-005."
+    },
+    "licence": {
+      "id": "LicenseRef-ProjectFixture",
+      "attribution": "Object Study development fixture",
+      "terms": "Project-authored geometry for use in this game and its verification builds."
+    }
+  }
+]

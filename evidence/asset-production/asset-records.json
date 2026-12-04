@@ -1,0 +1,12 @@
+{
+  "browser": "158.0.8127.38",
+  "records": [
+    "Tea canistercylinder@2 · 0.22 × 0.32 × 0.22 mMESH_body · MAT_metalMESH_lid · MAT_plasticCOL_body · cylinderPIVOT_bodyObject Study project · LicenseRef-ProjectFixturetools/fixtures/render-assets.mjs · Project-authored geometry for use in this game and its verification builds.",
+    "Hinged cabinet doordoor@2 · 1.29 × 1.36 × 0.08 mMESH_panel · MAT_woodMESH_pull · MAT_metalCOL_door · boxPIVOT_doorPART_door · -105 to 0°Object Study project · LicenseRef-ProjectFixturetools/fixtures/render-assets.mjs · Project-authored geometry for use in this game and its verification builds."
+  ],
+  "failures": [
+    "[ { \"expected\": \"object\", \"code\": \"invalid_type\", \"path\": [ 0, \"licence\" ], \"message\": \"Invalid input: expected object, received undefined\" } ]",
+    "Error: door@2 pivot: unresolved node PIVOT_missing",
+    "Error: cylinder@2 sha256: GLB digest mismatch"
+  ]
+}

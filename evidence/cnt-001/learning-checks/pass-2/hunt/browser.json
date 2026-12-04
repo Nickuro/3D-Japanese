@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-03T07:59:58.578Z",
+  "browser": "158.0.8127.107",
+  "node": "v26.14.0",
+  "url": "http://127.0.0.1:4386",
+  "world": "workshop@4",
+  "pack": "ja-fixture@2",
+  "observations": [
+    {
+      "action": "Fresh guest starts hunt",
+      "hunt": "No discovered words are within reach. Explore, inspect an object, or move closer and try again.",
+      "discoveries": "Discoveries 0"
+    },
+    {
+      "action": "Selected target",
+      "target": "mug · Select"
+    },
+    {
+      "action": "Previously discovered original completes hunt",
+      "hunt": "Hunt complete! マグカップ · 1 selection.",
+      "discoveries": "Discoveries 1"
+    },
+    {
+      "action": "Selected target",
+      "target": "worktop · Fixed · Select"
+    },
+    {
+      "action": "Wrong fixed table keeps round active",
+      "hunt": "Find マグカップ\n\nまぐかっぷ · drinking cup with a handle\n\nPoint at an object and press E or click to select.\n\nTry again. That object does not match the prompt.",
+      "discoveries": "Discoveries 1"
+    },
+    {
+      "action": "Selected target",
+      "target": "mug spare · Select"
+    },
+    {
+      "action": "Previously uninspected equivalent mug completes same round",
+      "hunt": "Hunt complete! マグカップ · 2 selections.",
+      "discoveries": "Discoveries 1"
+    },
+    {
+      "action": "Known vocabulary outside inspection reach",
+      "hunt": "No discovered words are within reach. Explore, inspect an object, or move closer and try again.",
+      "discoveries": "Discoveries 1"
+    },
+    {
+      "action": "Selected target",
+      "target": "mug · Select"
+    },
+    {
+      "action": "Back in reach after reset",
+      "hunt": "Hunt complete! マグカップ · 1 selection.",
+      "discoveries": "Discoveries 1"
+    }
+  ],
+  "errors": []
+}

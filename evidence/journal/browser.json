@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-03T07:28:46.911Z",
+  "browser": "158.0.8127.107",
+  "node": "v24.22.3",
+  "url": "http://127.0.0.1:4371",
+  "world": "workshop@4",
+  "pack": "ja-fixture@2",
+  "inspected": [
+    {
+      "source": "Aimed object · mug",
+      "written": "マグカップ"
+    },
+    {
+      "source": "Aimed object · mug-spare",
+      "written": "マグカップ"
+    }
+  ],
+  "observations": [
+    {
+      "action": "Look at mug before inspection",
+      "count": "Discoveries 0",
+      "visible": []
+    },
+    {
+      "action": "Failed lookup",
+      "count": "Discoveries 0",
+      "visible": []
+    },
+    {
+      "action": "First physical mug",
+      "count": "Discoveries 1",
+      "visible": [
+        "マグカップ\nまぐかっぷ\ndrinking cup with a handle"
+      ]
+    },
+    {
+      "action": "Second physical mug",
+      "count": "Discoveries 1",
+      "visible": [
+        "マグカップ\nまぐかっぷ\ndrinking cup with a handle"
+      ]
+    },
+    {
+      "action": "Translation only",
+      "count": "Discoveries 1",
+      "visible": [
+        "マグカップ\ndrinking cup with a handle"
+      ]
+    },
+    {
+      "action": "Written form only",
+      "count": "Discoveries 1",
+      "visible": [
+        "マグカップ"
+      ]
+    },
+    {
+      "action": "Reading only",
+      "count": "Discoveries 1",
+      "visible": [
+        "マグカップ\nまぐかっぷ"
+      ]
+    },
+    {
+      "action": "Reopened journal",
+      "count": "Discoveries 1",
+      "visible": [
+        "マグカップ\nまぐかっぷ"
+      ]
+    },
+    {
+      "action": "Both fields restored",
+      "count": "Discoveries 1",
+      "visible": [
+        "マグカップ\nまぐかっぷ\ndrinking cup with a handle"
+      ]
+    },
+    {
+      "action": "Different concept adds a second word",
+      "count": "Discoveries 2",
+      "visible": [
+        "マグカップ\nまぐかっぷ\ndrinking cup with a handle",
+        "テーブル\nてーぶる\ntable"
+      ]
+    },
+    {
+      "action": "Both words with optional fields hidden",
+      "count": "Discoveries 2",
+      "visible": [
+        "マグカップ",
+        "テーブル"
+      ]
+    }
+  ],
+  "errors": []
+}

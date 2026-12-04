@@ -1,0 +1,15 @@
+{
+  "browser": "158.0.8127.38",
+  "selected": [
+    "tea-mug",
+    "table"
+  ],
+  "cycle": "entities.1.parentId · table: parent cycle through table",
+  "afterRejection": {
+    "table": null,
+    "tea-mug": "table"
+  },
+  "afterDetach": {
+    "tea-mug": null
+  }
+}

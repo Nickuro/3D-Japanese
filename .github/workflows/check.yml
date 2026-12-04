@@ -1,0 +1,22 @@
+name: Milestone checks
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.22.3
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+      - run: pnpm exec playwright-core install --with-deps chrome
+      - name: Browser smoke
+        run: |
+          pnpm --filter @room/game exec nuxt dev --host 127.0.0.1 --port 3000 > /tmp/game.log 2>&1 &
+          for i in {1..60}; do curl -fsS http://127.0.0.1:3000/ > /dev/null && break; sleep 1; done
+          node evidence/spike.mjs
+          pnpm test:e2e
+          pnpm test:rendering
+          node tests/browser/rendering-production.mjs

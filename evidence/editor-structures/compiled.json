@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 1,
+  "id": "construction-80ddd50d-47ee-4dbb-8f67-ceecea63472f",
+  "version": 14,
+  "name": "Construction study",
+  "description": "Session-local structural compilation",
+  "spawn": {
+    "position": [
+      0,
+      0.9,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  "environment": {
+    "lightingProfile": "workshop-day",
+    "gravity": [
+      0,
+      -9.81,
+      0
+    ]
+  },
+  "bounds": {
+    "minimum": [
+      -8,
+      -5,
+      -8
+    ],
+    "maximum": [
+      8,
+      7.8,
+      8
+    ]
+  },
+  "supportedLanguages": [],
+  "dependencies": [
+    {
+      "id": "box",
+      "version": 1
+    }
+  ],
+  "entities": [
+    {
+      "id": "floor",
+      "name": "Floor",
+      "asset": {
+        "id": "box",
+        "version": 1
+      },
+      "transform": {
+        "position": [
+          0,
+          -0.09,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          4,
+          0.18,
+          4
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "static",
+          "mass": 0,
+          "friction": 0.8,
+          "restitution": 0
+        },
+        {
+          "type": "structuralSurface",
+          "owner": "floor",
+          "material": "tile",
+          "repeatMetres": 0.5
+        }
+      ],
+      "enabled": true,
+      "tags": []
+    },
+    {
+      "id": "wall-north",
+      "name": "North wall",
+      "asset": {
+        "id": "box",
+        "version": 1
+      },
+      "transform": {
+        "position": [
+          -1.815,
+          1.4,
+          -2.09
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          0.73,
+          2.8,
+          0.18
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "static",
+          "mass": 0,
+          "friction": 0.8,
+          "restitution": 0
+        },
+        {
+          "type": "structuralSurface",
+          "owner": "wall-north",
+          "material": "plaster",
+          "repeatMetres": 0.5
+        }
+      ],
+      "enabled": true,
+      "tags": []
+    },
+    {
+      "id": "wall-north/0445887e-a275-439f-ba82-9356ee95d5cd-left/0445887e-a275-439f-ba82-9356ee95d5cd-head",
+      "name": "North wall",
+      "asset": {
+        "id": "box",
+        "version": 1
+      },
+      "transform": {
+        "position": [
+          -0.8999999999999999,
+          2.45,
+          -2.09
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.1,
+          0.6999999999999997,
+          0.18
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "static",
+          "mass": 0,
+          "friction": 0.8,
+          "restitution": 0
+        },
+        {
+          "type": "structuralSurface",
+          "owner": "wall-north",
+          "material": "plaster",
+          "repeatMetres": 0.5
+        }
+      ],
+      "enabled": true,
+      "tags": []
+    },
+    {
+      "id": "wall-north/0445887e-a275-439f-ba82-9356ee95d5cd-right/base",
+      "name": "North wall",
+      "asset": {
+        "id": "box",
+        "version": 1
+      },
+      "transform": {
+        "position": [
+          0,
+          1.4,
+          -2.09
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          0.7,
+          2.8,
+          0.18
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "static",
+          "mass": 0,
+          "friction": 0.8,
+          "restitution": 0
+        },
+        {
+          "type": "structuralSurface",
+          "owner": "wall-north",
+          "material": "plaster",
+          "repeatMetres": 0.5
+        }
+      ],
+      "enabled": true,
+      "tags": []
+    },
+    {
+      "id": "wall-north/28eb81d8-4210-4d6d-a108-ca380f2a20e1-left/base",
+      "name": "North wall",
+      "asset": {
+        "id": "box",
+        "version": 1
+      },
+      "transform": {
+        "position": [
+          0.9500000000000002,
+          0.5,
+          -2.09
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.1999999999999997,
+          1,
+          0.18
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "static",
+          "mass": 0,
+          "friction": 0.8,
+          "restitution": 0
+        },
+        {
+          "type": "structuralSurface",
+          "owner": "wall-north",
+          "material": "plaster",
+          "repeatMetres": 0.5
+        }
+      ],
+      "enabled": true,
+      "tags": []
+    },
+    {
+      "id": "wall-north/28eb81d8-4210-4d6d-a108-ca380f2a20e1-left/28eb81d8-4210-4d6d-a108-ca380f2a20e1-head",
+      "name": "North wall",
+      "asset": {
+        "id": "box",
+        "version": 1
+      },
+      "transform": {
+        "position": [
+          0.9500000000000002,
+          2.3499999999999996,
+          -2.09
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.1999999999999997,
+          0.8999999999999999,
+          0.18
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "static",
+          "mass": 0,
+          "friction": 0.8,
+          "restitution": 0
+        },
+        {
+          "type": "structuralSurface",
+          "owner": "wall-north",
+          "material": "plaster",
+          "repeatMetres": 0.5
+        }
+      ],
+      "enabled": true,
+      "tags": []
+    },
+    {
+      "id": "wall-north/28eb81d8-4210-4d6d-a108-ca380f2a20e1-right/base",
+      "name": "North wall",
+      "asset": {
+        "id": "box",
+        "version": 1
+      },
+      "transform": {
+        "position": [
+          1.8649999999999998,
+          1.4,
+          -2.09
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          0.6299999999999999,
+          2.8,
+          0.18
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "static",
+          "mass": 0,
+          "friction": 0.8,
+          "restitution": 0
+        },
+        {
+          "type": "structuralSurface",
+          "owner": "wall-north",
+          "material": "plaster",
+          "repeatMetres": 0.5
+        }
+      ],
+      "enabled": true,
+      "tags": []
+    },
+    {
+      "id": "wall-east",
+      "name": "East wall",
+      "asset": {
+        "id": "box",
+        "version": 1
+      },
+      "transform": {
+        "position": [
+          2.09,
+          1.4,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          0.18,
+          2.8,
+          4
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "static",
+          "mass": 0,
+          "friction": 0.8,
+          "restitution": 0
+        },
+        {
+          "type": "structuralSurface",
+          "owner": "wall-east",
+          "material": "plaster",
+          "repeatMetres": 0.5
+        }
+      ],
+      "enabled": true,
+      "tags": []
+    },
+    {
+      "id": "wall-south",
+      "name": "South wall",
+      "asset": {
+        "id": "box",
+        "version": 1
+      },
+      "transform": {
+        "position": [
+          2.220446049250313e-16,
+          1.4,
+          2.09
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          4.359999999999999,
+          2.8,
+          0.18
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "static",
+          "mass": 0,
+          "friction": 0.8,
+          "restitution": 0
+        },
+        {
+          "type": "structuralSurface",
+          "owner": "wall-south",
+          "material": "plaster",
+          "repeatMetres": 0.5
+        }
+      ],
+      "enabled": true,
+      "tags": []
+    },
+    {
+      "id": "wall-west",
+      "name": "West wall",
+      "asset": {
+        "id": "box",
+        "version": 1
+      },
+      "transform": {
+        "position": [
+          -2.09,
+          1.4,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          0.18,
+          2.8,
+          4
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "static",
+          "mass": 0,
+          "friction": 0.8,
+          "restitution": 0
+        },
+        {
+          "type": "structuralSurface",
+          "owner": "wall-west",
+          "material": "plaster",
+          "repeatMetres": 0.5
+        }
+      ],
+      "enabled": true,
+      "tags": []
+    },
+    {
+      "id": "ceiling",
+      "name": "Ceiling",
+      "asset": {
+        "id": "box",
+        "version": 1
+      },
+      "transform": {
+        "position": [
+          0,
+          2.86,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          4,
+          0.12,
+          4
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "static",
+          "mass": 0,
+          "friction": 0.8,
+          "restitution": 0
+        },
+        {
+          "type": "structuralSurface",
+          "owner": "ceiling",
+          "material": "plaster",
+          "repeatMetres": 0.5
+        }
+      ],
+      "enabled": true,
+      "tags": []
+    }
+  ]
+}

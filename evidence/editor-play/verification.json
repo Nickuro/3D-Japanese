@@ -1,0 +1,128 @@
+{
+  "ticket": "EDT-012",
+  "date": "2026-12-01",
+  "runtime": {
+    "node": "v24.22.1",
+    "pnpm": "11.25.0",
+    "automatedBrowser": "Playwright Chromium 158.0.8127.38",
+    "directBrowser": "VS Code Electron 43.8.10 / Chrome 150.0.7871.250"
+  },
+  "repository": {
+    "branch": "master",
+    "baseCommit": "56a9ef9 init",
+    "preExistingChange": "Influent.zip was modified before this continuation and was preserved.",
+    "status": "Tracked source/evidence files modified for EDT-012; new evidence files added. No commits created."
+  },
+  "commands": [
+    {
+      "command": "pnpm test:editor-play",
+      "exitCode": 0,
+      "result": "Three normal cycles and six deterministic failure scenarios passed, including recovery after each failure."
+    },
+    {
+      "command": "pnpm check",
+      "exitCode": 0,
+      "result": "Lint and boundaries, 29 unit tests, asset CLI cases, TypeScript/Vue type checks and all three production builds passed."
+    }
+  ],
+  "earlierAttempts": [
+    {
+      "command": "pnpm test:editor-play",
+      "exitCode": 1,
+      "result": "Exposed a readiness race: recovery/timeout checks could run before the normal Play handshake cleared its deadline. The browser test now waits for the handshake state; final rerun passed.",
+      "screenshot": "failure.png"
+    },
+    {
+      "command": "pnpm check",
+      "exitCode": 2,
+      "result": "TypeScript rejected reading previewMessageListeners from the runtime resource type. The listener count is now captured explicitly in the preview receipt; final rerun passed."
+    },
+    {
+      "command": "pnpm check",
+      "exitCode": 1,
+      "result": "Initial shell invocation did not expose the session-local pnpm shim to lifecycle scripts. Rerun with the session shim directory and pinned Node directory on PATH."
+    }
+  ],
+  "canonicalSha256": {
+    "automatedDraftBeforeAndAfter": "02b7f3583f909db1b4b0ad7e8f52c621da91bfa2deadebb3a90f4ff1918cfed4",
+    "directBrowserDraftBeforeAndAfter": "749799b45ef7aabe958806a1f12158004815f14b786b2875e56def520992c5e4"
+  },
+  "limitations": [
+    "Direct embedded pointer lock returned WrongDocumentError in the VS Code browser.",
+    "Direct gameplay prop move/reset and stable fallback look remain unverified; Computer Use was unavailable in the unattended run.",
+    "QA-003 was not started because EDT-012 has not met its direct-browser verification gate."
+  ],
+  "continuation": {
+    "date": "2026-12-02",
+    "runtime": {
+      "node": "v26.14.0",
+      "pnpm": "11.25.0",
+      "repositoryNodeRequirement": "24.22.x",
+      "browser": "not used in this continuation"
+    },
+    "commands": [
+      {
+        "command": "node --version",
+        "exitCode": 0,
+        "result": "v26.14.0"
+      },
+      {
+        "command": "pnpm --version",
+        "exitCode": 0,
+        "result": "11.25.0"
+      },
+      {
+        "command": "pnpm check",
+        "exitCode": 0,
+        "result": "Passed lint/boundaries, 29 unit tests, asset CLI cases, TypeScript/Vue checks and three production builds under Node 26.14.0. pnpm emitted the unsupported-engine warning because package.json requires Node 24.22.x."
+      },
+      {
+        "command": "pnpm dlx node@24.22.1 --version",
+        "status": "blocked_before_execution",
+        "exitCode": null,
+        "result": "Permission gate denied downloading and executing external package code. No repository version or dependency manifest was changed."
+      },
+      {
+        "command": "pnpm test:editor-play",
+        "status": "not_rerun",
+        "exitCode": null,
+        "result": "Not run in this continuation because the local app access probe was denied for an unverified server identity. Prior Node 24.22.1 / Playwright Chromium 158.0.8127.38 result remains in browser.json."
+      }
+    ],
+    "directBrowser": {
+      "status": "not_repeated",
+      "result": "The local app access probe was denied; no new direct interaction, screenshot or receipt was produced. Prior manual evidence remains blocked for pointer lock and physical prop move/reset."
+    },
+    "permissionGatedReads": [
+      "docs/sources.md",
+      "docs/decisions.md",
+      "docs/quality.md",
+      "docs/kitchen.md",
+      "agents/task-template.md",
+      "apps/game/app/components/Workshop.client.vue"
+    ],
+    "canonicalHashes": {
+      "currentBeforeAfter": "not remeasured",
+      "priorAutomatedBeforeAfter": "02b7f3583f909db1b4b0ad7e8f52c621da91bfa2deadebb3a90f4ff1918cfed4",
+      "priorDirectBrowserBeforeAfter": "749799b45ef7aabe958806a1f12158004815f14b786b2875e56def520992c5e4"
+    },
+    "resourceCounts": {
+      "currentContinuation": "not measured",
+      "priorNormalAndFailureReceipts": "See browser.json; normal session counts and per-failure counts remain tied to prior Node 24 automated runs.",
+      "unresponsiveChild": "Runtime disposal unconfirmed; no zero-resource receipt fabricated."
+    },
+    "repository": {
+      "branch": "master",
+      "head": "56a9ef9 init",
+      "statusCommand": "git --no-pager status --short --branch",
+      "statusExitCode": 0,
+      "worktree": "EDT-012 source/evidence modifications remain, evidence screenshots/receipts are untracked, and Influent.zip remains modified as a pre-existing change.",
+      "commitsCreated": false
+    },
+    "authorization": {
+      "EDT-012": "not verified; pointer-lock and direct prop move/reset acceptance remain blocked",
+      "QA-003": "not started; gated on EDT-012 verification",
+      "laterTickets": "not started"
+    }
+  }
+}

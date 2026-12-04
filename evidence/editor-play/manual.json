@@ -1,0 +1,170 @@
+{
+  "ticket": "EDT-012",
+  "evidenceType": "direct-browser-interface",
+  "date": "2026-12-02",
+  "status": "blocked",
+  "environment": {
+    "driver": "VS Code integrated browser controlled through the browser page tools",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.148.0 Chrome/150.0.7871.250 Electron/43.8.10 Safari/537.36",
+    "browserVersion": "Chrome 150.0.7871.250",
+    "node": "v24.22.1",
+    "pnpm": "11.25.0",
+    "humanDesktopInput": "Unavailable: after the user requested /computer on, the Computer Use tool reported that it cannot be enabled while this chat runs unattended."
+  },
+  "workflow": {
+    "openedAuthoredScene": {
+      "result": "passed",
+      "scene": "Tea study"
+    },
+    "selectedEntity": {
+      "result": "passed",
+      "entityId": "tea-mug"
+    },
+    "positionedEditorCamera": {
+      "result": "passed",
+      "method": "Right-button drag in the editor viewport",
+      "screenshots": [
+        "manual-editor-before.png",
+        "manual-editor-camera.png"
+      ]
+    },
+    "enteredPlay": "passed",
+    "pointerLock": {
+      "result": "blocked",
+      "attemptedThrough": "Enable pointer lock button inside the embedded game, including a follow-up session",
+      "error": "WrongDocumentError: The root document of this element is not valid for pointer lock."
+    },
+    "fallbackMouseLook": {
+      "result": "blocked",
+      "detail": "A follow-up right-drag emitted pointermove events but no mousemove events while the right button was held; the game's yaw and pitch remained unchanged. Earlier browser attempts were inconsistent and are not accepted as direct verification.",
+      "screenshots": [
+        "manual-before.png",
+        "manual-after-look.png",
+        "manual-play-final-before.png",
+        "manual-play-final-after-look.png"
+      ]
+    },
+    "physicalPropMoveAndReset": {
+      "result": "blocked",
+      "detail": "Keyboard movement worked, but the follow-up LMB and E-key attempts did not acquire the tea mug; its position stayed unchanged. Without usable mouse-look, direct prop movement and reset were not completed. The automated runtime-controlled move/reset is recorded separately in browser.json."
+    },
+    "escapeExit": "passed",
+    "repeatedPlayExit": {
+      "result": "passed",
+      "directSessionsObserved": 5,
+      "detail": "An additional shared-browser Play/Escape session returned to editing and produced the receipt below."
+    }
+  },
+  "receipt": {
+    "beforeSha256": "749799b45ef7aabe958806a1f12158004815f14b786b2875e56def520992c5e4",
+    "afterSha256": "749799b45ef7aabe958806a1f12158004815f14b786b2875e56def520992c5e4",
+    "viewBefore": {
+      "workspace": "objects",
+      "selection": "tea-mug",
+      "camera": {
+        "alpha": 1.24,
+        "beta": 1.22,
+        "radius": 3.6,
+        "target": [
+          -0.7321118367578529,
+          0.6778361368642556,
+          0.17874281526291472
+        ]
+      },
+      "history": "{\"future\":[],\"past\":[]}",
+      "assetReferences": [
+        {
+          "id": "box",
+          "version": 1
+        },
+        {
+          "id": "kitchen.mug",
+          "version": 1
+        },
+        {
+          "id": "kitchen.table",
+          "version": 1
+        }
+      ]
+    },
+    "viewAfter": {
+      "workspace": "objects",
+      "selection": "tea-mug",
+      "camera": {
+        "alpha": 1.24,
+        "beta": 1.22,
+        "radius": 3.6,
+        "target": [
+          -0.7321118367578529,
+          0.6778361368642556,
+          0.17874281526291472
+        ]
+      },
+      "history": "{\"future\":[],\"past\":[]}",
+      "assetReferences": [
+        {
+          "id": "box",
+          "version": 1
+        },
+        {
+          "id": "kitchen.mug",
+          "version": 1
+        },
+        {
+          "id": "kitchen.table",
+          "version": 1
+        }
+      ]
+    },
+    "resources": {
+      "baseline": {
+        "engines": 0,
+        "scenes": 0,
+        "meshes": 0,
+        "textures": 0,
+        "bodies": 0,
+        "inputs": 0,
+        "containers": 0,
+        "handles": 0,
+        "previewMessageListeners": 1
+      },
+      "live": {
+        "engines": 1,
+        "scenes": 1,
+        "meshes": 18,
+        "textures": 1,
+        "bodies": 4,
+        "inputs": 1,
+        "containers": 2,
+        "handles": 2,
+        "previewMessageListeners": 1
+      },
+      "after": {
+        "engines": 0,
+        "scenes": 0,
+        "meshes": 0,
+        "textures": 0,
+        "bodies": 0,
+        "inputs": 0,
+        "containers": 0,
+        "handles": 0,
+        "previewMessageListeners": 0
+      },
+      "runtimeDisposal": "confirmed by GameRuntime.dispose and zero resource counters"
+    },
+    "editorMessageListenerReleased": true,
+    "iframeReleased": true
+  },
+  "followUpInputTrace": {
+    "pointerLockElementAfterRetry": null,
+    "playerBefore": [0, 0.9, 1.55],
+    "playerAfterKeyboardMovement": [0, 0.9, 0.6749999999999994],
+    "yawBefore": 0,
+    "yawAfterRightDrag": 0,
+    "pitchBefore": -0.34,
+    "pitchAfterRightDrag": -0.34,
+    "gripAfterLmbAndE": null,
+    "teaMugPositionAfterAttempts": [0.00005698079985450022, 0.7199988961219788, 0.16002728044986725],
+    "editorScreenshotAfterEscape": "manual-resume.png"
+  }
+}

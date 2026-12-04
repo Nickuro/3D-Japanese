@@ -1,0 +1,7 @@
+{
+  "ja.refrigerator": "The kana input produced レイゾーコ with accent 4/5. 冷蔵庫 selected the lexical reading レーゾーコ with accent 3/5.",
+  "ja.cupboard": "Kana input split the noun into しょっき, copula だ and particle な. Use 食器棚.",
+  "ja.sink": "Kana input split the noun into な, が and しだい. Use 流し台.",
+  "ja.plate": "Kana さら and the intended noun 皿 produced different accent patterns (1/2 versus 0/2). Use the noun.",
+  "ja.mug": "Kana input analyzed まぐ as a filler. マグカップ selects the intended nominal analysis."
+}

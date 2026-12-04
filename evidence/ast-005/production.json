@@ -1,0 +1,27 @@
+{
+  "browser": "158.0.8127.38",
+  "entered": [
+    "door-check",
+    "refrigerator",
+    "microwave",
+    "cupboard",
+    "drinking_glass",
+    "mug",
+    "plate",
+    "rice_bowl",
+    "frying_pan",
+    "pot",
+    "kettle",
+    "spoon",
+    "fork",
+    "chopsticks",
+    "kitchen_knife",
+    "cutting_board",
+    "sink",
+    "faucet",
+    "drawer",
+    "table",
+    "chair"
+  ],
+  "errors": []
+}

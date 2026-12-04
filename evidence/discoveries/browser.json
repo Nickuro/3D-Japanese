@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-02T07:19:52.582Z",
+  "node": "v24.22.3",
+  "browser": "158.0.8127.107",
+  "url": "http://127.0.0.1:4383",
+  "world": "workshop@4",
+  "inspections": [
+    "Aimed object · mug",
+    "Aimed object · mug-spare"
+  ],
+  "observations": [
+    {
+      "action": "First mug",
+      "count": "Discoveries 1",
+      "rows": [
+        "マグカップ\nまぐかっぷ\ndrinking cup with a handle"
+      ],
+      "storedDiscoveries": 1,
+      "firstDiscoveredAt": "2026-12-02T07:19:48.579Z"
+    },
+    {
+      "action": "Equivalent mug",
+      "count": "Discoveries 1",
+      "rows": [
+        "マグカップ\nまぐかっぷ\ndrinking cup with a handle"
+      ],
+      "storedDiscoveries": 1,
+      "firstDiscoveredAt": "2026-12-02T07:19:48.579Z"
+    },
+    {
+      "action": "Full page refresh before reinspection",
+      "count": "Discoveries 1",
+      "rows": [
+        "マグカップ\nまぐかっぷ\ndrinking cup with a handle"
+      ],
+      "storedDiscoveries": 1,
+      "firstDiscoveredAt": "2026-12-02T07:19:48.579Z"
+    },
+    {
+      "action": "Room reset after carrying mug",
+      "count": "Discoveries 1",
+      "rows": [
+        "マグカップ\nまぐかっぷ\ndrinking cup with a handle"
+      ],
+      "storedDiscoveries": 1,
+      "firstDiscoveredAt": "2026-12-02T07:19:48.579Z"
+    }
+  ],
+  "first": {
+    "key": [
+      "discovery",
+      "ja",
+      "ja.mug"
+    ],
+    "value": {
+      "schemaVersion": 1,
+      "discoveredAt": "2026-12-02T07:19:48.579Z",
+      "entry": {
+        "concept": {
+          "id": "mug",
+          "semanticKey": "kitchen.mug",
+          "category": "drinkware",
+          "description": "A drinking cup with a handle."
+        },
+        "pack": "ja-fixture",
+        "version": 2,
+        "sense": {
+          "id": "ja.mug.1",
+          "lexemeId": "ja.mug",
+          "conceptId": "mug",
+          "preferred": true
+        },
+        "lexeme": {
+          "id": "ja.mug",
+          "language": "ja",
+          "writtenForm": "マグカップ",
+          "reading": "まぐかっぷ",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        "gloss": "drinking cup with a handle"
+      }
+    }
+  },
+  "previousStudyNotePreserved": true,
+  "failedWrite": {
+    "message": "Unsaved discoveries: 1 Retry save",
+    "committedAfterAbort": 0,
+    "retryRows": [
+      "マグカップ\nまぐかっぷ\ndrinking cup with a handle"
+    ],
+    "committedAfterRetry": 1
+  },
+  "errors": []
+}

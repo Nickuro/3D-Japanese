@@ -1,0 +1,1971 @@
+{
+  "at": "2026-12-03T14:28:31.858Z",
+  "node": "v26.14.0",
+  "browser": "158.0.8127.107",
+  "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+  "checks": {
+    "physical inventory": {
+      "passed": true,
+      "propBodies": 31,
+      "concepts": 20,
+      "counts": {
+        "scenes": 1,
+        "meshes": 260,
+        "textures": 2,
+        "bodies": 40,
+        "inputs": 1,
+        "containers": 23,
+        "handles": 31
+      }
+    },
+    "refrigerator door": {
+      "passed": true,
+      "travel": 104.96386239942649,
+      "returned": 0.14095162925377736,
+      "unit": "degrees",
+      "initial": {
+        "p": [
+          -1.3900034427642822,
+          0.002731901127845049,
+          -1.205999732017517
+        ],
+        "q": [
+          2.444198088369376e-8,
+          -1.4397600978099945e-7,
+          -0.0003746166476048529,
+          0.9999999403953552
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ]
+      },
+      "open": {
+        "p": [
+          -1.8429549932479858,
+          0.002239330904558301,
+          -0.8582004308700562
+        ],
+        "q": [
+          -0.0006955579156056046,
+          0.7931608557701111,
+          0.0008225267520174384,
+          -0.6090112328529358
+        ],
+        "v": [
+          -0.002902611857280135,
+          0.015391729772090912,
+          -0.037633974105119705
+        ]
+      },
+      "closed": {
+        "p": [
+          -1.3900002241134644,
+          0.002722416538745165,
+          -1.206893801689148
+        ],
+        "q": [
+          -0.0008929662290029228,
+          0.0012300341622903943,
+          -0.00038510753074660897,
+          0.9999988079071045
+        ],
+        "v": [
+          0.00016315303219016641,
+          0.000011511109732964542,
+          0.049131304025650024
+        ]
+      }
+    },
+    "cupboard door": {
+      "passed": true,
+      "travel": 104.96956650725826,
+      "returned": 0.11285125827737374,
+      "unit": "degrees",
+      "initial": {
+        "p": [
+          -0.5500381588935852,
+          0.002935105934739113,
+          -1.205998420715332
+        ],
+        "q": [
+          -0.0000011688215408867109,
+          -0.0000026840164082386764,
+          -0.000024595536160632037,
+          1
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ]
+      },
+      "open": {
+        "p": [
+          -1.0910701751708984,
+          0.0016869631363078952,
+          -0.7905871868133545
+        ],
+        "q": [
+          -0.0009957208530977368,
+          0.7931906580924988,
+          0.0012015585089102387,
+          -0.608971357345581
+        ],
+        "v": [
+          -0.005194224417209625,
+          0.020260825753211975,
+          -0.02900409884750843
+        ]
+      },
+      "closed": {
+        "p": [
+          -0.5500950813293457,
+          0.0028935072477906942,
+          -1.2066361904144287
+        ],
+        "q": [
+          -0.0011820446234196424,
+          0.000984812155365944,
+          -0.00006624300294788554,
+          0.9999988079071045
+        ],
+        "v": [
+          0.00007320310396607965,
+          0.00008515276567777619,
+          0.03924812003970146
+        ]
+      }
+    },
+    "microwave door": {
+      "passed": true,
+      "travel": 104.95023790896289,
+      "returned": 0.1921685161834148,
+      "unit": "degrees",
+      "initial": {
+        "p": [
+          0.35999855399131775,
+          0.721673309803009,
+          -1.4160000085830688
+        ],
+        "q": [
+          1.1172454073005156e-9,
+          -3.5001691757637066e-13,
+          -0.002499581780284643,
+          0.9999969005584717
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ]
+      },
+      "open": {
+        "p": [
+          0.026637794449925423,
+          0.7208662033081055,
+          -1.159973382949829
+        ],
+        "q": [
+          -0.0023587029427289963,
+          0.7930817604064941,
+          0.003520238446071744,
+          -0.6091004014015198
+        ],
+        "v": [
+          -0.00912111159414053,
+          0.01861671917140484,
+          -0.014205803163349628
+        ]
+      },
+      "closed": {
+        "p": [
+          0.3599967360496521,
+          0.7216940522193909,
+          -1.4168918132781982
+        ],
+        "q": [
+          -0.004801969975233078,
+          0.0016769615467637777,
+          -0.002459567505866289,
+          0.999984085559845
+        ],
+        "v": [
+          0.0003391591599211097,
+          0.000049654252507025376,
+          0.04914919286966324
+        ]
+      }
+    },
+    "drawer": {
+      "passed": true,
+      "travel": 0.32000553607940674,
+      "returned": 0.000004291534423828125,
+      "unit": "metres",
+      "initial": {
+        "p": [
+          0.4300000071525574,
+          0.4700002670288086,
+          -1.5000033378601074
+        ],
+        "q": [
+          0.000030324794352054596,
+          2.594845405212709e-8,
+          2.168463186791314e-9,
+          1
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ]
+      },
+      "open": {
+        "p": [
+          0.4300000071525574,
+          0.4699995815753937,
+          -1.1799978017807007
+        ],
+        "q": [
+          0.000005235895969235571,
+          -9.80478542800256e-9,
+          2.6289608712204426e-8,
+          1
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ]
+      },
+      "closed": {
+        "p": [
+          0.4300000071525574,
+          0.4700004458427429,
+          -1.5000076293945312
+        ],
+        "q": [
+          0.000057196244597435,
+          -1.6518145073973756e-8,
+          9.381997401192166e-9,
+          1
+        ],
+        "v": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "aisle with open drawer": {
+      "passed": true,
+      "start": [
+        -0.21,
+        0.9,
+        1.82
+      ],
+      "end": [
+        -0.21,
+        0.9,
+        -0.8050000000000007
+      ],
+      "extension": 0.31999921798706055
+    },
+    "reachable instances": {
+      "passed": true,
+      "utensils": {
+        "drawer": [
+          0.4300000071525574,
+          0.4700007438659668,
+          -1.5000113248825073
+        ],
+        "spoon": [
+          -0.38002803921699524,
+          0.49534526467323303,
+          -1.3099828958511353
+        ],
+        "fork": [
+          -0.7000280022621155,
+          0.4953452944755554,
+          -1.3099828958511353
+        ]
+      },
+      "standingOrCrouched": {
+        "refrigerator door": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -1.280431726340493,
+          "pitch": -0.3193944569325377,
+          "hit": {
+            "id": "kitchen.refrigerator-door-54817ad1-a798-4050-8ba9-575a6e83ddef",
+            "conceptId": "refrigerator",
+            "held": false,
+            "label": "refrigerator door"
+          }
+        },
+        "cupboard door": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -1.5527574097726722,
+          "pitch": -0.7905102244332601,
+          "hit": {
+            "id": "kitchen.cupboard-door-87658484-c84e-4709-b3e4-96039d1c198c",
+            "conceptId": "cupboard",
+            "held": false,
+            "label": "cupboard door"
+          }
+        },
+        "appliance counter": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -0.07532888057423057,
+          "pitch": -0.890968859474382,
+          "hit": {
+            "id": "kitchen.table-70f617e7-3480-4fe2-a73d-eb1c57d7e25e",
+            "held": false,
+            "label": "appliance counter · Fixed"
+          }
+        },
+        "wash counter": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": 1.1471273823704478,
+          "pitch": -0.8657823972459381,
+          "hit": {
+            "id": "kitchen.table-70651b5f-ce07-4041-8502-0593d7f6e20b",
+            "held": false,
+            "label": "wash counter · Fixed"
+          }
+        },
+        "microwave door": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": 0.763251602649358,
+          "pitch": -0.8073828260352436,
+          "hit": {
+            "id": "kitchen.microwave-door-8b7212f9-07bf-4756-ac95-7e012ad3a511",
+            "conceptId": "microwave",
+            "held": false,
+            "label": "microwave door"
+          }
+        },
+        "sink": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": 1.0134126396844994,
+          "pitch": -0.4650313497600437,
+          "hit": {
+            "id": "kitchen.sink-61eae183-534e-43e2-b1e2-fc811702e091",
+            "conceptId": "sink",
+            "held": false,
+            "label": "sink · Fixed"
+          }
+        },
+        "faucet": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": 0.96781353984415,
+          "pitch": -0.4392661059536114,
+          "hit": {
+            "id": "kitchen.faucet-3f20f2e6-b59c-4bf1-a60b-38a86ad12733",
+            "conceptId": "faucet",
+            "held": false,
+            "label": "faucet · Fixed"
+          }
+        },
+        "drawer": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": 0.9430436903539554,
+          "pitch": -1.1261352412272034,
+          "hit": {
+            "id": "kitchen.drawer-27be4f5e-e8a8-4213-8fd8-e3cb39e783cc",
+            "conceptId": "drawer",
+            "held": false,
+            "label": "drawer"
+          }
+        },
+        "prep counter": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": 1.4038261369017564,
+          "pitch": -0.9692894302419733,
+          "hit": {
+            "id": "kitchen.table-f575e233-da50-4a4c-bd9d-9ac8ff08d54a",
+            "held": false,
+            "label": "prep counter · Fixed"
+          }
+        },
+        "dining table": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -2.0727027712911905,
+          "pitch": -0.6126945427992913,
+          "hit": {
+            "id": "kitchen.table-0a1e944d-5cbd-4eec-90f3-c6292aa2f2d4",
+            "conceptId": "table",
+            "held": false,
+            "label": "dining table · Fixed"
+          }
+        },
+        "chair": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -2.572990981352526,
+          "pitch": -0.40168257640039023,
+          "hit": {
+            "id": "kitchen.chair-88e929bb-4829-4f98-8e22-88507bee0811",
+            "conceptId": "chair",
+            "held": false,
+            "label": "chair"
+          }
+        },
+        "shelf mug": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -0.5599259665391427,
+          "pitch": -0.9798957728235038,
+          "hit": {
+            "id": "kitchen.mug-8a6c6fd0-04c3-45c6-8317-a6ae34ecf695",
+            "conceptId": "mug",
+            "held": false,
+            "label": "shelf mug"
+          }
+        },
+        "table mug": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -2.6012010796285514,
+          "pitch": -0.5799709852559006,
+          "hit": {
+            "id": "kitchen.mug-3290a6df-c4af-4b82-a710-f5f5f55677b6",
+            "conceptId": "mug",
+            "held": false,
+            "label": "table mug"
+          }
+        },
+        "tea glass": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -2.3230079056574473,
+          "pitch": -0.569113738509121,
+          "hit": {
+            "id": "kitchen.drinking-glass-3da63bdc-d60d-48d5-8c80-c850c42a54d9",
+            "conceptId": "drinking_glass",
+            "held": false,
+            "label": "tea glass"
+          }
+        },
+        "water glass": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -2.1965285188997297,
+          "pitch": -0.5142780311050049,
+          "hit": {
+            "id": "kitchen.drinking-glass-c26f8f42-8d31-4880-9677-7e2c0609f976",
+            "conceptId": "drinking_glass",
+            "held": false,
+            "label": "water glass"
+          }
+        },
+        "dinner plate": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -2.318922137102062,
+          "pitch": -0.4665513506264221,
+          "hit": {
+            "id": "kitchen.plate-236c0616-7917-4b8a-8be3-18a062807736",
+            "conceptId": "plate",
+            "held": false,
+            "label": "dinner plate"
+          }
+        },
+        "side plate": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -2.463247852436195,
+          "pitch": -0.5066256427280917,
+          "hit": {
+            "id": "kitchen.plate-93d52fbd-3ff5-421c-9202-82a793c5adfb",
+            "conceptId": "plate",
+            "held": false,
+            "label": "side plate"
+          }
+        },
+        "rice bowl": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -2.4538239625448477,
+          "pitch": -0.630934836156997,
+          "hit": {
+            "id": "kitchen.rice-bowl-e28ed38e-b8fe-48ac-ae87-e8e2871d753a",
+            "conceptId": "rice_bowl",
+            "held": false,
+            "label": "rice bowl"
+          }
+        },
+        "shelf bowl": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -0.8537851532805046,
+          "pitch": -0.8503810214375861,
+          "hit": {
+            "id": "kitchen.rice-bowl-e14e499a-ecee-4afb-b024-61607b5c7c01",
+            "conceptId": "rice_bowl",
+            "held": false,
+            "label": "shelf bowl"
+          }
+        },
+        "spoon": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -0.6132569834692652,
+          "pitch": -1.0605026200283327,
+          "hit": {
+            "id": "kitchen.spoon-457b3ca5-8b74-4a4d-b4da-97e078746de4",
+            "conceptId": "spoon",
+            "held": false,
+            "label": "spoon"
+          }
+        },
+        "fork": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -0.9365374769369949,
+          "pitch": -0.9105904654609389,
+          "hit": {
+            "id": "kitchen.fork-59100a5c-c84c-4ca9-9f5e-824d78875d19",
+            "conceptId": "fork",
+            "held": false,
+            "label": "fork"
+          }
+        },
+        "chopsticks": {
+          "from": [
+            -0.38,
+            0.9,
+            -0.76
+          ],
+          "yaw": -2.845080382687754,
+          "pitch": -0.565217355829233,
+          "hit": {
+            "id": "kitchen.chopsticks-5983db70-02a6-4053-b28f-e4ce55550a48",
+            "conceptId": "chopsticks",
+            "held": false,
+            "label": "chopsticks"
+          }
+        },
+        "spare chopsticks": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": -2.384213782447259,
+          "pitch": -0.4410472365703731,
+          "hit": {
+            "id": "kitchen.chopsticks-b103974b-f691-4f47-b0bb-752f48bcc68d",
+            "conceptId": "chopsticks",
+            "held": false,
+            "label": "spare chopsticks"
+          }
+        },
+        "kitchen knife": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": 1.7054400730964647,
+          "pitch": -0.5008420641615676,
+          "hit": {
+            "id": "kitchen.kitchen-knife-e8367a16-4784-44ab-81f5-c3ff1e12b22a",
+            "conceptId": "kitchen_knife",
+            "held": false,
+            "label": "kitchen knife"
+          }
+        },
+        "cutting board": {
+          "from": [
+            -0.62,
+            0.9,
+            -0.78
+          ],
+          "yaw": 1.6717807248301366,
+          "pitch": -0.39312639268228133,
+          "hit": {
+            "id": "kitchen.cutting-board-9c3000d6-55be-4909-96d9-9c6946f05c81",
+            "conceptId": "cutting_board",
+            "held": false,
+            "label": "cutting board"
+          }
+        },
+        "pot": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": 1.6036474335222126,
+          "pitch": -0.6638686802338695,
+          "hit": {
+            "id": "kitchen.pot-9ec95a18-4e06-48ae-9548-b758b3d4c9d0",
+            "conceptId": "pot",
+            "held": false,
+            "label": "pot"
+          }
+        },
+        "frying pan": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": 1.8549515108514458,
+          "pitch": -0.681570182739496,
+          "hit": {
+            "id": "kitchen.frying-pan-9b14b558-4fd5-436b-ac3d-e218c2247f27",
+            "conceptId": "frying_pan",
+            "held": false,
+            "label": "frying pan"
+          }
+        },
+        "kettle": {
+          "from": [
+            0,
+            0.9,
+            -0.77
+          ],
+          "yaw": 0.8331090705457297,
+          "pitch": -0.7425155840515545,
+          "hit": {
+            "id": "kitchen.kettle-37aeea16-88f7-4be9-96f8-004b6b457d64",
+            "conceptId": "kettle",
+            "held": false,
+            "label": "kettle"
+          }
+        }
+      },
+      "crouchedShelfMug": {
+        "from": [
+          0,
+          0.58,
+          -0.77
+        ],
+        "yaw": -0.5599259665391427,
+        "pitch": -0.6193128102153926,
+        "hit": {
+          "id": "kitchen.mug-8a6c6fd0-04c3-45c6-8317-a6ae34ecf695",
+          "conceptId": "mug",
+          "held": false,
+          "label": "shelf mug"
+        }
+      }
+    },
+    "shelf to table": {
+      "passed": true,
+      "start": [
+        -0.4162944257259369,
+        0.5005379319190979,
+        -1.4328629970550537
+      ],
+      "held": {
+        "grip": "kitchen.mug-8a6c6fd0-04c3-45c6-8317-a6ae34ecf695",
+        "p": [
+          -1.1546807289123535,
+          0.792894184589386,
+          0.45728063583374023
+        ],
+        "velocity": [
+          0.0011789336567744613,
+          -0.06038573756814003,
+          0.0019369474612176418
+        ],
+        "settled": [
+          -1.1544954776763916,
+          0.7663930654525757,
+          0.45761623978614807
+        ]
+      },
+      "dropped": [
+        -1.1544954776763916,
+        0.7663930654525757,
+        0.45761623978614807
+      ]
+    },
+    "individual loss recovery": {
+      "passed": true,
+      "lost": [
+        0,
+        -10,
+        0
+      ],
+      "restored": [
+        -0.42,
+        0.5,
+        -1.44
+      ],
+      "expected": [
+        -0.42,
+        0.5,
+        -1.44
+      ],
+      "otherMugBefore": [
+        -0.7499634623527527,
+        0.7199985980987549,
+        0.4800182282924652
+      ],
+      "otherMugAfter": [
+        -0.7499634623527527,
+        0.7199985980987549,
+        0.4800182282924652
+      ]
+    },
+    "vocabulary hunt": {
+      "passed": true,
+      "message": "Hunt complete! マグカップ · 1 selection.",
+      "entity": "kitchen.mug-3290a6df-c4af-4b82-a710-f5f5f55677b6"
+    },
+    "all Japanese inspections": {
+      "passed": true,
+      "observed": [
+        {
+          "concept": "chair",
+          "id": "kitchen.chair-88e929bb-4829-4f98-8e22-88507bee0811",
+          "object": "Aimed object · kitchen.chair-88e929bb-4829-4f98-8e22-88507bee0811",
+          "word": "椅子",
+          "reading": "いす",
+          "gloss": "chair",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.chair.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "32b7005c4bddf01fb16aeafefec1a7266434ad23d8d1604c1fc22eda7c36d274",
+            "lexemeId": "ja.chair",
+            "senseId": "ja.chair.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/32b7005c4bddf01fb16aeafefec1a7266434ad23d8d1604c1fc22eda7c36d274.wav",
+                "currentTime": 0,
+                "duration": 0.3325,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/32b7005c4bddf01fb16aeafefec1a7266434ad23d8d1604c1fc22eda7c36d274.wav",
+                "currentTime": 0.3325,
+                "duration": 0.3325,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "chopsticks",
+          "id": "kitchen.chopsticks-5983db70-02a6-4053-b28f-e4ce55550a48",
+          "object": "Aimed object · kitchen.chopsticks-5983db70-02a6-4053-b28f-e4ce55550a48",
+          "word": "箸",
+          "reading": "はし",
+          "gloss": "chopsticks",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.chopsticks.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "d716d970c12d20e384a8c44e4d9c1b9fb56252d5b1ad90e8d0b17f9dfc699544",
+            "lexemeId": "ja.chopsticks",
+            "senseId": "ja.chopsticks.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/d716d970c12d20e384a8c44e4d9c1b9fb56252d5b1ad90e8d0b17f9dfc699544.wav",
+                "currentTime": 0,
+                "duration": 0.403479,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/d716d970c12d20e384a8c44e4d9c1b9fb56252d5b1ad90e8d0b17f9dfc699544.wav",
+                "currentTime": 0.403479,
+                "duration": 0.403479,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "cupboard",
+          "id": "kitchen.cupboard-door-87658484-c84e-4709-b3e4-96039d1c198c",
+          "object": "Aimed object · kitchen.cupboard-door-87658484-c84e-4709-b3e4-96039d1c198c",
+          "word": "食器棚",
+          "reading": "しょっきだな",
+          "gloss": "cupboard",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.cupboard.kitchen.tts.mei_normal",
+            "version": 2,
+            "sha256": "721b98906cef1e07b7805537d3e59f516cd9a964882008a0304900a061aba2d2",
+            "lexemeId": "ja.cupboard",
+            "senseId": "ja.cupboard.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/721b98906cef1e07b7805537d3e59f516cd9a964882008a0304900a061aba2d2.wav",
+                "currentTime": 0,
+                "duration": 0.775,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/721b98906cef1e07b7805537d3e59f516cd9a964882008a0304900a061aba2d2.wav",
+                "currentTime": 0.775,
+                "duration": 0.775,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "cutting_board",
+          "id": "kitchen.cutting-board-9c3000d6-55be-4909-96d9-9c6946f05c81",
+          "object": "Aimed object · kitchen.cutting-board-9c3000d6-55be-4909-96d9-9c6946f05c81",
+          "word": "まな板",
+          "reading": "まないた",
+          "gloss": "cutting board",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.cutting_board.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "d9f9609cd60a678c68e4053b7c5729b6601e48cfc595824b7d3d6b6b4e1a3688",
+            "lexemeId": "ja.cutting_board",
+            "senseId": "ja.cutting_board.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/d9f9609cd60a678c68e4053b7c5729b6601e48cfc595824b7d3d6b6b4e1a3688.wav",
+                "currentTime": 0,
+                "duration": 0.559479,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/d9f9609cd60a678c68e4053b7c5729b6601e48cfc595824b7d3d6b6b4e1a3688.wav",
+                "currentTime": 0.559479,
+                "duration": 0.559479,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "drawer",
+          "id": "kitchen.drawer-27be4f5e-e8a8-4213-8fd8-e3cb39e783cc",
+          "object": "Aimed object · kitchen.drawer-27be4f5e-e8a8-4213-8fd8-e3cb39e783cc",
+          "word": "引き出し",
+          "reading": "ひきだし",
+          "gloss": "drawer",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.drawer.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "8fbe2c6bcba249487807f93932612e3c032ec67d9e4f38f6bdd7c73aaa439e13",
+            "lexemeId": "ja.drawer",
+            "senseId": "ja.drawer.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/8fbe2c6bcba249487807f93932612e3c032ec67d9e4f38f6bdd7c73aaa439e13.wav",
+                "currentTime": 0,
+                "duration": 0.599229,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/8fbe2c6bcba249487807f93932612e3c032ec67d9e4f38f6bdd7c73aaa439e13.wav",
+                "currentTime": 0.599229,
+                "duration": 0.599229,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "drinking_glass",
+          "id": "kitchen.drinking-glass-3da63bdc-d60d-48d5-8c80-c850c42a54d9",
+          "object": "Aimed object · kitchen.drinking-glass-3da63bdc-d60d-48d5-8c80-c850c42a54d9",
+          "word": "コップ",
+          "reading": "コップ",
+          "gloss": "drinking glass",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.drinking_glass.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "792e4806d346367d26c9f018dd0e52d02cf3d2870090141c8cc15fd699b47e62",
+            "lexemeId": "ja.drinking_glass",
+            "senseId": "ja.drinking_glass.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/792e4806d346367d26c9f018dd0e52d02cf3d2870090141c8cc15fd699b47e62.wav",
+                "currentTime": 0,
+                "duration": 0.42775,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/792e4806d346367d26c9f018dd0e52d02cf3d2870090141c8cc15fd699b47e62.wav",
+                "currentTime": 0.42775,
+                "duration": 0.42775,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "faucet",
+          "id": "kitchen.faucet-3f20f2e6-b59c-4bf1-a60b-38a86ad12733",
+          "object": "Aimed object · kitchen.faucet-3f20f2e6-b59c-4bf1-a60b-38a86ad12733",
+          "word": "蛇口",
+          "reading": "じゃぐち",
+          "gloss": "faucet",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.faucet.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "40de88bb0709d0a841a00319408964e53ccb9c7b42755093e3ed26b61e1f4b81",
+            "lexemeId": "ja.faucet",
+            "senseId": "ja.faucet.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/40de88bb0709d0a841a00319408964e53ccb9c7b42755093e3ed26b61e1f4b81.wav",
+                "currentTime": 0,
+                "duration": 0.484896,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/40de88bb0709d0a841a00319408964e53ccb9c7b42755093e3ed26b61e1f4b81.wav",
+                "currentTime": 0.484896,
+                "duration": 0.484896,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "fork",
+          "id": "kitchen.fork-59100a5c-c84c-4ca9-9f5e-824d78875d19",
+          "object": "Aimed object · kitchen.fork-59100a5c-c84c-4ca9-9f5e-824d78875d19",
+          "word": "フォーク",
+          "reading": "フォーク",
+          "gloss": "fork",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.fork.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "2e7654f4f7e4fb1bde54d8b6f96f19b2d58e911936f8c943182ecedac1570f98",
+            "lexemeId": "ja.fork",
+            "senseId": "ja.fork.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/2e7654f4f7e4fb1bde54d8b6f96f19b2d58e911936f8c943182ecedac1570f98.wav",
+                "currentTime": 0,
+                "duration": 0.453979,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/2e7654f4f7e4fb1bde54d8b6f96f19b2d58e911936f8c943182ecedac1570f98.wav",
+                "currentTime": 0.453979,
+                "duration": 0.453979,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "frying_pan",
+          "id": "kitchen.frying-pan-9b14b558-4fd5-436b-ac3d-e218c2247f27",
+          "object": "Aimed object · kitchen.frying-pan-9b14b558-4fd5-436b-ac3d-e218c2247f27",
+          "word": "フライパン",
+          "reading": "フライパン",
+          "gloss": "frying pan",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.frying_pan.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "b4ee04e8514d7d61b276844ae53e0e5a4a22a780e156f39453a7781fa07af179",
+            "lexemeId": "ja.frying_pan",
+            "senseId": "ja.frying_pan.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/b4ee04e8514d7d61b276844ae53e0e5a4a22a780e156f39453a7781fa07af179.wav",
+                "currentTime": 0,
+                "duration": 0.560167,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/b4ee04e8514d7d61b276844ae53e0e5a4a22a780e156f39453a7781fa07af179.wav",
+                "currentTime": 0.560167,
+                "duration": 0.560167,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "kettle",
+          "id": "kitchen.kettle-37aeea16-88f7-4be9-96f8-004b6b457d64",
+          "object": "Aimed object · kitchen.kettle-37aeea16-88f7-4be9-96f8-004b6b457d64",
+          "word": "やかん",
+          "reading": "やかん",
+          "gloss": "kettle",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.kettle.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "e30188d8be12c8e19a44c8b7dd268b4c2618e8d7abbba9ecbc9367f8dbe1cbcf",
+            "lexemeId": "ja.kettle",
+            "senseId": "ja.kettle.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/e30188d8be12c8e19a44c8b7dd268b4c2618e8d7abbba9ecbc9367f8dbe1cbcf.wav",
+                "currentTime": 0,
+                "duration": 0.435208,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/e30188d8be12c8e19a44c8b7dd268b4c2618e8d7abbba9ecbc9367f8dbe1cbcf.wav",
+                "currentTime": 0.435208,
+                "duration": 0.435208,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "kitchen_knife",
+          "id": "kitchen.kitchen-knife-e8367a16-4784-44ab-81f5-c3ff1e12b22a",
+          "object": "Aimed object · kitchen.kitchen-knife-e8367a16-4784-44ab-81f5-c3ff1e12b22a",
+          "word": "包丁",
+          "reading": "ほうちょう",
+          "gloss": "kitchen knife",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.kitchen_knife.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "3cfe88fd28a04defc4dc951c314bfd0fd8e1cec88b3920c6d27255c7e7de5e3b",
+            "lexemeId": "ja.kitchen_knife",
+            "senseId": "ja.kitchen_knife.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/3cfe88fd28a04defc4dc951c314bfd0fd8e1cec88b3920c6d27255c7e7de5e3b.wav",
+                "currentTime": 0,
+                "duration": 0.591188,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/3cfe88fd28a04defc4dc951c314bfd0fd8e1cec88b3920c6d27255c7e7de5e3b.wav",
+                "currentTime": 0.591188,
+                "duration": 0.591188,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "microwave",
+          "id": "kitchen.microwave-door-8b7212f9-07bf-4756-ac95-7e012ad3a511",
+          "object": "Aimed object · kitchen.microwave-door-8b7212f9-07bf-4756-ac95-7e012ad3a511",
+          "word": "電子レンジ",
+          "reading": "でんしレンジ",
+          "gloss": "microwave",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.microwave.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "196fea33d609e0064135aa2fdfa54a0203afc4f1c9f1d6725e3bb813599f347b",
+            "lexemeId": "ja.microwave",
+            "senseId": "ja.microwave.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/196fea33d609e0064135aa2fdfa54a0203afc4f1c9f1d6725e3bb813599f347b.wav",
+                "currentTime": 0,
+                "duration": 0.663896,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/196fea33d609e0064135aa2fdfa54a0203afc4f1c9f1d6725e3bb813599f347b.wav",
+                "currentTime": 0.663896,
+                "duration": 0.663896,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "mug",
+          "id": "kitchen.mug-3290a6df-c4af-4b82-a710-f5f5f55677b6",
+          "object": "Aimed object · kitchen.mug-3290a6df-c4af-4b82-a710-f5f5f55677b6",
+          "word": "マグカップ",
+          "reading": "まぐかっぷ",
+          "gloss": "drinking cup with a handle",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.mug.kitchen.tts.mei_normal",
+            "version": 2,
+            "sha256": "bdc2a13d276890e257be190f1568ab08b58fc9a547680c782583501f11d3c9c6",
+            "lexemeId": "ja.mug",
+            "senseId": "ja.mug.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/bdc2a13d276890e257be190f1568ab08b58fc9a547680c782583501f11d3c9c6.wav",
+                "currentTime": 0,
+                "duration": 0.714625,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/bdc2a13d276890e257be190f1568ab08b58fc9a547680c782583501f11d3c9c6.wav",
+                "currentTime": 0.714625,
+                "duration": 0.714625,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "plate",
+          "id": "kitchen.plate-236c0616-7917-4b8a-8be3-18a062807736",
+          "object": "Aimed object · kitchen.plate-236c0616-7917-4b8a-8be3-18a062807736",
+          "word": "皿",
+          "reading": "さら",
+          "gloss": "plate",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.plate.kitchen.tts.mei_normal",
+            "version": 2,
+            "sha256": "44dd851a433dc4ab23d1e0f479b8e88ba264cecfee21f010ffe6e4b9a1b89155",
+            "lexemeId": "ja.plate",
+            "senseId": "ja.plate.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/44dd851a433dc4ab23d1e0f479b8e88ba264cecfee21f010ffe6e4b9a1b89155.wav",
+                "currentTime": 0,
+                "duration": 0.416021,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/44dd851a433dc4ab23d1e0f479b8e88ba264cecfee21f010ffe6e4b9a1b89155.wav",
+                "currentTime": 0.416021,
+                "duration": 0.416021,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "pot",
+          "id": "kitchen.pot-9ec95a18-4e06-48ae-9548-b758b3d4c9d0",
+          "object": "Aimed object · kitchen.pot-9ec95a18-4e06-48ae-9548-b758b3d4c9d0",
+          "word": "鍋",
+          "reading": "なべ",
+          "gloss": "pot",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.pot.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "acde41d3fdd7079ca53c95e50a568efd03bfc18891128585df872d9829af609d",
+            "lexemeId": "ja.pot",
+            "senseId": "ja.pot.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/acde41d3fdd7079ca53c95e50a568efd03bfc18891128585df872d9829af609d.wav",
+                "currentTime": 0,
+                "duration": 0.345563,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/acde41d3fdd7079ca53c95e50a568efd03bfc18891128585df872d9829af609d.wav",
+                "currentTime": 0.345563,
+                "duration": 0.345563,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "refrigerator",
+          "id": "kitchen.refrigerator-door-54817ad1-a798-4050-8ba9-575a6e83ddef",
+          "object": "Aimed object · kitchen.refrigerator-door-54817ad1-a798-4050-8ba9-575a6e83ddef",
+          "word": "冷蔵庫",
+          "reading": "れいぞうこ",
+          "gloss": "refrigerator",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.refrigerator.kitchen.tts.mei_normal",
+            "version": 2,
+            "sha256": "4458ec0ff9e87076f153ac8a50721e04e69ceeda7986d9e37a844d0eddf3ff2d",
+            "lexemeId": "ja.refrigerator",
+            "senseId": "ja.refrigerator.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/4458ec0ff9e87076f153ac8a50721e04e69ceeda7986d9e37a844d0eddf3ff2d.wav",
+                "currentTime": 0,
+                "duration": 0.724417,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/4458ec0ff9e87076f153ac8a50721e04e69ceeda7986d9e37a844d0eddf3ff2d.wav",
+                "currentTime": 0.724417,
+                "duration": 0.724417,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "rice_bowl",
+          "id": "kitchen.rice-bowl-e28ed38e-b8fe-48ac-ae87-e8e2871d753a",
+          "object": "Aimed object · kitchen.rice-bowl-e28ed38e-b8fe-48ac-ae87-e8e2871d753a",
+          "word": "茶碗",
+          "reading": "ちゃわん",
+          "gloss": "rice bowl",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.rice_bowl.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "febb0ff90f3bf3cdd7c8f377726be286759f1cdd3672673c4986abbfa35b4c5f",
+            "lexemeId": "ja.rice_bowl",
+            "senseId": "ja.rice_bowl.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/febb0ff90f3bf3cdd7c8f377726be286759f1cdd3672673c4986abbfa35b4c5f.wav",
+                "currentTime": 0,
+                "duration": 0.370917,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/febb0ff90f3bf3cdd7c8f377726be286759f1cdd3672673c4986abbfa35b4c5f.wav",
+                "currentTime": 0.370917,
+                "duration": 0.370917,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "sink",
+          "id": "kitchen.sink-61eae183-534e-43e2-b1e2-fc811702e091",
+          "object": "Aimed object · kitchen.sink-61eae183-534e-43e2-b1e2-fc811702e091",
+          "word": "流し台",
+          "reading": "ながしだい",
+          "gloss": "sink",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.sink.kitchen.tts.mei_normal",
+            "version": 2,
+            "sha256": "a733529f7fbe30efd55a0bad1fe34008152ec536203e3ee23f1db6a6f36cec48",
+            "lexemeId": "ja.sink",
+            "senseId": "ja.sink.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/a733529f7fbe30efd55a0bad1fe34008152ec536203e3ee23f1db6a6f36cec48.wav",
+                "currentTime": 0,
+                "duration": 0.649938,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/a733529f7fbe30efd55a0bad1fe34008152ec536203e3ee23f1db6a6f36cec48.wav",
+                "currentTime": 0.649938,
+                "duration": 0.649938,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "spoon",
+          "id": "kitchen.spoon-457b3ca5-8b74-4a4d-b4da-97e078746de4",
+          "object": "Aimed object · kitchen.spoon-457b3ca5-8b74-4a4d-b4da-97e078746de4",
+          "word": "スプーン",
+          "reading": "スプーン",
+          "gloss": "spoon",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.spoon.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "fab90f51b1a4eb6b26e1308c495ec0660ca3ab5961f28e69c017a79a28825077",
+            "lexemeId": "ja.spoon",
+            "senseId": "ja.spoon.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/fab90f51b1a4eb6b26e1308c495ec0660ca3ab5961f28e69c017a79a28825077.wav",
+                "currentTime": 0,
+                "duration": 0.442229,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/fab90f51b1a4eb6b26e1308c495ec0660ca3ab5961f28e69c017a79a28825077.wav",
+                "currentTime": 0.442229,
+                "duration": 0.442229,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "concept": "table",
+          "id": "kitchen.table-0a1e944d-5cbd-4eec-90f3-c6292aa2f2d4",
+          "object": "Aimed object · kitchen.table-0a1e944d-5cbd-4eec-90f3-c6292aa2f2d4",
+          "word": "テーブル",
+          "reading": "てーぶる",
+          "gloss": "table",
+          "candidate": {
+            "draft": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+            "masterId": "ja.table.kitchen.tts.mei_normal",
+            "version": 1,
+            "sha256": "a2b697a06074dda32cd9a8dfa81303b4ccc074081b39b2a6bcb5e13b1d9c1742",
+            "lexemeId": "ja.table",
+            "senseId": "ja.table.1",
+            "packId": "ja-fixture",
+            "packVersion": 3,
+            "productionControl": "Play pronunciation",
+            "testOnlyApproval": true,
+            "rights": {
+              "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+              "license": "CC BY 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+            },
+            "events": [
+              {
+                "type": "playing",
+                "path": "/pronunciation/a2b697a06074dda32cd9a8dfa81303b4ccc074081b39b2a6bcb5e13b1d9c1742.wav",
+                "currentTime": 0,
+                "duration": 0.482229,
+                "error": null
+              },
+              {
+                "type": "ended",
+                "path": "/pronunciation/a2b697a06074dda32cd9a8dfa81303b4ccc074081b39b2a6bcb5e13b1d9c1742.wav",
+                "currentTime": 0.482229,
+                "duration": 0.482229,
+                "error": null
+              }
+            ]
+          }
+        }
+      ],
+      "discoveries": 20
+    }
+  },
+  "errors": [],
+  "audioPlaybackFixture": {
+    "scope": "isolated test fixture only",
+    "reviewedKitchenClips": [
+      {
+        "id": "ja.refrigerator.kitchen.tts.mei_normal",
+        "version": 2,
+        "sha256": "4458ec0ff9e87076f153ac8a50721e04e69ceeda7986d9e37a844d0eddf3ff2d"
+      },
+      {
+        "id": "ja.microwave.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "196fea33d609e0064135aa2fdfa54a0203afc4f1c9f1d6725e3bb813599f347b"
+      },
+      {
+        "id": "ja.drinking_glass.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "792e4806d346367d26c9f018dd0e52d02cf3d2870090141c8cc15fd699b47e62"
+      },
+      {
+        "id": "ja.mug.kitchen.tts.mei_normal",
+        "version": 2,
+        "sha256": "bdc2a13d276890e257be190f1568ab08b58fc9a547680c782583501f11d3c9c6"
+      },
+      {
+        "id": "ja.plate.kitchen.tts.mei_normal",
+        "version": 2,
+        "sha256": "44dd851a433dc4ab23d1e0f479b8e88ba264cecfee21f010ffe6e4b9a1b89155"
+      },
+      {
+        "id": "ja.rice_bowl.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "febb0ff90f3bf3cdd7c8f377726be286759f1cdd3672673c4986abbfa35b4c5f"
+      },
+      {
+        "id": "ja.spoon.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "fab90f51b1a4eb6b26e1308c495ec0660ca3ab5961f28e69c017a79a28825077"
+      },
+      {
+        "id": "ja.fork.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "2e7654f4f7e4fb1bde54d8b6f96f19b2d58e911936f8c943182ecedac1570f98"
+      },
+      {
+        "id": "ja.chopsticks.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "d716d970c12d20e384a8c44e4d9c1b9fb56252d5b1ad90e8d0b17f9dfc699544"
+      },
+      {
+        "id": "ja.kitchen_knife.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "3cfe88fd28a04defc4dc951c314bfd0fd8e1cec88b3920c6d27255c7e7de5e3b"
+      },
+      {
+        "id": "ja.frying_pan.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "b4ee04e8514d7d61b276844ae53e0e5a4a22a780e156f39453a7781fa07af179"
+      },
+      {
+        "id": "ja.pot.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "acde41d3fdd7079ca53c95e50a568efd03bfc18891128585df872d9829af609d"
+      },
+      {
+        "id": "ja.kettle.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "e30188d8be12c8e19a44c8b7dd268b4c2618e8d7abbba9ecbc9367f8dbe1cbcf"
+      },
+      {
+        "id": "ja.cutting_board.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "d9f9609cd60a678c68e4053b7c5729b6601e48cfc595824b7d3d6b6b4e1a3688"
+      },
+      {
+        "id": "ja.sink.kitchen.tts.mei_normal",
+        "version": 2,
+        "sha256": "a733529f7fbe30efd55a0bad1fe34008152ec536203e3ee23f1db6a6f36cec48"
+      },
+      {
+        "id": "ja.faucet.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "40de88bb0709d0a841a00319408964e53ccb9c7b42755093e3ed26b61e1f4b81"
+      },
+      {
+        "id": "ja.drawer.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "8fbe2c6bcba249487807f93932612e3c032ec67d9e4f38f6bdd7c73aaa439e13"
+      },
+      {
+        "id": "ja.cupboard.kitchen.tts.mei_normal",
+        "version": 2,
+        "sha256": "721b98906cef1e07b7805537d3e59f516cd9a964882008a0304900a061aba2d2"
+      },
+      {
+        "id": "ja.table.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "a2b697a06074dda32cd9a8dfa81303b4ccc074081b39b2a6bcb5e13b1d9c1742"
+      },
+      {
+        "id": "ja.chair.kitchen.tts.mei_normal",
+        "version": 1,
+        "sha256": "32b7005c4bddf01fb16aeafefec1a7266434ad23d8d1604c1fc22eda7c36d274"
+      }
+    ]
+  },
+  "exit": {
+    "before": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+    "after": "840647847426aa63073d9157bdfba6903cc277bcc73c6bb04818e904d81132b2",
+    "viewBefore": {
+      "workspace": "construction",
+      "selection": "kitchen.refrigerator-1b92d8e4-dc16-4feb-95bc-6aaab76a0fa8",
+      "camera": null,
+      "history": "{\"future\":[],\"past\":[]}",
+      "assetReferences": [
+        {
+          "id": "kitchen.chair",
+          "version": 1
+        },
+        {
+          "id": "kitchen.chopsticks",
+          "version": 1
+        },
+        {
+          "id": "kitchen.cupboard",
+          "version": 1
+        },
+        {
+          "id": "kitchen.cupboard-door",
+          "version": 1
+        },
+        {
+          "id": "kitchen.cutting-board",
+          "version": 1
+        },
+        {
+          "id": "kitchen.drawer",
+          "version": 1
+        },
+        {
+          "id": "kitchen.drinking-glass",
+          "version": 1
+        },
+        {
+          "id": "kitchen.faucet",
+          "version": 1
+        },
+        {
+          "id": "kitchen.fork",
+          "version": 1
+        },
+        {
+          "id": "kitchen.frying-pan",
+          "version": 1
+        },
+        {
+          "id": "kitchen.kettle",
+          "version": 1
+        },
+        {
+          "id": "kitchen.kitchen-knife",
+          "version": 1
+        },
+        {
+          "id": "kitchen.microwave",
+          "version": 1
+        },
+        {
+          "id": "kitchen.microwave-door",
+          "version": 1
+        },
+        {
+          "id": "kitchen.mug",
+          "version": 1
+        },
+        {
+          "id": "kitchen.plate",
+          "version": 1
+        },
+        {
+          "id": "kitchen.pot",
+          "version": 1
+        },
+        {
+          "id": "kitchen.refrigerator",
+          "version": 1
+        },
+        {
+          "id": "kitchen.refrigerator-door",
+          "version": 1
+        },
+        {
+          "id": "kitchen.rice-bowl",
+          "version": 1
+        },
+        {
+          "id": "kitchen.sink",
+          "version": 1
+        },
+        {
+          "id": "kitchen.spoon",
+          "version": 1
+        },
+        {
+          "id": "kitchen.table",
+          "version": 1
+        }
+      ]
+    },
+    "viewAfter": {
+      "workspace": "construction",
+      "selection": "kitchen.refrigerator-1b92d8e4-dc16-4feb-95bc-6aaab76a0fa8",
+      "camera": null,
+      "history": "{\"future\":[],\"past\":[]}",
+      "assetReferences": [
+        {
+          "id": "kitchen.chair",
+          "version": 1
+        },
+        {
+          "id": "kitchen.chopsticks",
+          "version": 1
+        },
+        {
+          "id": "kitchen.cupboard",
+          "version": 1
+        },
+        {
+          "id": "kitchen.cupboard-door",
+          "version": 1
+        },
+        {
+          "id": "kitchen.cutting-board",
+          "version": 1
+        },
+        {
+          "id": "kitchen.drawer",
+          "version": 1
+        },
+        {
+          "id": "kitchen.drinking-glass",
+          "version": 1
+        },
+        {
+          "id": "kitchen.faucet",
+          "version": 1
+        },
+        {
+          "id": "kitchen.fork",
+          "version": 1
+        },
+        {
+          "id": "kitchen.frying-pan",
+          "version": 1
+        },
+        {
+          "id": "kitchen.kettle",
+          "version": 1
+        },
+        {
+          "id": "kitchen.kitchen-knife",
+          "version": 1
+        },
+        {
+          "id": "kitchen.microwave",
+          "version": 1
+        },
+        {
+          "id": "kitchen.microwave-door",
+          "version": 1
+        },
+        {
+          "id": "kitchen.mug",
+          "version": 1
+        },
+        {
+          "id": "kitchen.plate",
+          "version": 1
+        },
+        {
+          "id": "kitchen.pot",
+          "version": 1
+        },
+        {
+          "id": "kitchen.refrigerator",
+          "version": 1
+        },
+        {
+          "id": "kitchen.refrigerator-door",
+          "version": 1
+        },
+        {
+          "id": "kitchen.rice-bowl",
+          "version": 1
+        },
+        {
+          "id": "kitchen.sink",
+          "version": 1
+        },
+        {
+          "id": "kitchen.spoon",
+          "version": 1
+        },
+        {
+          "id": "kitchen.table",
+          "version": 1
+        }
+      ]
+    },
+    "resources": {
+      "baseline": {
+        "engines": 0,
+        "scenes": 0,
+        "meshes": 0,
+        "textures": 0,
+        "bodies": 0,
+        "inputs": 0,
+        "containers": 0,
+        "handles": 0,
+        "previewMessageListeners": 1
+      },
+      "live": {
+        "engines": 1,
+        "scenes": 1,
+        "meshes": 260,
+        "textures": 2,
+        "bodies": 40,
+        "inputs": 1,
+        "containers": 23,
+        "handles": 31,
+        "previewMessageListeners": 1
+      },
+      "after": {
+        "engines": 0,
+        "scenes": 0,
+        "meshes": 0,
+        "textures": 0,
+        "bodies": 0,
+        "inputs": 0,
+        "containers": 0,
+        "handles": 0,
+        "previewMessageListeners": 0
+      },
+      "runtimeDisposal": "confirmed by GameRuntime.dispose and zero resource counters"
+    },
+    "error": "",
+    "fault": null,
+    "checkpoint": "",
+    "editorMessageListenerReleased": true,
+    "iframeReleased": true
+  }
+}

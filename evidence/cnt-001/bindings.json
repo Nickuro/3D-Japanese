@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-03T07:54:19.531Z",
+  "browser": "158.0.8127.107",
+  "before": "d57e1c8ba3d3a137a06054ccf528cf79f1fa3fdc1f702c1053a231613b7765f6",
+  "saved": "72c50384ea745fb4299ace76e348d1366bf0a969beddcbea5cff42ab2fba3a6d",
+  "reopened": "72c50384ea745fb4299ace76e348d1366bf0a969beddcbea5cff42ab2fba3a6d",
+  "revision": 70,
+  "changed": [
+    "kitchen.refrigerator-1b92d8e4-dc16-4feb-95bc-6aaab76a0fa8",
+    "kitchen.refrigerator-door-54817ad1-a798-4050-8ba9-575a6e83ddef",
+    "kitchen.cupboard-31973efb-99da-4e53-ba0b-ad91caa10747",
+    "kitchen.cupboard-door-87658484-c84e-4709-b3e4-96039d1c198c",
+    "kitchen.table-70f617e7-3480-4fe2-a73d-eb1c57d7e25e",
+    "kitchen.table-70651b5f-ce07-4041-8502-0593d7f6e20b",
+    "kitchen.microwave-a3f245b3-8db8-465f-be5e-3619462f7495",
+    "kitchen.microwave-door-8b7212f9-07bf-4756-ac95-7e012ad3a511",
+    "kitchen.sink-61eae183-534e-43e2-b1e2-fc811702e091",
+    "kitchen.faucet-3f20f2e6-b59c-4bf1-a60b-38a86ad12733",
+    "kitchen.drawer-27be4f5e-e8a8-4213-8fd8-e3cb39e783cc",
+    "kitchen.table-f575e233-da50-4a4c-bd9d-9ac8ff08d54a",
+    "kitchen.table-0a1e944d-5cbd-4eec-90f3-c6292aa2f2d4",
+    "kitchen.chair-88e929bb-4829-4f98-8e22-88507bee0811",
+    "kitchen.drinking-glass-3da63bdc-d60d-48d5-8c80-c850c42a54d9",
+    "kitchen.drinking-glass-c26f8f42-8d31-4880-9677-7e2c0609f976",
+    "kitchen.plate-236c0616-7917-4b8a-8be3-18a062807736",
+    "kitchen.plate-93d52fbd-3ff5-421c-9202-82a793c5adfb",
+    "kitchen.rice-bowl-e28ed38e-b8fe-48ac-ae87-e8e2871d753a",
+    "kitchen.rice-bowl-e14e499a-ecee-4afb-b024-61607b5c7c01",
+    "kitchen.spoon-457b3ca5-8b74-4a4d-b4da-97e078746de4",
+    "kitchen.fork-59100a5c-c84c-4ca9-9f5e-824d78875d19",
+    "kitchen.chopsticks-5983db70-02a6-4053-b28f-e4ce55550a48",
+    "kitchen.chopsticks-b103974b-f691-4f47-b0bb-752f48bcc68d",
+    "kitchen.kitchen-knife-e8367a16-4784-44ab-81f5-c3ff1e12b22a",
+    "kitchen.cutting-board-9c3000d6-55be-4909-96d9-9c6946f05c81",
+    "kitchen.pot-9ec95a18-4e06-48ae-9548-b758b3d4c9d0",
+    "kitchen.frying-pan-9b14b558-4fd5-436b-ac3d-e218c2247f27",
+    "kitchen.kettle-37aeea16-88f7-4be9-96f8-004b6b457d64"
+  ],
+  "stableWorldId": "construction-ca38202d-4cd4-426d-aa8e-2ba728350322",
+  "entities": [
+    {
+      "id": "kitchen.refrigerator-1b92d8e4-dc16-4feb-95bc-6aaab76a0fa8",
+      "label": "refrigerator case",
+      "concept": "refrigerator"
+    },
+    {
+      "id": "kitchen.refrigerator-door-54817ad1-a798-4050-8ba9-575a6e83ddef",
+      "label": "refrigerator door",
+      "concept": "refrigerator"
+    },
+    {
+      "id": "kitchen.cupboard-31973efb-99da-4e53-ba0b-ad91caa10747",
+      "label": "cupboard case",
+      "concept": "cupboard"
+    },
+    {
+      "id": "kitchen.cupboard-door-87658484-c84e-4709-b3e4-96039d1c198c",
+      "label": "cupboard door",
+      "concept": "cupboard"
+    },
+    {
+      "id": "kitchen.table-70f617e7-3480-4fe2-a73d-eb1c57d7e25e",
+      "label": "appliance counter",
+      "concept": "table"
+    },
+    {
+      "id": "kitchen.table-70651b5f-ce07-4041-8502-0593d7f6e20b",
+      "label": "wash counter",
+      "concept": "table"
+    },
+    {
+      "id": "kitchen.microwave-a3f245b3-8db8-465f-be5e-3619462f7495",
+      "label": "microwave case",
+      "concept": "microwave"
+    },
+    {
+      "id": "kitchen.microwave-door-8b7212f9-07bf-4756-ac95-7e012ad3a511",
+      "label": "microwave door",
+      "concept": "microwave"
+    },
+    {
+      "id": "kitchen.sink-61eae183-534e-43e2-b1e2-fc811702e091",
+      "label": "sink",
+      "concept": "sink"
+    },
+    {
+      "id": "kitchen.faucet-3f20f2e6-b59c-4bf1-a60b-38a86ad12733",
+      "label": "faucet",
+      "concept": "faucet"
+    },
+    {
+      "id": "kitchen.drawer-27be4f5e-e8a8-4213-8fd8-e3cb39e783cc",
+      "label": "drawer",
+      "concept": "drawer"
+    },
+    {
+      "id": "kitchen.table-f575e233-da50-4a4c-bd9d-9ac8ff08d54a",
+      "label": "prep counter",
+      "concept": "table"
+    },
+    {
+      "id": "kitchen.table-0a1e944d-5cbd-4eec-90f3-c6292aa2f2d4",
+      "label": "dining table",
+      "concept": "table"
+    },
+    {
+      "id": "kitchen.chair-88e929bb-4829-4f98-8e22-88507bee0811",
+      "label": "chair",
+      "concept": "chair"
+    },
+    {
+      "id": "kitchen.mug-8a6c6fd0-04c3-45c6-8317-a6ae34ecf695",
+      "label": "shelf mug",
+      "concept": "mug"
+    },
+    {
+      "id": "kitchen.mug-3290a6df-c4af-4b82-a710-f5f5f55677b6",
+      "label": "table mug",
+      "concept": "mug"
+    },
+    {
+      "id": "kitchen.drinking-glass-3da63bdc-d60d-48d5-8c80-c850c42a54d9",
+      "label": "tea glass",
+      "concept": "drinking_glass"
+    },
+    {
+      "id": "kitchen.drinking-glass-c26f8f42-8d31-4880-9677-7e2c0609f976",
+      "label": "water glass",
+      "concept": "drinking_glass"
+    },
+    {
+      "id": "kitchen.plate-236c0616-7917-4b8a-8be3-18a062807736",
+      "label": "dinner plate",
+      "concept": "plate"
+    },
+    {
+      "id": "kitchen.plate-93d52fbd-3ff5-421c-9202-82a793c5adfb",
+      "label": "side plate",
+      "concept": "plate"
+    },
+    {
+      "id": "kitchen.rice-bowl-e28ed38e-b8fe-48ac-ae87-e8e2871d753a",
+      "label": "rice bowl",
+      "concept": "rice_bowl"
+    },
+    {
+      "id": "kitchen.rice-bowl-e14e499a-ecee-4afb-b024-61607b5c7c01",
+      "label": "shelf bowl",
+      "concept": "rice_bowl"
+    },
+    {
+      "id": "kitchen.spoon-457b3ca5-8b74-4a4d-b4da-97e078746de4",
+      "label": "spoon",
+      "concept": "spoon"
+    },
+    {
+      "id": "kitchen.fork-59100a5c-c84c-4ca9-9f5e-824d78875d19",
+      "label": "fork",
+      "concept": "fork"
+    },
+    {
+      "id": "kitchen.chopsticks-5983db70-02a6-4053-b28f-e4ce55550a48",
+      "label": "chopsticks",
+      "concept": "chopsticks"
+    },
+    {
+      "id": "kitchen.chopsticks-b103974b-f691-4f47-b0bb-752f48bcc68d",
+      "label": "spare chopsticks",
+      "concept": "chopsticks"
+    },
+    {
+      "id": "kitchen.kitchen-knife-e8367a16-4784-44ab-81f5-c3ff1e12b22a",
+      "label": "kitchen knife",
+      "concept": "kitchen_knife"
+    },
+    {
+      "id": "kitchen.cutting-board-9c3000d6-55be-4909-96d9-9c6946f05c81",
+      "label": "cutting board",
+      "concept": "cutting_board"
+    },
+    {
+      "id": "kitchen.pot-9ec95a18-4e06-48ae-9548-b758b3d4c9d0",
+      "label": "pot",
+      "concept": "pot"
+    },
+    {
+      "id": "kitchen.frying-pan-9b14b558-4fd5-436b-ac3d-e218c2247f27",
+      "label": "frying pan",
+      "concept": "frying_pan"
+    },
+    {
+      "id": "kitchen.kettle-37aeea16-88f7-4be9-96f8-004b6b457d64",
+      "label": "kettle",
+      "concept": "kettle"
+    }
+  ],
+  "completeDocumentComparison": true
+}

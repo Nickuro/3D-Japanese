@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 1,
+  "concepts": [
+    {
+      "id": "refrigerator",
+      "semanticKey": "kitchen.refrigerator",
+      "category": "appliances",
+      "description": "An appliance that keeps food cold."
+    },
+    {
+      "id": "microwave",
+      "semanticKey": "kitchen.microwave",
+      "category": "appliances",
+      "description": "An oven that uses microwaves to heat food."
+    },
+    {
+      "id": "drinking_glass",
+      "semanticKey": "kitchen.drinking_glass",
+      "category": "drinkware",
+      "description": "A drinking glass without a handle."
+    },
+    {
+      "id": "mug",
+      "semanticKey": "kitchen.mug",
+      "category": "drinkware",
+      "description": "A drinking cup with a handle."
+    },
+    {
+      "id": "plate",
+      "semanticKey": "kitchen.plate",
+      "category": "tableware",
+      "description": "A plate for serving food."
+    },
+    {
+      "id": "rice_bowl",
+      "semanticKey": "kitchen.rice_bowl",
+      "category": "tableware",
+      "description": "A small bowl for serving rice."
+    },
+    {
+      "id": "spoon",
+      "semanticKey": "kitchen.spoon",
+      "category": "cutlery",
+      "description": "A utensil with a bowl for scooping food."
+    },
+    {
+      "id": "fork",
+      "semanticKey": "kitchen.fork",
+      "category": "cutlery",
+      "description": "A utensil with tines for picking up food."
+    },
+    {
+      "id": "chopsticks",
+      "semanticKey": "kitchen.chopsticks",
+      "category": "cutlery",
+      "description": "A pair of sticks used to pick up food."
+    },
+    {
+      "id": "kitchen_knife",
+      "semanticKey": "kitchen.kitchen_knife",
+      "category": "utensils",
+      "description": "A knife used to prepare ingredients."
+    },
+    {
+      "id": "frying_pan",
+      "semanticKey": "kitchen.frying_pan",
+      "category": "cookware",
+      "description": "A shallow pan used for frying food."
+    },
+    {
+      "id": "pot",
+      "semanticKey": "kitchen.pot",
+      "category": "cookware",
+      "description": "A deep vessel for cooking food."
+    },
+    {
+      "id": "kettle",
+      "semanticKey": "kitchen.kettle",
+      "category": "cookware",
+      "description": "A vessel with a spout for boiling and pouring water."
+    },
+    {
+      "id": "cutting_board",
+      "semanticKey": "kitchen.cutting_board",
+      "category": "utensils",
+      "description": "A board on which ingredients are cut."
+    },
+    {
+      "id": "sink",
+      "semanticKey": "kitchen.sink",
+      "category": "fixtures",
+      "description": "A kitchen basin used for washing."
+    },
+    {
+      "id": "faucet",
+      "semanticKey": "kitchen.faucet",
+      "category": "fixtures",
+      "description": "A fitting that controls the flow of water into the sink."
+    },
+    {
+      "id": "drawer",
+      "semanticKey": "kitchen.drawer",
+      "category": "storage",
+      "description": "A compartment that slides out for access."
+    },
+    {
+      "id": "cupboard",
+      "semanticKey": "kitchen.cupboard",
+      "category": "storage",
+      "description": "A cabinet for storing dishes."
+    },
+    {
+      "id": "table",
+      "semanticKey": "kitchen.table",
+      "category": "furniture",
+      "description": "A table."
+    },
+    {
+      "id": "chair",
+      "semanticKey": "kitchen.chair",
+      "category": "furniture",
+      "description": "A seat for one person with a backrest."
+    }
+  ],
+  "packs": [
+    {
+      "id": "ja-fixture",
+      "version": 3,
+      "targetLanguage": "ja",
+      "supportedInterfaceLanguages": [
+        "en"
+      ],
+      "lexemes": [
+        {
+          "id": "ja.refrigerator",
+          "language": "ja",
+          "writtenForm": "冷蔵庫",
+          "reading": "れいぞうこ",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.microwave",
+          "language": "ja",
+          "writtenForm": "電子レンジ",
+          "reading": "でんしレンジ",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.drinking_glass",
+          "language": "ja",
+          "writtenForm": "コップ",
+          "reading": "コップ",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.mug",
+          "language": "ja",
+          "writtenForm": "マグカップ",
+          "reading": "まぐかっぷ",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.plate",
+          "language": "ja",
+          "writtenForm": "皿",
+          "reading": "さら",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.rice_bowl",
+          "language": "ja",
+          "writtenForm": "茶碗",
+          "reading": "ちゃわん",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.spoon",
+          "language": "ja",
+          "writtenForm": "スプーン",
+          "reading": "スプーン",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.fork",
+          "language": "ja",
+          "writtenForm": "フォーク",
+          "reading": "フォーク",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.chopsticks",
+          "language": "ja",
+          "writtenForm": "箸",
+          "reading": "はし",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.kitchen_knife",
+          "language": "ja",
+          "writtenForm": "包丁",
+          "reading": "ほうちょう",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.frying_pan",
+          "language": "ja",
+          "writtenForm": "フライパン",
+          "reading": "フライパン",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.pot",
+          "language": "ja",
+          "writtenForm": "鍋",
+          "reading": "なべ",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.kettle",
+          "language": "ja",
+          "writtenForm": "やかん",
+          "reading": "やかん",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.cutting_board",
+          "language": "ja",
+          "writtenForm": "まな板",
+          "reading": "まないた",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.sink",
+          "language": "ja",
+          "writtenForm": "流し台",
+          "reading": "ながしだい",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.faucet",
+          "language": "ja",
+          "writtenForm": "蛇口",
+          "reading": "じゃぐち",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.drawer",
+          "language": "ja",
+          "writtenForm": "引き出し",
+          "reading": "ひきだし",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.cupboard",
+          "language": "ja",
+          "writtenForm": "食器棚",
+          "reading": "しょっきだな",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.table",
+          "language": "ja",
+          "writtenForm": "テーブル",
+          "reading": "てーぶる",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.chair",
+          "language": "ja",
+          "writtenForm": "椅子",
+          "reading": "いす",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        }
+      ],
+      "senses": [
+        {
+          "id": "ja.refrigerator.1",
+          "lexemeId": "ja.refrigerator",
+          "conceptId": "refrigerator",
+          "preferred": true
+        },
+        {
+          "id": "ja.microwave.1",
+          "lexemeId": "ja.microwave",
+          "conceptId": "microwave",
+          "preferred": true
+        },
+        {
+          "id": "ja.drinking_glass.1",
+          "lexemeId": "ja.drinking_glass",
+          "conceptId": "drinking_glass",
+          "preferred": true
+        },
+        {
+          "id": "ja.mug.1",
+          "lexemeId": "ja.mug",
+          "conceptId": "mug",
+          "preferred": true
+        },
+        {
+          "id": "ja.plate.1",
+          "lexemeId": "ja.plate",
+          "conceptId": "plate",
+          "preferred": true
+        },
+        {
+          "id": "ja.rice_bowl.1",
+          "lexemeId": "ja.rice_bowl",
+          "conceptId": "rice_bowl",
+          "preferred": true
+        },
+        {
+          "id": "ja.spoon.1",
+          "lexemeId": "ja.spoon",
+          "conceptId": "spoon",
+          "preferred": true
+        },
+        {
+          "id": "ja.fork.1",
+          "lexemeId": "ja.fork",
+          "conceptId": "fork",
+          "preferred": true
+        },
+        {
+          "id": "ja.chopsticks.1",
+          "lexemeId": "ja.chopsticks",
+          "conceptId": "chopsticks",
+          "preferred": true
+        },
+        {
+          "id": "ja.kitchen_knife.1",
+          "lexemeId": "ja.kitchen_knife",
+          "conceptId": "kitchen_knife",
+          "preferred": true
+        },
+        {
+          "id": "ja.frying_pan.1",
+          "lexemeId": "ja.frying_pan",
+          "conceptId": "frying_pan",
+          "preferred": true
+        },
+        {
+          "id": "ja.pot.1",
+          "lexemeId": "ja.pot",
+          "conceptId": "pot",
+          "preferred": true
+        },
+        {
+          "id": "ja.kettle.1",
+          "lexemeId": "ja.kettle",
+          "conceptId": "kettle",
+          "preferred": true
+        },
+        {
+          "id": "ja.cutting_board.1",
+          "lexemeId": "ja.cutting_board",
+          "conceptId": "cutting_board",
+          "preferred": true
+        },
+        {
+          "id": "ja.sink.1",
+          "lexemeId": "ja.sink",
+          "conceptId": "sink",
+          "preferred": true
+        },
+        {
+          "id": "ja.faucet.1",
+          "lexemeId": "ja.faucet",
+          "conceptId": "faucet",
+          "preferred": true
+        },
+        {
+          "id": "ja.drawer.1",
+          "lexemeId": "ja.drawer",
+          "conceptId": "drawer",
+          "preferred": true
+        },
+        {
+          "id": "ja.cupboard.1",
+          "lexemeId": "ja.cupboard",
+          "conceptId": "cupboard",
+          "preferred": true
+        },
+        {
+          "id": "ja.table.1",
+          "lexemeId": "ja.table",
+          "conceptId": "table",
+          "preferred": true
+        },
+        {
+          "id": "ja.chair.1",
+          "lexemeId": "ja.chair",
+          "conceptId": "chair",
+          "preferred": true
+        }
+      ],
+      "glosses": [
+        {
+          "senseId": "ja.refrigerator.1",
+          "language": "en",
+          "text": "refrigerator"
+        },
+        {
+          "senseId": "ja.microwave.1",
+          "language": "en",
+          "text": "microwave"
+        },
+        {
+          "senseId": "ja.drinking_glass.1",
+          "language": "en",
+          "text": "drinking glass"
+        },
+        {
+          "senseId": "ja.mug.1",
+          "language": "en",
+          "text": "drinking cup with a handle"
+        },
+        {
+          "senseId": "ja.plate.1",
+          "language": "en",
+          "text": "plate"
+        },
+        {
+          "senseId": "ja.rice_bowl.1",
+          "language": "en",
+          "text": "rice bowl"
+        },
+        {
+          "senseId": "ja.spoon.1",
+          "language": "en",
+          "text": "spoon"
+        },
+        {
+          "senseId": "ja.fork.1",
+          "language": "en",
+          "text": "fork"
+        },
+        {
+          "senseId": "ja.chopsticks.1",
+          "language": "en",
+          "text": "chopsticks"
+        },
+        {
+          "senseId": "ja.kitchen_knife.1",
+          "language": "en",
+          "text": "kitchen knife"
+        },
+        {
+          "senseId": "ja.frying_pan.1",
+          "language": "en",
+          "text": "frying pan"
+        },
+        {
+          "senseId": "ja.pot.1",
+          "language": "en",
+          "text": "pot"
+        },
+        {
+          "senseId": "ja.kettle.1",
+          "language": "en",
+          "text": "kettle"
+        },
+        {
+          "senseId": "ja.cutting_board.1",
+          "language": "en",
+          "text": "cutting board"
+        },
+        {
+          "senseId": "ja.sink.1",
+          "language": "en",
+          "text": "sink"
+        },
+        {
+          "senseId": "ja.faucet.1",
+          "language": "en",
+          "text": "faucet"
+        },
+        {
+          "senseId": "ja.drawer.1",
+          "language": "en",
+          "text": "drawer"
+        },
+        {
+          "senseId": "ja.cupboard.1",
+          "language": "en",
+          "text": "cupboard"
+        },
+        {
+          "senseId": "ja.table.1",
+          "language": "en",
+          "text": "table"
+        },
+        {
+          "senseId": "ja.chair.1",
+          "language": "en",
+          "text": "chair"
+        }
+      ]
+    }
+  ]
+}

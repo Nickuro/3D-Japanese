@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "concepts": [
+    {
+      "id": "mug",
+      "semanticKey": "kitchen.mug",
+      "category": "drinkware",
+      "description": "A drinking cup with a handle."
+    },
+    {
+      "id": "table",
+      "semanticKey": "kitchen.table",
+      "category": "furniture",
+      "description": "A table."
+    }
+  ],
+  "packs": [
+    {
+      "id": "ja-fixture",
+      "version": 2,
+      "targetLanguage": "ja",
+      "supportedInterfaceLanguages": [
+        "en"
+      ],
+      "lexemes": [
+        {
+          "id": "ja.mug",
+          "language": "ja",
+          "writtenForm": "マグカップ",
+          "reading": "まぐかっぷ",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        },
+        {
+          "id": "ja.table",
+          "language": "ja",
+          "writtenForm": "テーブル",
+          "reading": "てーぶる",
+          "partOfSpeech": "noun",
+          "metadata": {}
+        }
+      ],
+      "senses": [
+        {
+          "id": "ja.mug.1",
+          "lexemeId": "ja.mug",
+          "conceptId": "mug",
+          "preferred": true
+        },
+        {
+          "id": "ja.table.1",
+          "lexemeId": "ja.table",
+          "conceptId": "table",
+          "preferred": true
+        }
+      ],
+      "glosses": [
+        {
+          "senseId": "ja.mug.1",
+          "language": "en",
+          "text": "drinking cup with a handle"
+        },
+        {
+          "senseId": "ja.table.1",
+          "language": "en",
+          "text": "table"
+        }
+      ]
+    }
+  ]
+}

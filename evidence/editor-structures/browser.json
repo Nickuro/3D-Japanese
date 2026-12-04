@@ -1,0 +1,482 @@
+{
+  "browser": "158.0.8127.38",
+  "commands": [
+    "Draw -2,-2 to 1,2",
+    "Draw 1,2 to 2,2",
+    "Undo",
+    "Redo",
+    "Floor thickness 0.18",
+    "Apply floor",
+    "Open shell in game",
+    "Wall",
+    "Draw -2,-2 to 2,-2",
+    "Draw 2,-2 to 2,2",
+    "Draw 2,2 to -2,2",
+    "Draw -2,2 to -2,-2",
+    "Ceiling",
+    "Draw 0,0 to 0,0",
+    "Wall height 2.8",
+    "Wall thickness 0.18",
+    "Ceiling thickness 0.12",
+    "Apply shell",
+    "Open shell in game",
+    "New door",
+    "Insert opening",
+    "Opening offset 0.55",
+    "Opening width 1.1",
+    "Apply opening",
+    "New window",
+    "Opening offset 2.35",
+    "Insert opening",
+    "Opening width 1.2",
+    "Opening sill 1",
+    "Opening height 0.9",
+    "Apply opening",
+    "Undo",
+    "Redo",
+    "Window 2",
+    "Opening offset 2.35",
+    "Opening height 0.9",
+    "Opening offset 0.8",
+    "Apply opening",
+    "Window 2",
+    "Opening offset 2.35",
+    "Opening height 0.9",
+    "Opening offset 3.5",
+    "Apply opening",
+    "Window 2",
+    "Opening offset 2.35",
+    "Opening height 0.9",
+    "Opening height 2",
+    "Apply opening",
+    "Opening height 0.9",
+    "Apply opening",
+    "Open shell in game"
+  ],
+  "negative": [
+    {
+      "label": "Opening offset",
+      "value": 0.8,
+      "message": "North Window 28eb81d8-4210-4d6d-a108-ca380f2a20e1 offset / sill overlaps Door 0445887e-a275-439f-ba82-9356ee95d5cd. Move or resize the opening."
+    },
+    {
+      "label": "Opening offset",
+      "value": 3.5,
+      "message": "North Window 28eb81d8-4210-4d6d-a108-ca380f2a20e1 offset / width must fit within the 4 m wall."
+    },
+    {
+      "label": "Opening height",
+      "value": 2,
+      "message": "North Window 28eb81d8-4210-4d6d-a108-ca380f2a20e1 sill / height must fit below 2.8 m."
+    }
+  ],
+  "closed": [
+    {
+      "id": "floor",
+      "hit": {
+        "render": {
+          "id": "floor",
+          "point": [
+            0,
+            -3.5762786065873797e-9,
+            0
+          ]
+        },
+        "physics": {
+          "id": "floor",
+          "point": [
+            0,
+            2.9802322387695312e-8,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "ceiling",
+      "hit": {
+        "render": {
+          "id": "ceiling",
+          "point": [
+            0,
+            2.799999895095825,
+            0
+          ]
+        },
+        "physics": {
+          "id": "ceiling",
+          "point": [
+            0,
+            2.799999952316284,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall-north",
+      "hit": {
+        "render": {
+          "id": "wall-north",
+          "point": [
+            0,
+            1,
+            -1.9999999141693112
+          ]
+        },
+        "physics": {
+          "id": "wall-north",
+          "point": [
+            0,
+            1,
+            -1.9999998807907104
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall-east",
+      "hit": {
+        "render": {
+          "id": "wall-east",
+          "point": [
+            1.9999999141693112,
+            1,
+            0
+          ]
+        },
+        "physics": {
+          "id": "wall-east",
+          "point": [
+            1.9999998807907104,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall-south",
+      "hit": {
+        "render": {
+          "id": "wall-south",
+          "point": [
+            0,
+            1,
+            1.9999999141693112
+          ]
+        },
+        "physics": {
+          "id": "wall-south",
+          "point": [
+            0,
+            1,
+            1.9999998807907104
+          ]
+        }
+      }
+    },
+    {
+      "id": "wall-west",
+      "hit": {
+        "render": {
+          "id": "wall-west",
+          "point": [
+            -1.9999999141693112,
+            1,
+            0
+          ]
+        },
+        "physics": {
+          "id": "wall-west",
+          "point": [
+            -1.9999998807907104,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "corner": [
+        -2,
+        -2
+      ],
+      "hit": {
+        "render": {
+          "id": "wall-north",
+          "point": [
+            -1.9999999141693114,
+            1,
+            -1.9999999141693114
+          ]
+        },
+        "physics": {
+          "id": "wall-north",
+          "point": [
+            -1.9999998807907104,
+            1,
+            -1.9999998807907104
+          ]
+        }
+      }
+    },
+    {
+      "corner": [
+        2,
+        -2
+      ],
+      "hit": {
+        "render": {
+          "id": "wall-north",
+          "point": [
+            1.9999999141693114,
+            1,
+            -1.9999999141693114
+          ]
+        },
+        "physics": {
+          "id": "wall-north",
+          "point": [
+            1.9999998807907104,
+            1,
+            -1.9999998807907104
+          ]
+        }
+      }
+    },
+    {
+      "corner": [
+        2,
+        2
+      ],
+      "hit": {
+        "render": {
+          "id": "wall-east",
+          "point": [
+            1.9999999141693112,
+            1,
+            1.9999999141693112
+          ]
+        },
+        "physics": {
+          "id": "wall-south",
+          "point": [
+            1.9999998807907104,
+            1,
+            1.9999998807907104
+          ]
+        }
+      }
+    },
+    {
+      "corner": [
+        -2,
+        2
+      ],
+      "hit": {
+        "render": {
+          "id": "wall-south",
+          "point": [
+            -1.9999999141693114,
+            1,
+            1.9999999141693114
+          ]
+        },
+        "physics": {
+          "id": "wall-south",
+          "point": [
+            -1.9999998807907104,
+            1,
+            1.9999998807907104
+          ]
+        }
+      }
+    }
+  ],
+  "clearances": {
+    "doorLeft": {
+      "render": -1.4500038146972656,
+      "physics": -1.4500038146972656
+    },
+    "doorRight": {
+      "render": -0.349997329711914,
+      "physics": -0.349997329711914
+    },
+    "doorHead": {
+      "render": 2.1000030517578123,
+      "physics": 2.1000030517578123
+    },
+    "windowLeft": {
+      "render": 0.3500038146972656,
+      "physics": 0.34999618530273435
+    },
+    "windowRight": {
+      "render": 1.5500038146972657,
+      "physics": 1.5500038146972657
+    },
+    "windowSill": {
+      "render": 1.0000030517578125,
+      "physics": 0.9999969482421875
+    },
+    "windowHead": {
+      "render": 1.8999969482421875,
+      "physics": 1.8999969482421875
+    }
+  },
+  "errors": [],
+  "floor": {
+    "drawn": {
+      "x": -2,
+      "z": -2,
+      "width": 3,
+      "depth": 4,
+      "elevation": 0,
+      "thickness": 0.15,
+      "tile": 0.5,
+      "material": "tile",
+      "id": "floor"
+    },
+    "resized": {
+      "x": -2,
+      "z": -2,
+      "width": 4,
+      "depth": 4,
+      "elevation": 0,
+      "thickness": 0.15,
+      "tile": 0.5,
+      "material": "tile",
+      "id": "floor"
+    },
+    "final": {
+      "x": -2,
+      "z": -2,
+      "width": 4,
+      "depth": 4,
+      "elevation": 0,
+      "thickness": 0.18,
+      "tile": 0.5,
+      "material": "tile",
+      "id": "floor"
+    },
+    "runtime": {
+      "floorRay": {
+        "render": {
+          "id": "floor",
+          "point": [
+            0.65,
+            -3.5762786065873797e-9,
+            0
+          ]
+        },
+        "physics": {
+          "id": "floor",
+          "point": [
+            0.6499999761581421,
+            2.9802322387695312e-8,
+            0
+          ]
+        }
+      },
+      "underside": {
+        "render": {
+          "id": "floor",
+          "point": [
+            0.65,
+            -0.18000000357627866,
+            0
+          ]
+        },
+        "physics": {
+          "id": "floor",
+          "point": [
+            0.6499999761581421,
+            -0.18000003695487976,
+            0
+          ]
+        }
+      },
+      "uv": [
+        [
+          -4,
+          4
+        ],
+        [
+          -4,
+          -4
+        ],
+        [
+          4,
+          -4
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    }
+  },
+  "closedDraft": {
+    "schemaVersion": 1,
+    "worldId": "construction-80ddd50d-47ee-4dbb-8f67-ceecea63472f",
+    "revision": 10,
+    "floor": {
+      "x": -2,
+      "z": -2,
+      "width": 4,
+      "depth": 4,
+      "elevation": 0,
+      "thickness": 0.18,
+      "tile": 0.5,
+      "material": "tile",
+      "id": "floor"
+    },
+    "walls": [
+      {
+        "id": "wall-north",
+        "from": 0,
+        "to": 1,
+        "openings": [],
+        "material": "plaster"
+      },
+      {
+        "id": "wall-east",
+        "from": 1,
+        "to": 2,
+        "openings": [],
+        "material": "plaster"
+      },
+      {
+        "id": "wall-south",
+        "from": 2,
+        "to": 3,
+        "openings": [],
+        "material": "plaster"
+      },
+      {
+        "id": "wall-west",
+        "from": 3,
+        "to": 0,
+        "openings": [],
+        "material": "plaster"
+      }
+    ],
+    "height": 2.8,
+    "thickness": 0.18,
+    "ceiling": {
+      "id": "ceiling",
+      "thickness": 0.12,
+      "material": "plaster"
+    }
+  },
+  "windowWalk": [
+    0.9,
+    0.91,
+    -1.6750000000000012
+  ],
+  "doorWalk": [
+    -0.9,
+    0.7301500000000001,
+    -2.799999999999999
+  ]
+}

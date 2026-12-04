@@ -1,0 +1,669 @@
+{
+  "browser": "158.0.8127.38",
+  "before": "08c9778d9fcf275dec05fa2b38e71a672d2185faeef3168466d660777bd00a52",
+  "after": "08c9778d9fcf275dec05fa2b38e71a672d2185faeef3168466d660777bd00a52",
+  "comparison": {
+    "structure": {
+      "beforeSHA256": "d9f9bf805cfd8fa4ed8c68dda0dcceedf4c8ffee62a87410b5eae35fcd93c04a",
+      "afterSHA256": "d9f9bf805cfd8fa4ed8c68dda0dcceedf4c8ffee62a87410b5eae35fcd93c04a",
+      "equal": true,
+      "before": {
+        "schemaVersion": 1,
+        "worldId": "construction-4f3fdcf8-3afc-4094-821f-f454dadbac67",
+        "revision": 19,
+        "height": 2.6,
+        "thickness": 0.15,
+        "floor": {
+          "id": "floor",
+          "x": -2,
+          "z": -2,
+          "width": 4,
+          "depth": 4,
+          "elevation": 0,
+          "thickness": 0.15,
+          "tile": 0.5,
+          "material": "tile"
+        },
+        "ceiling": {
+          "id": "ceiling",
+          "thickness": 0.15,
+          "material": "plaster"
+        },
+        "walls": [
+          {
+            "id": "wall-north",
+            "from": 0,
+            "to": 1,
+            "material": "plaster",
+            "openings": [
+              {
+                "id": "4e287ab9-c697-4728-9d81-2ffa5a6cf67c",
+                "kind": "Door",
+                "offset": 0.5,
+                "width": 1,
+                "sill": 0,
+                "height": 2.1
+              },
+              {
+                "id": "c47e294d-8b8f-49af-bc69-576a3c8371e2",
+                "kind": "Window",
+                "offset": 2.35,
+                "width": 0.9,
+                "sill": 0.9,
+                "height": 0.8
+              }
+            ]
+          },
+          {
+            "id": "wall-east",
+            "from": 1,
+            "to": 2,
+            "material": "plaster",
+            "openings": []
+          },
+          {
+            "id": "wall-south",
+            "from": 2,
+            "to": 3,
+            "material": "plaster",
+            "openings": []
+          },
+          {
+            "id": "wall-west",
+            "from": 3,
+            "to": 0,
+            "material": "plaster",
+            "openings": []
+          }
+        ]
+      },
+      "after": {
+        "schemaVersion": 1,
+        "worldId": "construction-4f3fdcf8-3afc-4094-821f-f454dadbac67",
+        "revision": 19,
+        "height": 2.6,
+        "thickness": 0.15,
+        "floor": {
+          "id": "floor",
+          "x": -2,
+          "z": -2,
+          "width": 4,
+          "depth": 4,
+          "elevation": 0,
+          "thickness": 0.15,
+          "tile": 0.5,
+          "material": "tile"
+        },
+        "ceiling": {
+          "id": "ceiling",
+          "thickness": 0.15,
+          "material": "plaster"
+        },
+        "walls": [
+          {
+            "id": "wall-north",
+            "from": 0,
+            "to": 1,
+            "material": "plaster",
+            "openings": [
+              {
+                "id": "4e287ab9-c697-4728-9d81-2ffa5a6cf67c",
+                "kind": "Door",
+                "offset": 0.5,
+                "width": 1,
+                "sill": 0,
+                "height": 2.1
+              },
+              {
+                "id": "c47e294d-8b8f-49af-bc69-576a3c8371e2",
+                "kind": "Window",
+                "offset": 2.35,
+                "width": 0.9,
+                "sill": 0.9,
+                "height": 0.8
+              }
+            ]
+          },
+          {
+            "id": "wall-east",
+            "from": 1,
+            "to": 2,
+            "material": "plaster",
+            "openings": []
+          },
+          {
+            "id": "wall-south",
+            "from": 2,
+            "to": 3,
+            "material": "plaster",
+            "openings": []
+          },
+          {
+            "id": "wall-west",
+            "from": 3,
+            "to": 0,
+            "material": "plaster",
+            "openings": []
+          }
+        ]
+      }
+    },
+    "openings": {
+      "beforeSHA256": "60703c9f99cbbc647db43ac4280c7d78a24ebdb3b0ae74e51b12e1d5d005216a",
+      "afterSHA256": "60703c9f99cbbc647db43ac4280c7d78a24ebdb3b0ae74e51b12e1d5d005216a",
+      "equal": true,
+      "before": [
+        {
+          "id": "4e287ab9-c697-4728-9d81-2ffa5a6cf67c",
+          "kind": "Door",
+          "offset": 0.5,
+          "width": 1,
+          "sill": 0,
+          "height": 2.1
+        },
+        {
+          "id": "c47e294d-8b8f-49af-bc69-576a3c8371e2",
+          "kind": "Window",
+          "offset": 2.35,
+          "width": 0.9,
+          "sill": 0.9,
+          "height": 0.8
+        }
+      ],
+      "after": [
+        {
+          "id": "4e287ab9-c697-4728-9d81-2ffa5a6cf67c",
+          "kind": "Door",
+          "offset": 0.5,
+          "width": 1,
+          "sill": 0,
+          "height": 2.1
+        },
+        {
+          "id": "c47e294d-8b8f-49af-bc69-576a3c8371e2",
+          "kind": "Window",
+          "offset": 2.35,
+          "width": 0.9,
+          "sill": 0.9,
+          "height": 0.8
+        }
+      ]
+    },
+    "transforms": {
+      "beforeSHA256": "71d4d69841db5c5bac6dc2af376c0ed51387c1a1f776ab0fac90be796b78d4c1",
+      "afterSHA256": "71d4d69841db5c5bac6dc2af376c0ed51387c1a1f776ab0fac90be796b78d4c1",
+      "equal": true,
+      "before": [
+        {
+          "id": "kitchen.cupboard-door-adb3ee52-b0f3-4341-86cd-01372c8319cb",
+          "transform": {
+            "position": [
+              1.2,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.86,
+              1.128,
+              0.0825
+            ]
+          }
+        },
+        {
+          "id": "kitchen.drawer-b0749757-949c-4d6d-a082-0e1c42681121",
+          "transform": {
+            "position": [
+              -0.75,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.58,
+              0.18,
+              0.4775
+            ]
+          }
+        },
+        {
+          "id": "kitchen.mug-5a32b7a0-8df3-440a-aaf7-bc4879cdf344",
+          "parent": "kitchen.drawer-b0749757-949c-4d6d-a082-0e1c42681121",
+          "transform": {
+            "position": [
+              0.35,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0.21643961393810288,
+              0,
+              0.9762960071199334
+            ],
+            "scale": [
+              0.136961,
+              0.105,
+              0.094
+            ]
+          }
+        }
+      ],
+      "after": [
+        {
+          "id": "kitchen.cupboard-door-adb3ee52-b0f3-4341-86cd-01372c8319cb",
+          "transform": {
+            "position": [
+              1.2,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.86,
+              1.128,
+              0.0825
+            ]
+          }
+        },
+        {
+          "id": "kitchen.drawer-b0749757-949c-4d6d-a082-0e1c42681121",
+          "transform": {
+            "position": [
+              -0.75,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.58,
+              0.18,
+              0.4775
+            ]
+          }
+        },
+        {
+          "id": "kitchen.mug-5a32b7a0-8df3-440a-aaf7-bc4879cdf344",
+          "parent": "kitchen.drawer-b0749757-949c-4d6d-a082-0e1c42681121",
+          "transform": {
+            "position": [
+              0.35,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0.21643961393810288,
+              0,
+              0.9762960071199334
+            ],
+            "scale": [
+              0.136961,
+              0.105,
+              0.094
+            ]
+          }
+        }
+      ]
+    },
+    "parts": {
+      "beforeSHA256": "a88a5f0895c76c41ef16623b0725445efa2851db95f6d21b3cac7bfb44b5d5fe",
+      "afterSHA256": "a88a5f0895c76c41ef16623b0725445efa2851db95f6d21b3cac7bfb44b5d5fe",
+      "equal": true,
+      "before": [
+        {
+          "asset": "kitchen.cupboard-door",
+          "part": {
+            "node": "PART_door",
+            "pivot": "PIVOT_door",
+            "collider": "COL_panel",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "limitsDegrees": [
+              -105,
+              0
+            ]
+          }
+        }
+      ],
+      "after": [
+        {
+          "asset": "kitchen.cupboard-door",
+          "part": {
+            "node": "PART_door",
+            "pivot": "PIVOT_door",
+            "collider": "COL_panel",
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "limitsDegrees": [
+              -105,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    "pinnedAssets": {
+      "beforeSHA256": "c937edc524aa4db504da5370ff5e5d7ee7e167b90a9a5e4ec261fd3cc968af13",
+      "afterSHA256": "c937edc524aa4db504da5370ff5e5d7ee7e167b90a9a5e4ec261fd3cc968af13",
+      "equal": true,
+      "before": [
+        {
+          "id": "box",
+          "version": 1,
+          "sha256": null,
+          "parts": []
+        },
+        {
+          "id": "kitchen.cupboard-door",
+          "version": 1,
+          "sha256": "bbaee8520c25c75d97016ed05040d0a06a6913ebf5ec2df391dc4c15cdaeadb7",
+          "parts": [
+            {
+              "node": "PART_door",
+              "pivot": "PIVOT_door",
+              "collider": "COL_panel",
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "limitsDegrees": [
+                -105,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kitchen.drawer",
+          "version": 1,
+          "sha256": "0258212f1b5c22b9c73b40581c6ce88c431c67fa9b2a90564fcffaf3409f8a9e",
+          "parts": []
+        },
+        {
+          "id": "kitchen.mug",
+          "version": 1,
+          "sha256": "1cbfba346f2b0d18f16b3f8cb7482d281789ba4f0b4a8cb494f663736dfcf216",
+          "parts": []
+        }
+      ],
+      "after": [
+        {
+          "id": "box",
+          "version": 1,
+          "sha256": null,
+          "parts": []
+        },
+        {
+          "id": "kitchen.cupboard-door",
+          "version": 1,
+          "sha256": "bbaee8520c25c75d97016ed05040d0a06a6913ebf5ec2df391dc4c15cdaeadb7",
+          "parts": [
+            {
+              "node": "PART_door",
+              "pivot": "PIVOT_door",
+              "collider": "COL_panel",
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "limitsDegrees": [
+                -105,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kitchen.drawer",
+          "version": 1,
+          "sha256": "0258212f1b5c22b9c73b40581c6ce88c431c67fa9b2a90564fcffaf3409f8a9e",
+          "parts": []
+        },
+        {
+          "id": "kitchen.mug",
+          "version": 1,
+          "sha256": "1cbfba346f2b0d18f16b3f8cb7482d281789ba4f0b4a8cb494f663736dfcf216",
+          "parts": []
+        }
+      ]
+    },
+    "components": {
+      "beforeSHA256": "79374b4de76f721293ea7c0f8ffe05c1cc0a20f28bef60b39ee04e6bc05e268f",
+      "afterSHA256": "79374b4de76f721293ea7c0f8ffe05c1cc0a20f28bef60b39ee04e6bc05e268f",
+      "equal": true,
+      "before": [
+        {
+          "id": "kitchen.cupboard-door-adb3ee52-b0f3-4341-86cd-01372c8319cb",
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 1,
+              "friction": 0.7,
+              "restitution": 0
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "assetHinge",
+              "node": "PART_door"
+            }
+          ]
+        },
+        {
+          "id": "kitchen.drawer-b0749757-949c-4d6d-a082-0e1c42681121",
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 1,
+              "friction": 0.7,
+              "restitution": 0
+            },
+            {
+              "type": "sliding",
+              "node": "root",
+              "axis": [
+                0,
+                0,
+                1
+              ],
+              "minDistance": 0,
+              "maxDistance": 0.37
+            },
+            {
+              "type": "container",
+              "volumeNode": "VOLUME_storage"
+            }
+          ]
+        },
+        {
+          "id": "kitchen.mug-5a32b7a0-8df3-440a-aaf7-bc4879cdf344",
+          "components": [
+            {
+              "type": "inspectable",
+              "conceptId": "mug",
+              "interactionDistance": 2.5
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "id": "kitchen.cupboard-door-adb3ee52-b0f3-4341-86cd-01372c8319cb",
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 1,
+              "friction": 0.7,
+              "restitution": 0
+            },
+            {
+              "type": "assetPhysics"
+            },
+            {
+              "type": "assetHinge",
+              "node": "PART_door"
+            }
+          ]
+        },
+        {
+          "id": "kitchen.drawer-b0749757-949c-4d6d-a082-0e1c42681121",
+          "components": [
+            {
+              "type": "rigidBody",
+              "motionType": "dynamic",
+              "mass": 1,
+              "friction": 0.7,
+              "restitution": 0
+            },
+            {
+              "type": "sliding",
+              "node": "root",
+              "axis": [
+                0,
+                0,
+                1
+              ],
+              "minDistance": 0,
+              "maxDistance": 0.37
+            },
+            {
+              "type": "container",
+              "volumeNode": "VOLUME_storage"
+            }
+          ]
+        },
+        {
+          "id": "kitchen.mug-5a32b7a0-8df3-440a-aaf7-bc4879cdf344",
+          "components": [
+            {
+              "type": "inspectable",
+              "conceptId": "mug",
+              "interactionDistance": 2.5
+            }
+          ]
+        }
+      ]
+    },
+    "volumes": {
+      "beforeSHA256": "a0bb3cde122f661d439ace3200cd6ac81f3a2caae8cb312cb62ebe46d0956165",
+      "afterSHA256": "a0bb3cde122f661d439ace3200cd6ac81f3a2caae8cb312cb62ebe46d0956165",
+      "equal": true,
+      "before": [
+        {
+          "node": "VOLUME_storage",
+          "center": [
+            0,
+            0.1,
+            0
+          ],
+          "size": [
+            0.2,
+            0.2,
+            0.2
+          ]
+        }
+      ],
+      "after": [
+        {
+          "node": "VOLUME_storage",
+          "center": [
+            0,
+            0.1,
+            0
+          ],
+          "size": [
+            0.2,
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    "vocabulary": {
+      "beforeSHA256": "e2ab7036d89666cd4dfaa40f0baba70074ce8147c1309e8019cbf0bbcb94b7ed",
+      "afterSHA256": "e2ab7036d89666cd4dfaa40f0baba70074ce8147c1309e8019cbf0bbcb94b7ed",
+      "equal": true,
+      "before": [
+        {
+          "type": "inspectable",
+          "conceptId": "mug",
+          "interactionDistance": 2.5
+        }
+      ],
+      "after": [
+        {
+          "type": "inspectable",
+          "conceptId": "mug",
+          "interactionDistance": 2.5
+        }
+      ]
+    }
+  },
+  "rejected": [
+    {
+      "name": "truncated",
+      "message": "Load rejected · Expected property name or '}' in JSON at position 1 (line 1 column 2)",
+      "unchanged": true
+    },
+    {
+      "name": "unsupported",
+      "message": "Load rejected · schemaVersion · Unsupported draft version",
+      "unchanged": true
+    },
+    {
+      "name": "bad-digest",
+      "message": "Load rejected · sha256 · Draft checksum mismatch",
+      "unchanged": true
+    },
+    {
+      "name": "bad-part",
+      "message": "Load rejected · draft · Unexpected fields or mismatched asset digest or part definitions",
+      "unchanged": true
+    },
+    {
+      "name": "bad-concept",
+      "message": "Load rejected · kitchen.mug-5a32b7a0-8df3-440a-aaf7-bc4879cdf344 · inspectable.conceptId · Unknown concept missing",
+      "unchanged": true
+    },
+    {
+      "name": "bad-opening",
+      "message": "Load rejected · North Door 4e287ab9-c697-4728-9d81-2ffa5a6cf67c offset / width must fit within the 4 m wall.",
+      "unchanged": true
+    }
+  ],
+  "starterRoundtrip": true,
+  "errors": []
+}

@@ -1,0 +1,11 @@
+{
+  "name": "@room/interaction",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@room/schemas": "workspace:*",
+    "@room/physics": "workspace:*",
+    "@babylonjs/core": "9.38.0"
+  }
+}

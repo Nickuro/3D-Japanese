@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-02T14:24:57.647Z",
+  "node": "v24.22.3",
+  "decoder": "Chrome 158.0.8127.107",
+  "observations": [
+    {
+      "id": "ja.plate.tts.mei_normal",
+      "sha256": "db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1",
+      "sourceSha256": "a61233d9726305de61d0425ca896f7017b1bd48d0d09b1a8af51041a0bbd5bb9",
+      "frames": 19969,
+      "durationMs": 416.0208333333333,
+      "sampleRate": 48000,
+      "channels": 1,
+      "pcmBits": 16,
+      "peakDbFS": -3.0003622493859567,
+      "rmsDbFS": -15.465287309276581,
+      "clippedSamples": 0,
+      "tags": {
+        "INAM": "皿",
+        "IART": "mei_normal",
+        "ILNG": "ja-JP",
+        "ICOP": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team | CC BY 3.0 | https://creativecommons.org/licenses/by/3.0/",
+        "ISRC": "https://unpkg.com/openjtalk.js@3.0.6/LICENSE",
+        "ICMT": "{\"id\":\"ja.plate.tts.mei_normal\",\"source\":\"tts\",\"voiceId\":\"mei_normal\",\"locale\":\"ja-JP\",\"lexemeId\":\"ja.plate\",\"senseId\":\"ja.plate.1\",\"packId\":\"ja-kitchen-audio-fixture\",\"packVersion\":1,\"durationMs\":416.0208333333333,\"changes\":\"Synthesized from the plate lexeme, trimmed, peak normalized and tagged.\"}"
+      }
+    },
+    {
+      "id": "ja.plate.native.tofugu-male-tokyo",
+      "sha256": "446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799",
+      "sourceSha256": "34d5eebfb418caf11cfaa240d2948a845003e0decfdaae0600a125dd906482ff",
+      "frames": 21178,
+      "durationMs": 441.2083333333333,
+      "sampleRate": 48000,
+      "channels": 1,
+      "pcmBits": 16,
+      "peakDbFS": -3.0000975124880815,
+      "rmsDbFS": -24.04865056719395,
+      "clippedSamples": 0,
+      "tags": {
+        "INAM": "皿",
+        "IART": "Tofugu and WaniKani",
+        "ILNG": "ja-JP",
+        "ICOP": "Japanese Vocabulary — 皿, Tofugu and WaniKani | CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/",
+        "ISRC": "https://commons.wikimedia.org/w/index.php?oldid=1273862216",
+        "ICMT": "{\"id\":\"ja.plate.native.tofugu-male-tokyo\",\"source\":\"native\",\"voiceId\":\"tofugu-male-tokyo\",\"locale\":\"ja-JP\",\"lexemeId\":\"ja.plate\",\"senseId\":\"ja.plate.1\",\"packId\":\"ja-kitchen-audio-fixture\",\"packVersion\":1,\"durationMs\":441.2083333333333,\"changes\":\"Decoded from Ogg Vorbis, rendered as 48 kHz mono PCM, trimmed, peak normalized and tagged. The adapted master is distributed under CC BY-SA 4.0.\"}"
+      }
+    }
+  ]
+}

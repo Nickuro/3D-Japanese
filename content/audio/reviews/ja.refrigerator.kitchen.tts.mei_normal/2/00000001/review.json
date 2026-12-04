@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "reviewedAt": "2026-12-03T14:31:13.425Z",
+  "outcome": "draft",
+  "reviewer": "Copilot Japanese review subagent (AI; qualifications not independently verified)",
+  "reason": "AI review matched object, sense, written form, reading and gloss; this corrected version supersedes rejected v1, but no qualified human has listened for pronunciation, accent, naturalness or quality; keep draft.",
+  "pronunciation": {
+    "id": "ja.refrigerator.kitchen.tts.mei_normal",
+    "version": 2,
+    "status": "draft",
+    "conceptId": "refrigerator",
+    "lexemeId": "ja.refrigerator",
+    "senseId": "ja.refrigerator.1",
+    "packId": "ja-fixture",
+    "packVersion": 3,
+    "writtenForm": "冷蔵庫",
+    "reading": "れいぞうこ",
+    "gloss": "refrigerator",
+    "locale": "ja-JP",
+    "source": "tts",
+    "provider": "Open JTalk 1.11 / MMDAgent",
+    "voiceId": "mei_normal",
+    "sourceSha256": "483165cf2ae6389f4f01a91c5b5ceb9e7bf7ef86d0763bf014ddfaab4371e33c",
+    "sha256": "4458ec0ff9e87076f153ac8a50721e04e69ceeda7986d9e37a844d0eddf3ff2d",
+    "durationMs": 724.4166666666666,
+    "audioUrl": "kitchen/ja.refrigerator-4458ec0ff9e8.wav",
+    "rights": {
+      "credit": "HTS Voice Mei, Nagoya Institute of Technology, Department of Computer Science (2009–2013), released by the MMDAgent Project Team",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "document": "https://unpkg.com/openjtalk.js@3.0.6/LICENSE",
+      "basis": "Voice model license, Mei section; supplied attribution retained on this locally synthesized master.",
+      "changes": "Synthesized using the pinned written form for lexical disambiguation. Trimmed with 30 ms padding and peak-normalized to −3 dBFS."
+    }
+  }
+}

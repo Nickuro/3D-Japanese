@@ -1,0 +1,167 @@
+{
+  "browser": "158.0.8127.38",
+  "commands": [
+    "Apply transform",
+    "Undo",
+    "Redo",
+    "Draw -2,-2 to 1,2",
+    "Draw 1,2 to 2,2",
+    "Undo",
+    "Redo",
+    "Floor thickness 0.18",
+    "Apply floor",
+    "Wall",
+    "Draw -2,-2 to 2,-2",
+    "Draw 2,-2 to 2,2",
+    "Draw 2,2 to -2,2",
+    "Draw -2,2 to -2,-2",
+    "Ceiling",
+    "Draw 0,0 to 0,0",
+    "Wall height 2.8",
+    "Wall thickness 0.18",
+    "Ceiling thickness 0.12",
+    "Apply shell",
+    "New door",
+    "Insert opening",
+    "Opening offset 0.55",
+    "Opening width 1.1",
+    "Apply opening",
+    "New window",
+    "Opening offset 2.35",
+    "Insert opening",
+    "Opening width 1.2",
+    "Opening sill 1",
+    "Opening height 0.9",
+    "Apply opening",
+    "Undo",
+    "Redo",
+    "Window 2",
+    "Opening offset 2.35",
+    "Opening height 0.9",
+    "Opening offset 0.8",
+    "Apply opening",
+    "Window 2",
+    "Opening offset 2.35",
+    "Opening height 0.9",
+    "Opening offset 3.5",
+    "Apply opening",
+    "Window 2",
+    "Opening offset 2.35",
+    "Opening height 0.9",
+    "Opening height 2",
+    "Apply opening",
+    "Opening height 0.9",
+    "Apply opening",
+    "Open shell in game"
+  ],
+  "negative": [
+    {
+      "label": "Opening offset",
+      "value": 0.8,
+      "message": "North Window 6cd5b057-fec2-4b24-a371-2433775f6cff offset / sill overlaps Door c5af0a45-d2dc-4646-a8f3-30b435758ae0. Move or resize the opening."
+    },
+    {
+      "label": "Opening offset",
+      "value": 3.5,
+      "message": "North Window 6cd5b057-fec2-4b24-a371-2433775f6cff offset / width must fit within the 4 m wall."
+    },
+    {
+      "label": "Opening height",
+      "value": 2,
+      "message": "North Window 6cd5b057-fec2-4b24-a371-2433775f6cff sill / height must fit below 2.8 m."
+    }
+  ],
+  "closed": [],
+  "clearances": {},
+  "errors": [],
+  "teaStudyHistory": true,
+  "floor": {
+    "drawn": {
+      "x": -2,
+      "z": -2,
+      "width": 3,
+      "depth": 4,
+      "elevation": 0,
+      "thickness": 0.15,
+      "tile": 0.5,
+      "material": "tile",
+      "id": "floor"
+    },
+    "resized": {
+      "x": -2,
+      "z": -2,
+      "width": 4,
+      "depth": 4,
+      "elevation": 0,
+      "thickness": 0.15,
+      "tile": 0.5,
+      "material": "tile",
+      "id": "floor"
+    },
+    "final": {
+      "x": -2,
+      "z": -2,
+      "width": 4,
+      "depth": 4,
+      "elevation": 0,
+      "thickness": 0.18,
+      "tile": 0.5,
+      "material": "tile",
+      "id": "floor"
+    }
+  },
+  "closedDraft": {
+    "schemaVersion": 1,
+    "worldId": "construction-9b4361c4-988a-4283-acf6-e24a9f84bf2c",
+    "revision": 10,
+    "floor": {
+      "x": -2,
+      "z": -2,
+      "width": 4,
+      "depth": 4,
+      "elevation": 0,
+      "thickness": 0.18,
+      "tile": 0.5,
+      "material": "tile",
+      "id": "floor"
+    },
+    "walls": [
+      {
+        "id": "wall-north",
+        "from": 0,
+        "to": 1,
+        "openings": [],
+        "material": "plaster"
+      },
+      {
+        "id": "wall-east",
+        "from": 1,
+        "to": 2,
+        "openings": [],
+        "material": "plaster"
+      },
+      {
+        "id": "wall-south",
+        "from": 2,
+        "to": 3,
+        "openings": [],
+        "material": "plaster"
+      },
+      {
+        "id": "wall-west",
+        "from": 3,
+        "to": 0,
+        "openings": [],
+        "material": "plaster"
+      }
+    ],
+    "height": 2.8,
+    "thickness": 0.18,
+    "ceiling": {
+      "id": "ceiling",
+      "thickness": 0.12,
+      "material": "plaster"
+    }
+  },
+  "refreshRestoresEmptyDraft": true
+}

@@ -1,0 +1,172 @@
+{
+  "format": "object-study-draft",
+  "schemaVersion": 1,
+  "sha256": "71d52238cdff9aedce897cfc13818a485b35bf7078239d10c8252149fb45e95a",
+  "draft": {
+    "schemaVersion": 1,
+    "structure": {
+      "schemaVersion": 1,
+      "worldId": "construction-0e264c9f-9dd3-4476-9078-46d960e7a88e",
+      "revision": 7,
+      "height": 2.6,
+      "thickness": 0.15,
+      "floor": {
+        "id": "floor",
+        "x": -2,
+        "z": -2,
+        "width": 4,
+        "depth": 4,
+        "elevation": 0,
+        "thickness": 0.15,
+        "tile": 0.5,
+        "material": "tile"
+      },
+      "ceiling": null,
+      "walls": [
+        {
+          "id": "wall-north",
+          "from": 0,
+          "to": 1,
+          "material": "plaster",
+          "openings": []
+        }
+      ]
+    },
+    "objects": {
+      "schemaVersion": 1,
+      "id": "construction-0e264c9f-9dd3-4476-9078-46d960e7a88e",
+      "version": 1,
+      "name": "Room objects",
+      "description": "A table and a ceramic mug in kitchen daylight.",
+      "spawn": {
+        "position": [
+          0,
+          0.9,
+          1.55
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "environment": {
+        "lightingProfile": "workshop-day",
+        "gravity": [
+          0,
+          -9.81,
+          0
+        ]
+      },
+      "bounds": {
+        "minimum": [
+          -4,
+          -3,
+          -4
+        ],
+        "maximum": [
+          4,
+          5,
+          4
+        ]
+      },
+      "supportedLanguages": [],
+      "dependencies": [
+        {
+          "id": "kitchen.table",
+          "version": 1
+        },
+        {
+          "id": "kitchen.mug",
+          "version": 1
+        }
+      ],
+      "entities": [
+        {
+          "id": "kitchen.table-2b1ec24d-cd20-4499-8eb7-0f257a8a26b8",
+          "name": "Table",
+          "asset": {
+            "id": "kitchen.table",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1.1,
+              0.72,
+              0.68
+            ]
+          },
+          "components": [],
+          "enabled": true,
+          "tags": []
+        },
+        {
+          "id": "kitchen.mug-972e8ca9-491b-42a8-bb33-a68587c7d523",
+          "name": "Mug",
+          "asset": {
+            "id": "kitchen.mug",
+            "version": 1
+          },
+          "transform": {
+            "position": [
+              0.2609845503945708,
+              0.7200000137090683,
+              0.015060331693790285
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0.136961,
+              0.105,
+              0.094
+            ]
+          },
+          "components": [],
+          "enabled": true,
+          "tags": []
+        }
+      ]
+    },
+    "assets": [
+      {
+        "id": "box",
+        "version": 1,
+        "sha256": null,
+        "parts": []
+      },
+      {
+        "id": "kitchen.mug",
+        "version": 1,
+        "sha256": "1cbfba346f2b0d18f16b3f8cb7482d281789ba4f0b4a8cb494f663736dfcf216",
+        "parts": []
+      },
+      {
+        "id": "kitchen.table",
+        "version": 1,
+        "sha256": "e262dc2109c4625ec6afc0c2d74143fb727bccd255409c8183a0aa1ccef9ac60",
+        "parts": []
+      }
+    ]
+  }
+}

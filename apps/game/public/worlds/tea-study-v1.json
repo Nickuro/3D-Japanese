@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "id": "tea-study",
+  "version": 1,
+  "name": "Tea study",
+  "description": "A table and a ceramic mug in kitchen daylight.",
+  "spawn": {
+    "position": [
+      0,
+      0.9,
+      1.55
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  "environment": {
+    "lightingProfile": "workshop-day",
+    "gravity": [
+      0,
+      -9.81,
+      0
+    ]
+  },
+  "bounds": {
+    "minimum": [
+      -4,
+      -3,
+      -4
+    ],
+    "maximum": [
+      4,
+      5,
+      4
+    ]
+  },
+  "supportedLanguages": [],
+  "dependencies": [
+    {
+      "id": "box",
+      "version": 1
+    },
+    {
+      "id": "kitchen.table",
+      "version": 1
+    },
+    {
+      "id": "kitchen.mug",
+      "version": 1
+    }
+  ],
+  "entities": [
+    {
+      "id": "floor",
+      "name": "floor",
+      "asset": {
+        "id": "box",
+        "version": 1
+      },
+      "enabled": true,
+      "tags": [
+        "fixed-target"
+      ],
+      "transform": {
+        "position": [
+          0,
+          -0.1,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          6,
+          0.2,
+          5
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "static",
+          "mass": 0,
+          "friction": 0.7,
+          "restitution": 0.02
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "name": "table",
+      "asset": {
+        "id": "kitchen.table",
+        "version": 1
+      },
+      "enabled": true,
+      "tags": [
+        "fixed-target"
+      ],
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1.1,
+          0.72,
+          0.68
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "static",
+          "mass": 0,
+          "friction": 0.7,
+          "restitution": 0.02
+        },
+        {
+          "type": "assetPhysics"
+        }
+      ]
+    },
+    {
+      "id": "tea-mug",
+      "name": "tea-mug",
+      "asset": {
+        "id": "kitchen.mug",
+        "version": 1
+      },
+      "enabled": true,
+      "tags": [],
+      "transform": {
+        "position": [
+          0,
+          0.725,
+          0.16
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          0.136961,
+          0.105,
+          0.094
+        ]
+      },
+      "components": [
+        {
+          "type": "rigidBody",
+          "motionType": "dynamic",
+          "mass": 0.3,
+          "friction": 0.7,
+          "restitution": 0.02
+        },
+        {
+          "type": "assetPhysics"
+        },
+        {
+          "type": "grabbable",
+          "allowRotation": true,
+          "allowThrowing": true,
+          "maxHoldDistance": 2.8
+        },
+        {
+          "type": "resettable",
+          "resetWhenLost": true
+        }
+      ]
+    }
+  ]
+}

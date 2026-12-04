@@ -1,0 +1,25 @@
+{
+  "browser": "158.0.8127.38",
+  "pin": "tea-study@1",
+  "missing": "Error: Unavailable asset dependency unlisted-pot@1",
+  "requests": [
+    [
+      "/fixtures/kitchen.table-v1.glb",
+      200
+    ],
+    [
+      "/fixtures/kitchen.mug-v1.glb",
+      503
+    ],
+    [
+      "/fixtures/kitchen.table-v1.glb",
+      200
+    ],
+    [
+      "/fixtures/kitchen.mug-v1.glb",
+      200
+    ]
+  ],
+  "cleaned": null,
+  "ids": null
+}

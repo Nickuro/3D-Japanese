@@ -1,0 +1,27 @@
+{
+  "browser": "158.0.8127.38",
+  "routes": [
+    "/",
+    "/materials",
+    "/assets"
+  ],
+  "glbs": [
+    {
+      "url": "/fixtures/cylinder-v2.glb",
+      "status": 200
+    },
+    {
+      "url": "/fixtures/door-v2.glb",
+      "status": 200
+    },
+    {
+      "url": "/fixtures/cylinder-v2.glb",
+      "status": 200
+    },
+    {
+      "url": "/fixtures/door-v2.glb",
+      "status": 200
+    }
+  ],
+  "errors": []
+}

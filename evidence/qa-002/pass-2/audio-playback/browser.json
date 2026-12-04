@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-03T07:29:44.789Z",
+  "node": "v24.22.3",
+  "browser": "158.0.8127.107",
+  "world": "tea-study@2",
+  "nativeUrl": "/pronunciation/446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799.wav",
+  "ttsUrl": "/pronunciation/db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1.wav",
+  "observations": [
+    {
+      "label": "Live draft-only catalog",
+      "result": "Pronunciation unavailable."
+    },
+    {
+      "label": "Verified native preferred",
+      "events": [
+        {
+          "type": "playing",
+          "path": "/pronunciation/446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799.wav",
+          "time": 0,
+          "duration": 0.441208
+        },
+        {
+          "type": "ended",
+          "path": "/pronunciation/446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799.wav",
+          "time": 0.441208,
+          "duration": 0.441208
+        }
+      ]
+    },
+    {
+      "label": "Repeat with Q",
+      "events": [
+        {
+          "type": "playing",
+          "path": "/pronunciation/446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799.wav",
+          "time": 0,
+          "duration": 0.441208
+        },
+        {
+          "type": "ended",
+          "path": "/pronunciation/446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799.wav",
+          "time": 0.441208,
+          "duration": 0.441208
+        }
+      ]
+    },
+    {
+      "label": "Switch from playing plate to table",
+      "inFlight": {
+        "time": 0.009135,
+        "duration": 0.441208,
+        "paused": false
+      },
+      "stopped": {
+        "paused": true,
+        "src": null,
+        "connected": false
+      },
+      "switchEvents": [
+        {
+          "type": "playing",
+          "path": "/pronunciation/446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799.wav",
+          "time": 0,
+          "duration": 0.441208
+        }
+      ]
+    },
+    {
+      "label": "Unavailable native file falls back to verified TTS",
+      "events": [
+        {
+          "type": "error",
+          "path": "/pronunciation/446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799.wav",
+          "time": 0,
+          "duration": null
+        },
+        {
+          "type": "playing",
+          "path": "/pronunciation/db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1.wav",
+          "time": 0,
+          "duration": 0.416021
+        },
+        {
+          "type": "ended",
+          "path": "/pronunciation/db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1.wav",
+          "time": 0.416021,
+          "duration": 0.416021
+        }
+      ]
+    },
+    {
+      "label": "Rejected native excluded, verified TTS selected",
+      "events": [
+        {
+          "type": "playing",
+          "path": "/pronunciation/db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1.wav",
+          "time": 0,
+          "duration": 0.416021
+        },
+        {
+          "type": "ended",
+          "path": "/pronunciation/db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1.wav",
+          "time": 0.416021,
+          "duration": 0.416021
+        }
+      ]
+    },
+    {
+      "label": "Failed media load",
+      "message": "Pronunciation could not be loaded or played."
+    },
+    {
+      "label": "Retry after HTTP 503",
+      "events": [
+        {
+          "type": "playing",
+          "path": "/pronunciation/db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1.wav",
+          "time": 0,
+          "duration": 0.416021
+        },
+        {
+          "type": "ended",
+          "path": "/pronunciation/db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1.wav",
+          "time": 0.416021,
+          "duration": 0.416021
+        }
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "path": "/pronunciation/catalog.json",
+      "status": 200
+    },
+    {
+      "path": "/pronunciation/446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799.wav",
+      "status": 200
+    },
+    {
+      "path": "/pronunciation/446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799.wav",
+      "status": 200
+    },
+    {
+      "path": "/pronunciation/446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799.wav",
+      "status": 200
+    },
+    {
+      "path": "/pronunciation/catalog.json",
+      "status": 200
+    },
+    {
+      "path": "/pronunciation/catalog.json",
+      "status": 200
+    },
+    {
+      "path": "/pronunciation/446e299edde03a73ddb321819e77271fd78189b780c7c51a88afae356a00b799.wav",
+      "status": 503
+    },
+    {
+      "path": "/pronunciation/db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1.wav",
+      "status": 200
+    },
+    {
+      "path": "/pronunciation/catalog.json",
+      "status": 200
+    },
+    {
+      "path": "/pronunciation/db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1.wav",
+      "status": 200
+    },
+    {
+      "path": "/pronunciation/db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1.wav",
+      "status": 503
+    },
+    {
+      "path": "/pronunciation/db44ef921831bcbdd60fcbc43b2eabd751bc8e47e9bc68b2fe9811d3c5df17d1.wav",
+      "status": 200
+    }
+  ],
+  "errors": []
+}
