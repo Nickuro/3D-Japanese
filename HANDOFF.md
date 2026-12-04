@@ -2,6 +2,12 @@
 
 ## Current checkpoint · 2026-12-04
 
+### GitHub Pages deployment · 2026-12-04
+
+The game is live at <https://nickuro.github.io/3D-Japanese/>. Pages now uses GitHub Actions, and deployment run #2 succeeded for snapshot commit `06b2704d03d28ee6dee8caaed3f46088f0734f23`. The root workshop, asset registry, Japanese study pack and `tea-study@2` all loaded at the project path. See [deployment verification](evidence/github-pages/README.md).
+
+The remote `main` branch initially contained only `.gitignore`, separate from local history. A non-destructive snapshot preserved the remote commit and published committed project source without the unrelated 105 MB `Influent.zip` that exceeds GitHub's 100 MiB file limit. The current uncommitted local work was not included. No backlog ticket advanced: CNT-002 remains open, and QA-004 has not started. The independent Milestone checks workflow still fails in the existing `tests/structure.test.ts` because clean checkout lacks generated `apps/editor/.nuxt/tsconfig.app.json`; the Pages build and deploy passed.
+
 The user stated “I have already verified them myself” and requested `verified`, reviewer `Myself`, reason `Approved after listening` for all audio. The audio review CLI appended that decision to each of the 20 current kitchen masters; the production selector returns all 20 exact revisions and hashes. The five rejected v1 revisions remain rejected, and an earlier chair approval was preserved. `node tests/audio-review.mjs` passed. This is the user's reported listening approval, not evidence of reviewer qualifications.
 
 On 2026-12-04 the kitchen was replayed in Chrome through the production catalog: all 20 exact approved clips reached `playing` and `ended` from the game server, the saved draft hash was unchanged, and all preview counters returned to zero. The table-reading decision is recorded as retaining `てーぶる` as the phonetic reading of `テーブル`. It is an editorial decision by the AI assistant, not a qualified-human Japanese sign-off. CNT-002 remains pending qualified linguistic review of the full set; QA-004 has not started. [Production replay and screenshots](evidence/cnt-002/production-replay/) · [Table-reading decision](evidence/cnt-002/table-reading-decision.md) · [CNT-002 evidence](evidence/cnt-002/README.md)
